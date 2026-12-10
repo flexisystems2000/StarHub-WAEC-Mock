@@ -1,0 +1,343 @@
+{
+  "schemaVersion": 1,
+  "description": "Consolidated JAMB prescribed-novel metadata overlays. Apply records by question ID to each question's metadata; this file does not mutate the source question bank by itself.",
+  "years": {
+    "2015": {
+      "exam": "jamb",
+      "subject": "english-language",
+      "year": 2015,
+      "novelTitle": "The Last Days at Forcados High School",
+      "author": null,
+      "records": [
+        {
+          "id": "34fc24df-62ad-45b4-9f03-2fc61a580668",
+          "questionNumber": 1
+        },
+        {
+          "id": "d2037ea5-eff6-4890-8b1c-50e7206107b9",
+          "questionNumber": 3
+        },
+        {
+          "id": "c90868c4-2135-4271-a5da-696c805bb6ec",
+          "questionNumber": 4
+        },
+        {
+          "id": "92584d8d-47eb-4075-b5db-ce047d78a0af",
+          "questionNumber": 6
+        },
+        {
+          "id": "0ba1a85b-00d4-4936-ba98-c5808d9bd990",
+          "questionNumber": 8
+        },
+        {
+          "id": "19928115-a1b7-44d3-a98e-b0bbc2124e3e",
+          "questionNumber": 13
+        },
+        {
+          "id": "e64e29c3-e859-4b93-a7d4-56f7902cc219",
+          "questionNumber": 16
+        }
+      ]
+    },
+    "2016": {
+      "exam": "JAMB",
+      "subject": "english-language",
+      "year": 2016,
+      "novelTitle": "The Last Days at Forcados High School",
+      "author": null,
+      "classificationBasis": "Each selected source record explicitly identifies this novel in its section field.",
+      "records": {
+        "c476f166-7d52-4716-8f2b-21d78898088a": {
+          "metadata": {
+            "topic": "the-last-days-at-forcados-high-school",
+            "subtopic": "jamb-prescribed-novel",
+            "novelTitle": "The Last Days at Forcados High School",
+            "novelYear": 2016,
+            "tags": [
+              "english-language",
+              "jamb",
+              "jamb-novel",
+              "the-last-days-at-forcados-high-school"
+            ]
+          }
+        },
+        "06a8aaa3-51d1-461c-a187-bed2cc2645fa": {
+          "metadata": {
+            "topic": "the-last-days-at-forcados-high-school",
+            "subtopic": "jamb-prescribed-novel",
+            "novelTitle": "The Last Days at Forcados High School",
+            "novelYear": 2016,
+            "tags": [
+              "english-language",
+              "jamb",
+              "jamb-novel",
+              "the-last-days-at-forcados-high-school"
+            ]
+          }
+        },
+        "fe764097-2267-4d00-b1e6-92e8be166a0c": {
+          "metadata": {
+            "topic": "the-last-days-at-forcados-high-school",
+            "subtopic": "jamb-prescribed-novel",
+            "novelTitle": "The Last Days at Forcados High School",
+            "novelYear": 2016,
+            "tags": [
+              "english-language",
+              "jamb",
+              "jamb-novel",
+              "the-last-days-at-forcados-high-school"
+            ]
+          }
+        },
+        "db87058a-051e-4f24-bc44-42a2f3754e26": {
+          "metadata": {
+            "topic": "the-last-days-at-forcados-high-school",
+            "subtopic": "jamb-prescribed-novel",
+            "novelTitle": "The Last Days at Forcados High School",
+            "novelYear": 2016,
+            "tags": [
+              "english-language",
+              "jamb",
+              "jamb-novel",
+              "the-last-days-at-forcados-high-school"
+            ]
+          }
+        },
+        "d60faf10-218f-4af2-916c-63b816b71423": {
+          "metadata": {
+            "topic": "the-last-days-at-forcados-high-school",
+            "subtopic": "jamb-prescribed-novel",
+            "novelTitle": "The Last Days at Forcados High School",
+            "novelYear": 2016,
+            "tags": [
+              "english-language",
+              "jamb",
+              "jamb-novel",
+              "the-last-days-at-forcados-high-school"
+            ]
+          }
+        },
+        "2fab6e72-9b92-4c30-acb3-c2d1cb75eee7": {
+          "metadata": {
+            "topic": "the-last-days-at-forcados-high-school",
+            "subtopic": "jamb-prescribed-novel",
+            "novelTitle": "The Last Days at Forcados High School",
+            "novelYear": 2016,
+            "tags": [
+              "english-language",
+              "jamb",
+              "jamb-novel",
+              "the-last-days-at-forcados-high-school"
+            ]
+          }
+        },
+        "5bf64bc0-e62f-427e-b44f-cc9e1607ee77": {
+          "metadata": {
+            "topic": "the-last-days-at-forcados-high-school",
+            "subtopic": "jamb-prescribed-novel",
+            "novelTitle": "The Last Days at Forcados High School",
+            "novelYear": 2016,
+            "tags": [
+              "english-language",
+              "jamb",
+              "jamb-novel",
+              "the-last-days-at-forcados-high-school"
+            ]
+          }
+        },
+        "ac5f5175-00d8-44a1-a0c8-233134c0a05a": {
+          "metadata": {
+            "topic": "the-last-days-at-forcados-high-school",
+            "subtopic": "jamb-prescribed-novel",
+            "novelTitle": "The Last Days at Forcados High School",
+            "novelYear": 2016,
+            "tags": [
+              "english-language",
+              "jamb",
+              "jamb-novel",
+              "the-last-days-at-forcados-high-school"
+            ]
+          }
+        },
+        "0045cb60-21da-47cd-9c9b-9612bd85c34d": {
+          "metadata": {
+            "topic": "the-last-days-at-forcados-high-school",
+            "subtopic": "jamb-prescribed-novel",
+            "novelTitle": "The Last Days at Forcados High School",
+            "novelYear": 2016,
+            "tags": [
+              "english-language",
+              "jamb",
+              "jamb-novel",
+              "the-last-days-at-forcados-high-school"
+            ]
+          }
+        },
+        "d175506e-6056-4297-a803-added7d0fa8d": {
+          "metadata": {
+            "topic": "the-last-days-at-forcados-high-school",
+            "subtopic": "jamb-prescribed-novel",
+            "novelTitle": "The Last Days at Forcados High School",
+            "novelYear": 2016,
+            "tags": [
+              "english-language",
+              "jamb",
+              "jamb-novel",
+              "the-last-days-at-forcados-high-school"
+            ]
+          }
+        },
+        "4480f54e-6df0-4624-b538-204ea8f22472": {
+          "metadata": {
+            "topic": "the-last-days-at-forcados-high-school",
+            "subtopic": "jamb-prescribed-novel",
+            "novelTitle": "The Last Days at Forcados High School",
+            "novelYear": 2016,
+            "tags": [
+              "english-language",
+              "jamb",
+              "jamb-novel",
+              "the-last-days-at-forcados-high-school"
+            ]
+          }
+        },
+        "9a15e0f0-cd46-4ad3-a7a4-3908aadfd215": {
+          "metadata": {
+            "topic": "the-last-days-at-forcados-high-school",
+            "subtopic": "jamb-prescribed-novel",
+            "novelTitle": "The Last Days at Forcados High School",
+            "novelYear": 2016,
+            "tags": [
+              "english-language",
+              "jamb",
+              "jamb-novel",
+              "the-last-days-at-forcados-high-school"
+            ]
+          }
+        },
+        "6446ed23-4b84-404b-8ad1-e55a7262c351": {
+          "metadata": {
+            "topic": "the-last-days-at-forcados-high-school",
+            "subtopic": "jamb-prescribed-novel",
+            "novelTitle": "The Last Days at Forcados High School",
+            "novelYear": 2016,
+            "tags": [
+              "english-language",
+              "jamb",
+              "jamb-novel",
+              "the-last-days-at-forcados-high-school"
+            ]
+          }
+        },
+        "02d55dd3-179d-4657-bbbf-1696f2ae03c5": {
+          "metadata": {
+            "topic": "the-last-days-at-forcados-high-school",
+            "subtopic": "jamb-prescribed-novel",
+            "novelTitle": "The Last Days at Forcados High School",
+            "novelYear": 2016,
+            "tags": [
+              "english-language",
+              "jamb",
+              "jamb-novel",
+              "the-last-days-at-forcados-high-school"
+            ]
+          }
+        },
+        "526443be-5451-49a4-823d-82010c9bbc08": {
+          "metadata": {
+            "topic": "the-last-days-at-forcados-high-school",
+            "subtopic": "jamb-prescribed-novel",
+            "novelTitle": "The Last Days at Forcados High School",
+            "novelYear": 2016,
+            "tags": [
+              "english-language",
+              "jamb",
+              "jamb-novel",
+              "the-last-days-at-forcados-high-school"
+            ]
+          }
+        }
+      }
+    },
+    "2020": {
+      "exam": "JAMB",
+      "subject": "english-language",
+      "year": 2020,
+      "novelTitle": "Sweet Sixteen",
+      "author": "Bolaji Abdullahi",
+      "classificationBasis": "The source section field explicitly states: This question is based on Bolaji Abdullahi's Sweet Sixteen.",
+      "records": {
+        "626eee3e-f12d-4ffa-b106-f940f8b7df3f": {
+          "metadata": {
+            "topic": "sweet-sixteen",
+            "subtopic": "jamb-prescribed-novel",
+            "novelTitle": "Sweet Sixteen",
+            "novelYear": 2020,
+            "tags": [
+              "english-language",
+              "jamb",
+              "jamb-novel",
+              "sweet-sixteen"
+            ]
+          }
+        },
+        "d7fc50d4-8a34-485b-bd3b-fa6577c6c539": {
+          "metadata": {
+            "topic": "sweet-sixteen",
+            "subtopic": "jamb-prescribed-novel",
+            "novelTitle": "Sweet Sixteen",
+            "novelYear": 2020,
+            "tags": [
+              "english-language",
+              "jamb",
+              "jamb-novel",
+              "sweet-sixteen"
+            ]
+          }
+        },
+        "0f97919d-1577-4cf6-88ba-e4a7fb245c52": {
+          "metadata": {
+            "topic": "sweet-sixteen",
+            "subtopic": "jamb-prescribed-novel",
+            "novelTitle": "Sweet Sixteen",
+            "novelYear": 2020,
+            "tags": [
+              "english-language",
+              "jamb",
+              "jamb-novel",
+              "sweet-sixteen"
+            ]
+          }
+        },
+        "ffa4f098-a27f-4a21-9bdc-451ff62a9ff7": {
+          "metadata": {
+            "topic": "sweet-sixteen",
+            "subtopic": "jamb-prescribed-novel",
+            "novelTitle": "Sweet Sixteen",
+            "novelYear": 2020,
+            "tags": [
+              "english-language",
+              "jamb",
+              "jamb-novel",
+              "sweet-sixteen"
+            ]
+          }
+        },
+        "d1143c98-3dcb-4d2a-a9a7-9e5bc236e8a8": {
+          "metadata": {
+            "topic": "sweet-sixteen",
+            "subtopic": "jamb-prescribed-novel",
+            "novelTitle": "Sweet Sixteen",
+            "novelYear": 2020,
+            "tags": [
+              "english-language",
+              "jamb",
+              "jamb-novel",
+              "sweet-sixteen"
+            ]
+          }
+        }
+      }
+    }
+  }
+}
