@@ -132,10 +132,10 @@
     "uniqueQuestionStems": true,
     "allAnswerKeysValid": true,
     "globalAnswerDistribution": {
-      "A": 72,
+      "A": 73,
       "B": 70,
       "C": 68,
-      "D": 72
+      "D": 71
     },
     "sourceAudit": {
       "chapter": 11,
@@ -163,9 +163,10 @@
         "plausible_distractors"
       ],
       "answerKeyCorrections": [
+        "w2w-c7-020",
         "w2w-c10-025"
       ],
-      "notes": "A targeted editorial pass revised 73 question stems and/or distractor sets across all chapters. Existing question counts and IDs were retained. Chapter 10 question 25 was corrected to key A (Jimmy). This pass improves question construction but does not constitute a complete independent source verification of every question."
+      "notes": "A targeted editorial pass revised 73 question stems and/or distractor sets across all chapters. Existing question counts and IDs were retained. Two answer keys were corrected after reviewing the option sets: w2w-c7-020 now points to the recording-related answer (A), and w2w-c10-025 now points to Jimmy (A). This pass improves question construction but does not constitute a complete independent source verification of every question."
     }
   }
 }
