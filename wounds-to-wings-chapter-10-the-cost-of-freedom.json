@@ -1,14 +1,14 @@
 [
   {
     "id": "w2w-c10-001",
-    "text": "What is the title of Chapter Ten?",
+    "text": "The title 'The Cost of Freedom' invites readers to consider that freedom",
     "options": {
-      "A": "Collision",
-      "B": "The Cost of Freedom",
-      "C": "The Written Words",
-      "D": "The Four Letters of Love"
+      "A": "is simply the absence of rules.",
+      "B": "has no connection with personal responsibility.",
+      "C": "may involve consequences, choices and responsibilities, not merely physical release.",
+      "D": "can be measured only by wealth."
     },
-    "correctAnswer": "B",
+    "correctAnswer": "C",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -23,12 +23,12 @@
   },
   {
     "id": "w2w-c10-002",
-    "text": "Where did Ade, Mrs Bunmi, Mr Nagoma and Simi go?",
+    "text": "The group's visit to the prison develops the chapter's central concern by allowing the visitors to",
     "options": {
-      "A": "A prison",
-      "B": "A university",
-      "C": "A hospital",
-      "D": "A police station"
+      "A": "observe how people experience confinement and reflect on the meaning of freedom.",
+      "B": "decide which inmates deserve public attention.",
+      "C": "compare prison buildings with hospitals.",
+      "D": "investigate the prison's finances."
     },
     "correctAnswer": "A",
     "examType": "jamb",
@@ -45,34 +45,12 @@
   },
   {
     "id": "w2w-c10-003",
-    "text": "Who guided the visitors through the prison?",
+    "text": "Officer Duke's role during the visit mainly establishes him as",
     "options": {
-      "A": "Officer Duke",
-      "B": "Officer Otche",
-      "C": "Officer Nagoma",
-      "D": "Officer Jimmy"
-    },
-    "correctAnswer": "A",
-    "examType": "jamb",
-    "subject": "english-language",
-    "year": 2027,
-    "educationLevel": "senior_secondary",
-    "topic": "Wounds to Wings - Chapter Ten: The Cost of Freedom",
-    "chapter": 10,
-    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Ten: The Cost of Freedom",
-    "provenance": {
-      "reviewStatus": "reviewed",
-      "sourceType": "book"
-    }
-  },
-  {
-    "id": "w2w-c10-004",
-    "text": "What did the visitors have to present at the entrance?",
-    "options": {
-      "A": "Their school certificates",
-      "B": "Identification documents",
-      "C": "Their travel tickets",
-      "D": "Their medical reports"
+      "A": "one of the inmates seeking help.",
+      "B": "the visitors' guide through the prison environment.",
+      "C": "the person responsible for Jimmy's sentence.",
+      "D": "a relative of Mrs Bunmi."
     },
     "correctAnswer": "B",
     "examType": "jamb",
@@ -88,15 +66,37 @@
     }
   },
   {
-    "id": "w2w-c10-005",
-    "text": "Why were the visitors asked not to take photographs or videos?",
+    "id": "w2w-c10-004",
+    "text": "Why is presenting identification at the entrance important to the scene?",
     "options": {
-      "A": "The prison had no electricity",
-      "B": "The inmates requested privacy",
-      "C": "Photography and video recording were not allowed",
-      "D": "Their phones were out of service"
+      "A": "It allows visitors to choose any cell to enter.",
+      "B": "It proves that all visitors work for the prison.",
+      "C": "It replaces the need to follow other prison rules.",
+      "D": "It shows that entry is controlled through an identification procedure."
     },
-    "correctAnswer": "C",
+    "correctAnswer": "D",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Ten: The Cost of Freedom",
+    "chapter": 10,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Ten: The Cost of Freedom",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c10-005",
+    "text": "The restriction on photography and video recording most directly reinforces the idea that",
+    "options": {
+      "A": "visitors are free to publish anything they see.",
+      "B": "the prison environment is subject to privacy and security rules.",
+      "C": "inmates are required to take photographs.",
+      "D": "the visit is intended for social media publicity."
+    },
+    "correctAnswer": "B",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -111,12 +111,12 @@
   },
   {
     "id": "w2w-c10-006",
-    "text": "Officer Duke's concern about tins and cans illustrates that prison rules may restrict ordinary objects because",
+    "text": "Officer Duke's concern about tins and cans illustrates that",
     "options": {
-      "A": "items that seem harmless outside can create safety risks in a controlled environment.",
-      "B": "all food containers are prohibited from being used by visitors anywhere.",
-      "C": "prisoners are not permitted to receive gifts of any kind.",
-      "D": "the officers wanted visitors to replace every gift with cash."
+      "A": "objects harmless in ordinary settings may be restricted in a controlled environment for safety reasons.",
+      "B": "all gifts are automatically accepted once visitors identify themselves.",
+      "C": "prison rules are designed mainly to inconvenience visitors.",
+      "D": "inmates are expected to purchase their own food."
     },
     "correctAnswer": "A",
     "examType": "jamb",
@@ -133,12 +133,12 @@
   },
   {
     "id": "w2w-c10-007",
-    "text": "How many inmates were initially housed in the first cell room?",
+    "text": "The description of the first cell room mainly helps readers understand",
     "options": {
-      "A": "Two",
-      "B": "Six",
-      "C": "Four",
-      "D": "Eight"
+      "A": "the exact legal status of every inmate.",
+      "B": "why the visitors were not allowed to speak.",
+      "C": "the conditions and shared environment in which the inmates lived.",
+      "D": "how the prison was funded."
     },
     "correctAnswer": "C",
     "examType": "jamb",
@@ -155,14 +155,14 @@
   },
   {
     "id": "w2w-c10-008",
-    "text": "Which inmate was described as having a great sense of humour?",
+    "text": "Emeka's humour in the cell suggests that",
     "options": {
-      "A": "Emeka",
-      "B": "Tope",
-      "C": "Jimmy",
-      "D": "Bayo"
+      "A": "he does not understand the seriousness of imprisonment.",
+      "B": "he is trying to prevent anyone from speaking to the visitors.",
+      "C": "he believes the visit is a competition.",
+      "D": "people may retain personality and use humour even in difficult circumstances."
     },
-    "correctAnswer": "A",
+    "correctAnswer": "D",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -177,12 +177,12 @@
   },
   {
     "id": "w2w-c10-009",
-    "text": "Who was identified as the artist among the inmates?",
+    "text": "Jimmy's identity as an artist is relevant because it shows that",
     "options": {
-      "A": "Jimmy",
-      "B": "Tope",
-      "C": "Bayo",
-      "D": "Emeka"
+      "A": "creative ability can remain meaningful even when a person is confined.",
+      "B": "art automatically shortens a prison sentence.",
+      "C": "every inmate has the same talent.",
+      "D": "art is useful only outside prison."
     },
     "correctAnswer": "A",
     "examType": "jamb",
@@ -199,14 +199,14 @@
   },
   {
     "id": "w2w-c10-010",
-    "text": "What words appeared in Jimmy's drawing?",
+    "text": "The words on Jimmy's drawing, 'Home Again', are most likely to communicate",
     "options": {
-      "A": "A New Beginning",
-      "B": "Hope for Tomorrow",
-      "C": "Freedom Is Life",
-      "D": "Home Again"
+      "A": "anger towards the visitors.",
+      "B": "his longing for release and the possibility of returning home.",
+      "C": "his wish to become a prison officer.",
+      "D": "a rejection of his family."
     },
-    "correctAnswer": "D",
+    "correctAnswer": "B",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -221,14 +221,14 @@
   },
   {
     "id": "w2w-c10-011",
-    "text": "What had inspired Jimmy to create the drawing?",
+    "text": "Jimmy's drawing was inspired by his thoughts about leaving prison. What does this suggest about the role of hope?",
     "options": {
-      "A": "A prison competition",
-      "B": "Thinking about leaving prison soon",
-      "C": "A book he had read",
-      "D": "A visit from his family"
+      "A": "Hope guarantees that release will happen immediately.",
+      "B": "Hope makes personal responsibility unnecessary.",
+      "C": "Hope can help a person imagine a future beyond present circumstances.",
+      "D": "Hope prevents people from remembering past choices."
     },
-    "correctAnswer": "B",
+    "correctAnswer": "C",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -245,12 +245,12 @@
     "id": "w2w-c10-012",
     "text": "Jimmy's imprisonment for drug trafficking gives context to the chapter's discussion of change because it shows",
     "options": {
-      "A": "that imprisonment alone guarantees a person will change.",
-      "B": "how a person's earlier choices can have serious consequences while leaving room for later reform.",
-      "C": "that a person's past permanently removes the possibility of growth.",
-      "D": "that personal responsibility matters only after release."
+      "A": "that imprisonment by itself guarantees reform.",
+      "B": "that a person's past makes future improvement impossible.",
+      "C": "that responsibility matters only after release.",
+      "D": "how earlier choices can have serious consequences while still leaving room for personal growth."
     },
-    "correctAnswer": "C",
+    "correctAnswer": "D",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -265,34 +265,12 @@
   },
   {
     "id": "w2w-c10-013",
-    "text": "How long was Jimmy sentenced to prison?",
+    "text": "What is the most relevant effect of mentioning the length of Jimmy's sentence?",
     "options": {
-      "A": "Five years",
-      "B": "Fifteen years",
-      "C": "Ten years",
-      "D": "Twenty years"
-    },
-    "correctAnswer": "B",
-    "examType": "jamb",
-    "subject": "english-language",
-    "year": 2027,
-    "educationLevel": "senior_secondary",
-    "topic": "Wounds to Wings - Chapter Ten: The Cost of Freedom",
-    "chapter": 10,
-    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Ten: The Cost of Freedom",
-    "provenance": {
-      "reviewStatus": "reviewed",
-      "sourceType": "book"
-    }
-  },
-  {
-    "id": "w2w-c10-014",
-    "text": "Jimmy's admission that he still struggles to maintain change is important because it presents personal reform as",
-    "options": {
-      "A": "a single decision after which old habits disappear immediately.",
-      "B": "a continuing process that can involve setbacks and requires sustained effort.",
-      "C": "something that depends entirely on other people changing first.",
-      "D": "impossible whenever a person has made serious mistakes."
+      "A": "It gives a concrete sense of the seriousness and duration of the consequences he faces.",
+      "B": "It proves that every inmate receives the same sentence.",
+      "C": "It explains why Jimmy became an artist.",
+      "D": "It establishes that his sentence will automatically be reduced."
     },
     "correctAnswer": "A",
     "examType": "jamb",
@@ -308,13 +286,35 @@
     }
   },
   {
-    "id": "w2w-c10-015",
-    "text": "What principle underlies Ade's advice to replace an unwanted habit with a positive one?",
+    "id": "w2w-c10-014",
+    "text": "Jimmy's admission that he still struggles to maintain change presents reform as",
     "options": {
-      "A": "a habit is best changed by denying that it exists.",
-      "B": "a person should wait until the habit disappears on its own.",
-      "C": "building a constructive replacement can make it easier to move away from an unwanted habit.",
-      "D": "changing a habit requires avoiding every new activity."
+      "A": "a single decision after which old habits disappear instantly.",
+      "B": "an ongoing process that requires effort, patience and persistence.",
+      "C": "something that depends entirely on other people changing first.",
+      "D": "impossible for anyone who has made serious mistakes."
+    },
+    "correctAnswer": "B",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Ten: The Cost of Freedom",
+    "chapter": 10,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Ten: The Cost of Freedom",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c10-015",
+    "text": "Ade's advice to replace an unwanted habit with a positive one is based on the idea that",
+    "options": {
+      "A": "denying a habit exists is enough to end it.",
+      "B": "a person should wait passively for the habit to disappear.",
+      "C": "building a constructive alternative can help redirect repeated behaviour.",
+      "D": "every new activity is a distraction from self-improvement."
     },
     "correctAnswer": "C",
     "examType": "jamb",
@@ -331,12 +331,12 @@
   },
   {
     "id": "w2w-c10-016",
-    "text": "According to Ade, where are habits deeply seated?",
+    "text": "Ade's explanation that habits are deeply seated in the mind and brain is used to emphasise that",
     "options": {
-      "A": "In the hands",
-      "B": "In the eyes",
-      "C": "In the muscles",
-      "D": "In the mind and brain"
+      "A": "habits are changed simply by making a public promise.",
+      "B": "habits are controlled entirely by other people.",
+      "C": "old habits disappear whenever a person changes location.",
+      "D": "changing established patterns takes deliberate and repeated effort."
     },
     "correctAnswer": "D",
     "examType": "jamb",
@@ -353,12 +353,12 @@
   },
   {
     "id": "w2w-c10-017",
-    "text": "What does the discussion of repeated negative self-talk suggest about the influence of words on behaviour?",
+    "text": "The discussion of repeated negative self-talk suggests that",
     "options": {
-      "A": "repeated negative self-talk can reinforce unhelpful patterns of thought.",
-      "B": "words have no influence on how a person thinks or behaves.",
-      "C": "positive statements automatically solve every difficulty.",
-      "D": "people should never reflect on their own behaviour."
+      "A": "the way people speak to themselves can reinforce unhelpful patterns of thought.",
+      "B": "negative statements always make people more successful.",
+      "C": "words have no relationship to a person's outlook.",
+      "D": "positive statements alone solve every difficulty."
     },
     "correctAnswer": "A",
     "examType": "jamb",
@@ -375,12 +375,12 @@
   },
   {
     "id": "w2w-c10-018",
-    "text": "What positive activity did Ade suggest Jimmy could use to build a new habit?",
+    "text": "Ade's suggestion that Jimmy use regular exercise as a positive activity illustrates",
     "options": {
-      "A": "Watching television",
-      "B": "Regular exercise",
-      "C": "Sleeping throughout the day",
-      "D": "Avoiding all conversation"
+      "A": "that physical activity is a punishment for past mistakes.",
+      "B": "how a constructive routine can provide an alternative use of time and energy.",
+      "C": "that exercise can replace every other form of support.",
+      "D": "that people should avoid developing more than one habit."
     },
     "correctAnswer": "B",
     "examType": "jamb",
@@ -397,14 +397,14 @@
   },
   {
     "id": "w2w-c10-019",
-    "text": "What was the purpose of Ade's suggestion to replace and regularly review written statements?",
+    "text": "Why does Ade recommend replacing negative written statements and reviewing the new list regularly?",
     "options": {
-      "A": "he wanted Jimmy to keep the negative statements as a permanent reminder.",
-      "B": "he advised Jimmy to memorise the negative list before making changes.",
-      "C": "he suggested that Jimmy stop writing anything down.",
-      "D": "he wanted Jimmy to replace negative statements with positive ones and review the new list regularly."
+      "A": "To preserve the negative statements as a permanent record.",
+      "B": "To prove that writing alone guarantees immediate change.",
+      "C": "To help reinforce more constructive messages through repeated reflection.",
+      "D": "To avoid thinking about behaviour altogether."
     },
-    "correctAnswer": "D",
+    "correctAnswer": "C",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -419,78 +419,12 @@
   },
   {
     "id": "w2w-c10-020",
-    "text": "Why did Ade recommend connecting with people who had already changed successfully?",
+    "text": "Ade's advice to connect with people who have successfully changed recognises the value of",
     "options": {
-      "A": "people who have changed successfully can offer useful examples and encouragement.",
-      "B": "a person should avoid anyone who has faced similar difficulties.",
-      "C": "only people with no past mistakes can offer guidance.",
-      "D": "personal change is possible only through isolation."
-    },
-    "correctAnswer": "A",
-    "examType": "jamb",
-    "subject": "english-language",
-    "year": 2027,
-    "educationLevel": "senior_secondary",
-    "topic": "Wounds to Wings - Chapter Ten: The Cost of Freedom",
-    "chapter": 10,
-    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Ten: The Cost of Freedom",
-    "provenance": {
-      "reviewStatus": "reviewed",
-      "sourceType": "book"
-    }
-  },
-  {
-    "id": "w2w-c10-021",
-    "text": "What habit did Ade say he had replaced with reading books?",
-    "options": {
-      "A": "Playing football",
-      "B": "Eating sweets",
-      "C": "Watching non-educational programmes",
-      "D": "Listening to music"
-    },
-    "correctAnswer": "C",
-    "examType": "jamb",
-    "subject": "english-language",
-    "year": 2027,
-    "educationLevel": "senior_secondary",
-    "topic": "Wounds to Wings - Chapter Ten: The Cost of Freedom",
-    "chapter": 10,
-    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Ten: The Cost of Freedom",
-    "provenance": {
-      "reviewStatus": "reviewed",
-      "sourceType": "book"
-    }
-  },
-  {
-    "id": "w2w-c10-022",
-    "text": "What broader meaning of freedom emerges from Ade's reflection on dreams and talents behind prison walls?",
-    "options": {
-      "A": "freedom can also involve having the opportunity to develop and express one's abilities.",
-      "B": "freedom means having enough money to travel.",
-      "C": "freedom is determined only by a person's physical location.",
-      "D": "talent becomes meaningless whenever a person faces restrictions."
-    },
-    "correctAnswer": "A",
-    "examType": "jamb",
-    "subject": "english-language",
-    "year": 2027,
-    "educationLevel": "senior_secondary",
-    "topic": "Wounds to Wings - Chapter Ten: The Cost of Freedom",
-    "chapter": 10,
-    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Ten: The Cost of Freedom",
-    "provenance": {
-      "reviewStatus": "reviewed",
-      "sourceType": "book"
-    }
-  },
-  {
-    "id": "w2w-c10-023",
-    "text": "What did an inmate quote when Ade wondered what message he would send to people outside?",
-    "options": {
-      "A": "A saying by Steve Jobs",
-      "B": "A Yoruba proverb",
-      "C": "A line from Jimmy's drawing",
-      "D": "A statement by Mahatma Gandhi about freedom"
+      "A": "isolating oneself from anyone with similar experiences.",
+      "B": "following every suggestion without thinking critically.",
+      "C": "seeking advice only from people who have never made mistakes.",
+      "D": "learning from positive examples and receiving encouragement."
     },
     "correctAnswer": "D",
     "examType": "jamb",
@@ -506,13 +440,57 @@
     }
   },
   {
-    "id": "w2w-c10-024",
-    "text": "Why was the last prison wing treated differently during the visit?",
+    "id": "w2w-c10-021",
+    "text": "Ade's account of replacing non-educational television programmes with reading mainly serves to",
     "options": {
-      "A": "It was the prison library",
-      "B": "It was where visitors ate",
-      "C": "It was a special holding centre for high-risk profiles",
-      "D": "It was reserved for prison officers"
+      "A": "illustrate how he applied habit replacement in his own life.",
+      "B": "claim that all television programmes are harmful.",
+      "C": "suggest that reading guarantees academic success.",
+      "D": "show that entertainment should never be allowed."
+    },
+    "correctAnswer": "A",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Ten: The Cost of Freedom",
+    "chapter": 10,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Ten: The Cost of Freedom",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c10-022",
+    "text": "Ade's reflection on dreams and talents behind prison walls broadens the meaning of freedom by suggesting that",
+    "options": {
+      "A": "freedom is determined only by physical location.",
+      "B": "having opportunities to develop and use one's abilities is also an important dimension of freedom.",
+      "C": "talent becomes worthless whenever someone faces restrictions.",
+      "D": "financial success is the only form of independence."
+    },
+    "correctAnswer": "B",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Ten: The Cost of Freedom",
+    "chapter": 10,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Ten: The Cost of Freedom",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c10-023",
+    "text": "The quotation about freedom attributed to Mahatma Gandhi is included mainly to",
+    "options": {
+      "A": "provide a detailed account of Gandhi's life.",
+      "B": "suggest that famous quotations remove the need for personal reflection.",
+      "C": "introduce a wider perspective on freedom beyond the immediate prison setting.",
+      "D": "prove that all inmates share the same opinion."
     },
     "correctAnswer": "C",
     "examType": "jamb",
@@ -528,13 +506,35 @@
     }
   },
   {
-    "id": "w2w-c10-025",
-    "text": "What does Jimmy's later progress suggest about the process of changing established habits?",
+    "id": "w2w-c10-024",
+    "text": "Why is the final prison wing treated differently during the visit?",
     "options": {
-      "A": "that sustained change is possible when a person consistently practises new habits.",
-      "B": "that difficult circumstances always prevent people from changing.",
-      "C": "that prison rules alone are enough to transform every inmate.",
-      "D": "that a person must avoid all contact with others to change."
+      "A": "It contains the prison library.",
+      "B": "It is reserved for visitors' meals.",
+      "C": "It is where prison officers live.",
+      "D": "It is described as a special holding centre for people considered high-risk."
+    },
+    "correctAnswer": "D",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Ten: The Cost of Freedom",
+    "chapter": 10,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Ten: The Cost of Freedom",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c10-025",
+    "text": "Jimmy's later progress, as presented in the chapter, most strongly supports the idea that",
+    "options": {
+      "A": "lasting change can develop through consistent practice of new habits.",
+      "B": "prison rules alone transform every person.",
+      "C": "people can change only when all difficulties disappear.",
+      "D": "a single conversation is sufficient to remove every old habit."
     },
     "correctAnswer": "A",
     "examType": "jamb",
