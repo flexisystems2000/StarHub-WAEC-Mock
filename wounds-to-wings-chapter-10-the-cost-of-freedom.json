@@ -1,0 +1,552 @@
+[
+  {
+    "id": "w2w-c10-001",
+    "text": "What is the title of Chapter Ten?",
+    "options": {
+      "A": "The Cost of Freedom",
+      "B": "Collision",
+      "C": "The Written Words",
+      "D": "The Four Letters of Love"
+    },
+    "correctAnswer": "A",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Ten: The Cost of Freedom",
+    "chapter": 10,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Ten: The Cost of Freedom",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c10-002",
+    "text": "Where did Ade, Mrs Bunmi, Mr Nagoma and Simi go?",
+    "options": {
+      "A": "A university",
+      "B": "A hospital",
+      "C": "A prison",
+      "D": "A police station"
+    },
+    "correctAnswer": "C",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Ten: The Cost of Freedom",
+    "chapter": 10,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Ten: The Cost of Freedom",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c10-003",
+    "text": "Who guided the visitors through the prison?",
+    "options": {
+      "A": "Officer Otche",
+      "B": "Officer Duke",
+      "C": "Officer Nagoma",
+      "D": "Officer Jimmy"
+    },
+    "correctAnswer": "B",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Ten: The Cost of Freedom",
+    "chapter": 10,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Ten: The Cost of Freedom",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c10-004",
+    "text": "What did the visitors have to present at the entrance?",
+    "options": {
+      "A": "Their school certificates",
+      "B": "Their travel tickets",
+      "C": "Their medical reports",
+      "D": "Identification documents"
+    },
+    "correctAnswer": "D",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Ten: The Cost of Freedom",
+    "chapter": 10,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Ten: The Cost of Freedom",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c10-005",
+    "text": "Why were the visitors asked not to take photographs or videos?",
+    "options": {
+      "A": "Photography and video recording were not allowed",
+      "B": "The prison had no electricity",
+      "C": "The inmates requested privacy",
+      "D": "Their phones were out of service"
+    },
+    "correctAnswer": "A",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Ten: The Cost of Freedom",
+    "chapter": 10,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Ten: The Cost of Freedom",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c10-006",
+    "text": "Why did Officer Duke ask them to remove tins and cans from their gifts?",
+    "options": {
+      "A": "They were too heavy to carry",
+      "B": "They could spoil the food",
+      "C": "They could be used as weapons by inmates",
+      "D": "They were not permitted as gifts anywhere"
+    },
+    "correctAnswer": "C",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Ten: The Cost of Freedom",
+    "chapter": 10,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Ten: The Cost of Freedom",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c10-007",
+    "text": "How many inmates were initially housed in the first cell room?",
+    "options": {
+      "A": "Two",
+      "B": "Four",
+      "C": "Six",
+      "D": "Eight"
+    },
+    "correctAnswer": "B",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Ten: The Cost of Freedom",
+    "chapter": 10,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Ten: The Cost of Freedom",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c10-008",
+    "text": "Which inmate was described as having a great sense of humour?",
+    "options": {
+      "A": "Tope",
+      "B": "Jimmy",
+      "C": "Bayo",
+      "D": "Emeka"
+    },
+    "correctAnswer": "D",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Ten: The Cost of Freedom",
+    "chapter": 10,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Ten: The Cost of Freedom",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c10-009",
+    "text": "Who was identified as the artist among the inmates?",
+    "options": {
+      "A": "Jimmy",
+      "B": "Tope",
+      "C": "Bayo",
+      "D": "Emeka"
+    },
+    "correctAnswer": "A",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Ten: The Cost of Freedom",
+    "chapter": 10,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Ten: The Cost of Freedom",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c10-010",
+    "text": "What words appeared in Jimmy's drawing?",
+    "options": {
+      "A": "A New Beginning",
+      "B": "Hope for Tomorrow",
+      "C": "Home Again",
+      "D": "Freedom Is Life"
+    },
+    "correctAnswer": "C",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Ten: The Cost of Freedom",
+    "chapter": 10,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Ten: The Cost of Freedom",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c10-011",
+    "text": "What had inspired Jimmy to create the drawing?",
+    "options": {
+      "A": "A prison competition",
+      "B": "A book he had read",
+      "C": "A visit from his family",
+      "D": "Thinking about leaving prison soon"
+    },
+    "correctAnswer": "D",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Ten: The Cost of Freedom",
+    "chapter": 10,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Ten: The Cost of Freedom",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c10-012",
+    "text": "What offence had led to Jimmy's imprisonment?",
+    "options": {
+      "A": "Robbery",
+      "B": "Drug trafficking involving cocaine",
+      "C": "Fraud",
+      "D": "Assault"
+    },
+    "correctAnswer": "B",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Ten: The Cost of Freedom",
+    "chapter": 10,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Ten: The Cost of Freedom",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c10-013",
+    "text": "How long was Jimmy sentenced to prison?",
+    "options": {
+      "A": "Five years",
+      "B": "Ten years",
+      "C": "Fifteen years",
+      "D": "Twenty years"
+    },
+    "correctAnswer": "C",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Ten: The Cost of Freedom",
+    "chapter": 10,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Ten: The Cost of Freedom",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c10-014",
+    "text": "What did Jimmy tell Ade he struggled with?",
+    "options": {
+      "A": "Returning to cocaine use despite trying to change",
+      "B": "Learning to draw",
+      "C": "Finding a job in prison",
+      "D": "Communicating with his family"
+    },
+    "correctAnswer": "A",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Ten: The Cost of Freedom",
+    "chapter": 10,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Ten: The Cost of Freedom",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c10-015",
+    "text": "According to Ade, what should a person do instead of merely fighting a habit?",
+    "options": {
+      "A": "Ignore it completely",
+      "B": "Change their environment only",
+      "C": "Wait for the habit to disappear",
+      "D": "Replace it with a positive habit"
+    },
+    "correctAnswer": "D",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Ten: The Cost of Freedom",
+    "chapter": 10,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Ten: The Cost of Freedom",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c10-016",
+    "text": "According to Ade, where are habits deeply seated?",
+    "options": {
+      "A": "In the hands",
+      "B": "In the mind and brain",
+      "C": "In the eyes",
+      "D": "In the muscles"
+    },
+    "correctAnswer": "B",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Ten: The Cost of Freedom",
+    "chapter": 10,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Ten: The Cost of Freedom",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c10-017",
+    "text": "What did Ade say repeated negative words could do?",
+    "options": {
+      "A": "Make a person forget the past",
+      "B": "Automatically remove a habit",
+      "C": "Register in the subconscious and reinforce unwanted impulses",
+      "D": "Prevent a person from learning"
+    },
+    "correctAnswer": "C",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Ten: The Cost of Freedom",
+    "chapter": 10,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Ten: The Cost of Freedom",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c10-018",
+    "text": "What positive activity did Ade suggest Jimmy could use to build a new habit?",
+    "options": {
+      "A": "Regular exercise",
+      "B": "Watching television",
+      "C": "Sleeping throughout the day",
+      "D": "Avoiding all conversation"
+    },
+    "correctAnswer": "A",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Ten: The Cost of Freedom",
+    "chapter": 10,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Ten: The Cost of Freedom",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c10-019",
+    "text": "What did Ade advise Jimmy to do with his written lists?",
+    "options": {
+      "A": "Keep both lists hidden",
+      "B": "Memorise only the negative list",
+      "C": "Throw away both lists immediately",
+      "D": "Replace the negative list and review the positive statements daily"
+    },
+    "correctAnswer": "D",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Ten: The Cost of Freedom",
+    "chapter": 10,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Ten: The Cost of Freedom",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c10-020",
+    "text": "What else did Ade recommend to support Jimmy's change?",
+    "options": {
+      "A": "Avoid meeting anyone",
+      "B": "Connect with people who had achieved a similar goal",
+      "C": "Stop all physical activity",
+      "D": "Depend only on willpower"
+    },
+    "correctAnswer": "B",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Ten: The Cost of Freedom",
+    "chapter": 10,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Ten: The Cost of Freedom",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c10-021",
+    "text": "What habit did Ade say he had replaced with reading books?",
+    "options": {
+      "A": "Playing football",
+      "B": "Eating sweets",
+      "C": "Watching non-educational programmes",
+      "D": "Listening to music"
+    },
+    "correctAnswer": "C",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Ten: The Cost of Freedom",
+    "chapter": 10,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Ten: The Cost of Freedom",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c10-022",
+    "text": "What did Ade imagine were being deprived of time behind the prison bars?",
+    "options": {
+      "A": "Dreams and talents yet to be expressed",
+      "B": "Only material possessions",
+      "C": "Opportunities to travel abroad",
+      "D": "Places to build houses"
+    },
+    "correctAnswer": "A",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Ten: The Cost of Freedom",
+    "chapter": 10,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Ten: The Cost of Freedom",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c10-023",
+    "text": "What did an inmate quote when Ade wondered what message he would send to people outside?",
+    "options": {
+      "A": "A saying by Steve Jobs",
+      "B": "A Yoruba proverb",
+      "C": "A statement by Mahatma Gandhi about freedom",
+      "D": "A line from Jimmy's drawing"
+    },
+    "correctAnswer": "C",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Ten: The Cost of Freedom",
+    "chapter": 10,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Ten: The Cost of Freedom",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c10-024",
+    "text": "Why was the last prison wing treated differently during the visit?",
+    "options": {
+      "A": "It was the prison library",
+      "B": "It was a special holding centre for high-risk profiles",
+      "C": "It was where visitors ate",
+      "D": "It was reserved for prison officers"
+    },
+    "correctAnswer": "B",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Ten: The Cost of Freedom",
+    "chapter": 10,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Ten: The Cost of Freedom",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c10-025",
+    "text": "Who did Ade recognise in the final cell, causing him great shock?",
+    "options": {
+      "A": "Jimmy",
+      "B": "Emeka",
+      "C": "Officer Duke",
+      "D": "Jerry"
+    },
+    "correctAnswer": "D",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Ten: The Cost of Freedom",
+    "chapter": 10,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Ten: The Cost of Freedom",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  }
+]
