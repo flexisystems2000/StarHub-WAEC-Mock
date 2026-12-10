@@ -23,14 +23,14 @@
   },
   {
     "id": "w2w-c2-002",
-    "text": "What news did Uncle Deji give Ade?",
+    "text": "Uncle Deji's announcement that the doctors could not save Ade's father marks a turning point because Ade must now",
     "options": {
-      "A": "His father had been discharged",
-      "B": "His father had been transferred",
-      "C": "The family was going home together",
-      "D": "The doctors could not save his father"
+      "A": "face the loss of his father and the uncertainty that follows it.",
+      "B": "prepare to take his father home after a short recovery.",
+      "C": "decide which hospital should continue the treatment.",
+      "D": "return to the planned excursion without his father."
     },
-    "correctAnswer": "D",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -89,14 +89,14 @@
   },
   {
     "id": "w2w-c2-005",
-    "text": "Where was Ade's father's body taken from the hospital?",
+    "text": "The transfer of Ade's father's body to the morgue confirms that the hospital visit has changed from an attempt to obtain treatment into",
     "options": {
-      "A": "To the family house",
-      "B": "To the morgue",
-      "C": "To the police station",
-      "D": "To the church"
+      "A": "the beginning of the family's arrangements after his death.",
+      "B": "a temporary delay before the father is discharged.",
+      "C": "a routine transfer to another specialist ward.",
+      "D": "a decision to continue the original family celebration."
     },
-    "correctAnswer": "B",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -177,14 +177,14 @@
   },
   {
     "id": "w2w-c2-009",
-    "text": "How many men left home for the hospital, according to Ade's reflection?",
+    "text": "Ade's reflection that three men left for the hospital but only two returned most strongly emphasises",
     "options": {
-      "A": "Two",
-      "B": "Three",
-      "C": "Four",
-      "D": "Five"
+      "A": "the irreversible absence created by his father's death.",
+      "B": "the difficulty of finding transport for the family.",
+      "C": "Uncle Deji's reluctance to remain at the hospital.",
+      "D": "Ade's uncertainty about who had accompanied them."
     },
-    "correctAnswer": "B",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
