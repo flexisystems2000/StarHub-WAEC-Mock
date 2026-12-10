@@ -113,12 +113,12 @@
     "id": "w2w-c8-006",
     "text": "Her reflection on genuine and conditional love suggests that support is most meaningful when it?",
     "options": {
-      "A": "The difference between wealth and poverty",
-      "B": "The difference between business and politics",
-      "C": "The difference between genuine love and conditional love",
+      "A": "The difference between genuine love and conditional love",
+      "B": "The difference between wealth and poverty",
+      "C": "The difference between business and politics",
       "D": "The difference between fear and anger"
     },
-    "correctAnswer": "C",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -378,11 +378,11 @@
     "text": "Barrister Jide's statement about silence and corruption argues that refusing to speak can?",
     "options": {
       "A": "Avoiding unnecessary conflict",
-      "B": "Protecting innocent people",
-      "C": "Respecting authority",
-      "D": "Permitting it to continue"
+      "B": "Permitting it to continue",
+      "C": "Protecting innocent people",
+      "D": "Respecting authority"
     },
-    "correctAnswer": "D",
+    "correctAnswer": "B",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
