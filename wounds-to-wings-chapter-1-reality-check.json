@@ -1,14 +1,14 @@
 [
   {
     "id": "w2w-c1-001",
-    "text": "The journey to the zoo was interrupted by a medical emergency. What does this contrast most clearly show about the family's plans?",
+    "text": "The journey to the zoo was intended to mark which event in Ade's life?",
     "options": {
-      "A": "The family had chosen an unsuitable place to celebrate Ade's results.",
-      "B": "Ade's examination success had made the adults careless about travelling.",
-      "C": "A carefully planned celebration can be overtaken by an unexpected event requiring immediate attention.",
-      "D": "The emergency was part of the original plan for the day."
+      "A": "His father's return from a long journey",
+      "B": "His success in the West African Examinations Council examination",
+      "C": "Uncle Deji's birthday celebration",
+      "D": "His selection for a talent-hunt competition"
     },
-    "correctAnswer": "C",
+    "correctAnswer": "B",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -17,18 +17,18 @@
     "chapter": 1,
     "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter One: Reality Check",
     "provenance": {
-      "reviewStatus": "reviewed",
+      "reviewStatus": "editorially-revised; source-checked against available chapter scan",
       "sourceType": "book"
     }
   },
   {
     "id": "w2w-c1-002",
-    "text": "What had the trip been intended to celebrate?",
+    "text": "The opening recollection is narrated mainly from the perspective of someone who is",
     "options": {
-      "A": "His father's birthday",
-      "B": "Uncle Deji's promotion",
-      "C": "Ade's excellent WAEC results",
-      "D": "Jerry's talent-hunt success"
+      "A": "watching the emergency as a hospital worker",
+      "B": "hearing the story from Uncle Deji years later",
+      "C": "remembering a frightening event that changed his life",
+      "D": "describing an incident involving a stranger"
     },
     "correctAnswer": "C",
     "examType": "jamb",
@@ -39,18 +39,18 @@
     "chapter": 1,
     "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter One: Reality Check",
     "provenance": {
-      "reviewStatus": "reviewed",
+      "reviewStatus": "editorially-revised; source-checked against available chapter scan",
       "sourceType": "book"
     }
   },
   {
     "id": "w2w-c1-003",
-    "text": "The contrast between Ade's excellent examination results and the emergency during the trip mainly highlights that",
+    "text": "The sudden seizure is important to the plot because it",
     "options": {
-      "A": "the chapter contrasts academic achievement with the unpredictability of life.",
-      "B": "It suggests that examination results determine how a family responds to a crisis.",
-      "C": "It presents celebration as a distraction from serious responsibilities.",
-      "D": "It argues that success is meaningful only when shared publicly."
+      "A": "turns a joyful family outing into an urgent crisis",
+      "B": "reveals that the family had planned to visit the hospital",
+      "C": "causes Ade to abandon his examination results",
+      "D": "brings Jerry into the journey to the zoo"
     },
     "correctAnswer": "A",
     "examType": "jamb",
@@ -61,20 +61,20 @@
     "chapter": 1,
     "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter One: Reality Check",
     "provenance": {
-      "reviewStatus": "reviewed",
+      "reviewStatus": "editorially-revised; source-checked against available chapter scan",
       "sourceType": "book"
     }
   },
   {
     "id": "w2w-c1-004",
-    "text": "The father's sudden seizure changes the direction of the chapter because it forces the family to",
+    "text": "Uncle Deji's actions during the emergency suggest that he is",
     "options": {
-      "A": "continue to the zoo while waiting for the symptoms to pass.",
-      "B": "postpone the celebration and respond to an urgent health crisis.",
-      "C": "ask Ade to take responsibility for the journey.",
-      "D": "return home without seeking medical assistance."
+      "A": "more concerned about keeping the celebration on schedule",
+      "B": "reluctant to take responsibility without instructions",
+      "C": "uncertain whether the situation requires immediate help",
+      "D": "able to act decisively when circumstances demand it"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "D",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -83,20 +83,20 @@
     "chapter": 1,
     "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter One: Reality Check",
     "provenance": {
-      "reviewStatus": "reviewed",
+      "reviewStatus": "editorially-revised; source-checked against available chapter scan",
       "sourceType": "book"
     }
   },
   {
     "id": "w2w-c1-005",
-    "text": "Uncle Deji's response to the emergency chiefly shows that he",
+    "text": "Ade's thoughts while waiting outside the ward reveal that he",
     "options": {
-      "A": "acted promptly and accepted responsibility when the situation became urgent.",
-      "B": "tried to keep the original plan despite the emergency.",
-      "C": "waited for Ade to decide what the adults should do.",
-      "D": "focused on protecting the family's belongings before seeking help."
+      "A": "is mainly worried that the zoo trip will be cancelled",
+      "B": "is struggling with fear and helplessness over his father's condition",
+      "C": "believes the nurses are deliberately delaying treatment",
+      "D": "has already accepted that his father will recover"
     },
-    "correctAnswer": "A",
+    "correctAnswer": "B",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -105,20 +105,20 @@
     "chapter": 1,
     "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter One: Reality Check",
     "provenance": {
-      "reviewStatus": "reviewed",
+      "reviewStatus": "editorially-revised; source-checked against available chapter scan",
       "sourceType": "book"
     }
   },
   {
     "id": "w2w-c1-006",
-    "text": "What did Uncle Deji do after noticing the emergency?",
+    "text": "Ade tries to appear brave while waiting, although inwardly he is afraid. This contrast mainly emphasises",
     "options": {
-      "A": "He took control of the steering and drove to a nearby hospital",
-      "B": "He left the car to find help on foot",
-      "C": "He called Jerry to come",
-      "D": "He continued driving to the zoo"
+      "A": "his wish to impress the hospital staff",
+      "B": "his anger at being left outside the ward",
+      "C": "the difference between outward composure and private distress",
+      "D": "his uncertainty about whether the trip was worthwhile"
     },
-    "correctAnswer": "A",
+    "correctAnswer": "C",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -127,20 +127,20 @@
     "chapter": 1,
     "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter One: Reality Check",
     "provenance": {
-      "reviewStatus": "reviewed",
+      "reviewStatus": "editorially-revised; source-checked against available chapter scan",
       "sourceType": "book"
     }
   },
   {
     "id": "w2w-c1-007",
-    "text": "Ade's reaction outside the ward is best understood as a mixture of",
+    "text": "Ade's wish to 'share my breath' with his father is best understood as an expression of",
     "options": {
-      "A": "anger that the trip had been cancelled",
-      "B": "embarrassment about his examination results",
-      "C": "fear and uncertainty about his father's condition",
-      "D": "relief that he would be travelling alone"
+      "A": "desperate love and a wish to save someone important to him",
+      "B": "resentment that his father had been driving",
+      "C": "confusion about the medical treatment being given",
+      "D": "a belief that breathing is something people can exchange"
     },
-    "correctAnswer": "C",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -149,20 +149,20 @@
     "chapter": 1,
     "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter One: Reality Check",
     "provenance": {
-      "reviewStatus": "reviewed",
+      "reviewStatus": "editorially-revised; source-checked against available chapter scan",
       "sourceType": "book"
     }
   },
   {
     "id": "w2w-c1-008",
-    "text": "What did Ade's father appear unable to do when Ade looked at him on the stretcher?",
+    "text": "When Ade sees that his father wants to speak but cannot, the detail chiefly communicates",
     "options": {
-      "A": "See",
-      "B": "Speak",
-      "C": "Hear",
-      "D": "Move his legs"
+      "A": "the father's anger at the hospital staff",
+      "B": "Ade's lack of interest in what his father has to say",
+      "C": "the family's decision to avoid discussing the emergency",
+      "D": "the seriousness of the moment and the father's distress"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "D",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -171,18 +171,18 @@
     "chapter": 1,
     "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter One: Reality Check",
     "provenance": {
-      "reviewStatus": "reviewed",
+      "reviewStatus": "editorially-revised; source-checked against available chapter scan",
       "sourceType": "book"
     }
   },
   {
     "id": "w2w-c1-009",
-    "text": "What did Ade do while waiting outside the ward?",
+    "text": "The movement from the hospital episode to Jerry's concern about the talent hunt allows the chapter to",
     "options": {
-      "A": "Went back home immediately",
-      "B": "Tried to remain hopeful and reassure himself that his father would survive",
-      "C": "Blamed the nurses",
-      "D": "Started planning another trip"
+      "A": "suggest that Jerry caused the earlier emergency",
+      "B": "shift from a personal family crisis to a discussion of pressure and preparation",
+      "C": "show that Ade has forgotten what happened to his father",
+      "D": "introduce a competition that determines Ade's examination results"
     },
     "correctAnswer": "B",
     "examType": "jamb",
@@ -193,18 +193,18 @@
     "chapter": 1,
     "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter One: Reality Check",
     "provenance": {
-      "reviewStatus": "reviewed",
+      "reviewStatus": "editorially-revised; source-checked against available chapter scan",
       "sourceType": "book"
     }
   },
   {
     "id": "w2w-c1-010",
-    "text": "Jerry's worry about the talent hunt suggests that public support can sometimes",
+    "text": "Jerry's anxiety about the talent hunt is most reasonably linked to his concern that",
     "options": {
-      "A": "place responsibility for a contestant's performance on the supporters.",
-      "B": "remove the need for preparation because confidence is enough.",
-      "C": "create pressure in addition to offering encouragement.",
-      "D": "make contestants lose interest in activities they once enjoyed."
+      "A": "the competition venue may be closed",
+      "B": "his supporters will refuse to attend",
+      "C": "other contestants seem more experienced and preparation time is limited",
+      "D": "Ade intends to compete against him"
     },
     "correctAnswer": "C",
     "examType": "jamb",
@@ -215,20 +215,20 @@
     "chapter": 1,
     "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter One: Reality Check",
     "provenance": {
-      "reviewStatus": "reviewed",
+      "reviewStatus": "editorially-revised; source-checked against available chapter scan",
       "sourceType": "book"
     }
   },
   {
     "id": "w2w-c1-011",
-    "text": "Why did Jerry feel pressured about the competition?",
+    "text": "Ade's advice that Jerry should use pressure rather than try to eliminate it suggests that pressure can",
     "options": {
-      "A": "He had lost his competition form",
-      "B": "He did not know the venue",
-      "C": "His friends had withdrawn",
-      "D": "People had made sacrifices and expressed confidence in him"
+      "A": "be channelled into focused effort instead of being allowed to cause panic",
+      "B": "guarantee victory regardless of preparation",
+      "C": "be transferred entirely to the people offering support",
+      "D": "be avoided by withdrawing from demanding situations"
     },
-    "correctAnswer": "D",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -237,20 +237,20 @@
     "chapter": 1,
     "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter One: Reality Check",
     "provenance": {
-      "reviewStatus": "reviewed",
+      "reviewStatus": "editorially-revised; source-checked against available chapter scan",
       "sourceType": "book"
     }
   },
   {
     "id": "w2w-c1-012",
-    "text": "Which response best reflects Ade's advice to Jerry?",
+    "text": "In the discussion about success, the criticism of people involved in illicit acts is directed mainly at the tendency to",
     "options": {
-      "A": "Spend more time predicting the judges' decisions",
-      "B": "Withdraw because other people expect too much",
-      "C": "Prepare carefully, then concentrate on performing as well as he can",
-      "D": "Blame supporters if the result is disappointing"
+      "A": "judge every person by the work they do",
+      "B": "treat wealth or public status as proof of success regardless of how it is gained",
+      "C": "prefer useful skills to financial rewards",
+      "D": "question whether popular people deserve admiration"
     },
-    "correctAnswer": "C",
+    "correctAnswer": "B",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -259,20 +259,20 @@
     "chapter": 1,
     "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter One: Reality Check",
     "provenance": {
-      "reviewStatus": "reviewed",
+      "reviewStatus": "editorially-revised; source-checked against available chapter scan",
       "sourceType": "book"
     }
   },
   {
     "id": "w2w-c1-013",
-    "text": "Ade's advice about regret encourages a person to",
+    "text": "The father's argument about wealth presents money most nearly as",
     "options": {
-      "A": "treat past mistakes as proof that future effort is pointless.",
-      "B": "use lessons from past experiences to guide present decisions.",
-      "C": "avoid reflection so that earlier disappointments are forgotten.",
-      "D": "wait for other people to correct the consequences of past choices."
+      "A": "the only reliable measure of a person's worth",
+      "B": "a reward that should be pursued before any other goal",
+      "C": "a possible outcome of meaningful work and the desire to make an impact",
+      "D": "evidence that a person has avoided difficult responsibilities"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "C",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -281,20 +281,20 @@
     "chapter": 1,
     "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter One: Reality Check",
     "provenance": {
-      "reviewStatus": "reviewed",
+      "reviewStatus": "editorially-revised; source-checked against available chapter scan",
       "sourceType": "book"
     }
   },
   {
     "id": "w2w-c1-014",
-    "text": "If a student fails an examination but studies differently and tries again, which idea from Ade's father does this demonstrate?",
+    "text": "The athlete analogy is used to distinguish between people who",
     "options": {
-      "A": "Failure can become part of progress when it leads to learning and renewed effort",
-      "B": "Failure proves that the student has no potential",
-      "C": "Success depends mainly on avoiding difficult tasks",
-      "D": "A person should abandon a goal after one setback"
+      "A": "train consistently and those who refuse to compete",
+      "B": "value public recognition and those who avoid attention",
+      "C": "prefer individual effort and those who work in teams",
+      "D": "focus on developing their ability and those who become preoccupied with the reward"
     },
-    "correctAnswer": "A",
+    "correctAnswer": "D",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -303,20 +303,20 @@
     "chapter": 1,
     "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter One: Reality Check",
     "provenance": {
-      "reviewStatus": "reviewed",
+      "reviewStatus": "editorially-revised; source-checked against available chapter scan",
       "sourceType": "book"
     }
   },
   {
     "id": "w2w-c1-015",
-    "text": "According to Ade's father, how should true success be measured?",
+    "text": "The father's warning about what people leave for the next generation broadens the discussion by showing that",
     "options": {
-      "A": "By how many people one defeats",
-      "B": "By the amount of money earned alone",
-      "C": "By how much of one's potential is used",
-      "D": "By how quickly one becomes famous"
+      "A": "personal choices can affect people beyond the person making them",
+      "B": "children should be expected to repeat every decision made by adults",
+      "C": "wealth automatically guarantees a positive legacy",
+      "D": "the opinions of future generations should control every decision"
     },
-    "correctAnswer": "C",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -325,62 +325,18 @@
     "chapter": 1,
     "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter One: Reality Check",
     "provenance": {
-      "reviewStatus": "reviewed",
+      "reviewStatus": "editorially-revised; source-checked against available chapter scan",
       "sourceType": "book"
     }
   },
   {
     "id": "w2w-c1-016",
-    "text": "The reference to Picasso is used mainly to challenge the habit of",
+    "text": "The statement that today's actions may return to affect a person tomorrow reinforces the idea that",
     "options": {
-      "A": "learning from people who have achieved success",
-      "B": "developing skills through regular practice",
-      "C": "choosing a goal that requires patience",
-      "D": "measuring one's potential by comparing oneself with other people"
-    },
-    "correctAnswer": "D",
-    "examType": "jamb",
-    "subject": "english-language",
-    "year": 2027,
-    "educationLevel": "senior_secondary",
-    "topic": "Wounds to Wings - Chapter One: Reality Check",
-    "chapter": 1,
-    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter One: Reality Check",
-    "provenance": {
-      "reviewStatus": "reviewed",
-      "sourceType": "book"
-    }
-  },
-  {
-    "id": "w2w-c1-017",
-    "text": "What did Ade's father recommend alongside determination?",
-    "options": {
-      "A": "Waiting for a major miracle",
-      "B": "Discipline and consistent attention to details",
-      "C": "Doing everything at the last minute",
-      "D": "Working only when motivated"
-    },
-    "correctAnswer": "B",
-    "examType": "jamb",
-    "subject": "english-language",
-    "year": 2027,
-    "educationLevel": "senior_secondary",
-    "topic": "Wounds to Wings - Chapter One: Reality Check",
-    "chapter": 1,
-    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter One: Reality Check",
-    "provenance": {
-      "reviewStatus": "reviewed",
-      "sourceType": "book"
-    }
-  },
-  {
-    "id": "w2w-c1-018",
-    "text": "The ten-day task given to Ara and Agbara is most useful as an illustration of",
-    "options": {
-      "A": "The value of relying on exceptional strength instead of a plan.",
-      "B": "The danger of dividing a large task into smaller responsibilities.",
-      "C": "The advantage of steady progress over postponement and a last-minute rush.",
-      "D": "The need to complete difficult tasks only when help is guaranteed."
+      "A": "consequences are always immediate and predictable",
+      "B": "good intentions remove responsibility for harmful choices",
+      "C": "people should consider the lasting effects of their decisions",
+      "D": "a person's actions matter only when they become famous"
     },
     "correctAnswer": "C",
     "examType": "jamb",
@@ -391,20 +347,64 @@
     "chapter": 1,
     "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter One: Reality Check",
     "provenance": {
-      "reviewStatus": "reviewed",
+      "reviewStatus": "editorially-revised; source-checked against available chapter scan",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c1-017",
+    "text": "The father's account of regretting the time he did not spend with Ade's mother helps explain why he",
+    "options": {
+      "A": "avoids discussing family responsibilities",
+      "B": "makes deliberate efforts to spend time with Ade",
+      "C": "expects Ade to take over the household",
+      "D": "discourages Ade from forming close relationships"
+    },
+    "correctAnswer": "B",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter One: Reality Check",
+    "chapter": 1,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter One: Reality Check",
+    "provenance": {
+      "reviewStatus": "editorially-revised; source-checked against available chapter scan",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c1-018",
+    "text": "The claim that failure occurs along the road to success presents failure as",
+    "options": {
+      "A": "proof that a person lacks ability",
+      "B": "a reason to abandon an ambition permanently",
+      "C": "an event that makes later achievement impossible",
+      "D": "an experience that can test determination and provide lessons"
+    },
+    "correctAnswer": "D",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter One: Reality Check",
+    "chapter": 1,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter One: Reality Check",
+    "provenance": {
+      "reviewStatus": "editorially-revised; source-checked against available chapter scan",
       "sourceType": "book"
     }
   },
   {
     "id": "w2w-c1-019",
-    "text": "A student who follows Ara's example when preparing for an examination would most likely",
+    "text": "The father's comparison of people who use different proportions of their potential challenges the assumption that success should be measured only by",
     "options": {
-      "A": "study a manageable portion consistently instead of postponing all revision.",
-      "B": "wait until the final night and attempt the entire syllabus at once.",
-      "C": "spend the available time planning but never begin the work.",
-      "D": "depend on a last-minute burst of energy rather than a routine."
+      "A": "how fully a person develops and uses their own ability",
+      "B": "the effort required to improve a skill",
+      "C": "how much progress a person makes over time",
+      "D": "how one person's result compares with another person's result"
     },
-    "correctAnswer": "A",
+    "correctAnswer": "D",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -413,20 +413,20 @@
     "chapter": 1,
     "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter One: Reality Check",
     "provenance": {
-      "reviewStatus": "reviewed",
+      "reviewStatus": "editorially-revised; source-checked against available chapter scan",
       "sourceType": "book"
     }
   },
   {
     "id": "w2w-c1-020",
-    "text": "What important difference separates Agbara's approach from Ara's?",
+    "text": "The Picasso example supports the advice that a person should",
     "options": {
-      "A": "Agbara planned carefully, while Ara acted without a plan",
-      "B": "Agbara worked daily, while Ara avoided the task",
-      "C": "Agbara shared the work, while Ara refused assistance",
-      "D": "Agbara postponed action, while Ara made consistent progress"
+      "A": "change fields whenever someone else performs better",
+      "B": "develop personal ability rather than become distracted by envy",
+      "C": "assume that natural talent makes practice unnecessary",
+      "D": "measure achievement by the fame of other people"
     },
-    "correctAnswer": "D",
+    "correctAnswer": "B",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -435,20 +435,20 @@
     "chapter": 1,
     "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter One: Reality Check",
     "provenance": {
-      "reviewStatus": "reviewed",
+      "reviewStatus": "editorially-revised; source-checked against available chapter scan",
       "sourceType": "book"
     }
   },
   {
     "id": "w2w-c1-021",
-    "text": "Why did Agbara fail to complete the task on time?",
+    "text": "The father's emphasis on discipline suggests that determination becomes more effective when it is accompanied by",
     "options": {
-      "A": "The blocks were taken away",
-      "B": "Ara refused to help him",
-      "C": "The consultant changed the destination",
-      "D": "His strength failed while he was trying to move the remaining blocks"
+      "A": "waiting for a sudden opportunity",
+      "B": "setting goals that are too large to measure",
+      "C": "consistent attention to small tasks and details",
+      "D": "working only when the task feels exciting"
     },
-    "correctAnswer": "D",
+    "correctAnswer": "C",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -457,18 +457,18 @@
     "chapter": 1,
     "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter One: Reality Check",
     "provenance": {
-      "reviewStatus": "reviewed",
+      "reviewStatus": "editorially-revised; source-checked against available chapter scan",
       "sourceType": "book"
     }
   },
   {
     "id": "w2w-c1-022",
-    "text": "In the story of the blocks, treating each block as a manageable step would help someone to",
+    "text": "Why does the father advise breaking a large goal into achievable units?",
     "options": {
-      "A": "break a demanding goal into steady steps and begin before time runs out.",
-      "B": "choose only tasks that can be completed without effort.",
-      "C": "wait until pressure becomes intense before taking responsibility.",
-      "D": "depend on confidence rather than planning and consistent work."
+      "A": "It makes steady action possible and reduces the temptation to postpone the work",
+      "B": "It removes the need to remain committed to the overall goal",
+      "C": "It ensures that every task will be completed without effort",
+      "D": "It allows a person to delay difficult parts until the deadline"
     },
     "correctAnswer": "A",
     "examType": "jamb",
@@ -479,62 +479,18 @@
     "chapter": 1,
     "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter One: Reality Check",
     "provenance": {
-      "reviewStatus": "reviewed",
+      "reviewStatus": "editorially-revised; source-checked against available chapter scan",
       "sourceType": "book"
     }
   },
   {
     "id": "w2w-c1-023",
-    "text": "What was the main lesson of the Ara and Agbara story?",
+    "text": "The contrast between Ara and Agbara illustrates that",
     "options": {
-      "A": "Physical strength is always more important than planning",
-      "B": "Consistent preparation and timely action are more reliable than last-minute effort",
-      "C": "A person should wait for a better opportunity",
-      "D": "Large tasks should never be attempted"
-    },
-    "correctAnswer": "B",
-    "examType": "jamb",
-    "subject": "english-language",
-    "year": 2027,
-    "educationLevel": "senior_secondary",
-    "topic": "Wounds to Wings - Chapter One: Reality Check",
-    "chapter": 1,
-    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter One: Reality Check",
-    "provenance": {
-      "reviewStatus": "reviewed",
-      "sourceType": "book"
-    }
-  },
-  {
-    "id": "w2w-c1-024",
-    "text": "What did Ade say about people who support and believe in us?",
-    "options": {
-      "A": "They should be discouraged from helping",
-      "B": "Their sacrifices should motivate us to give our best",
-      "C": "Their expectations should determine every decision",
-      "D": "They should be blamed if we fail"
-    },
-    "correctAnswer": "B",
-    "examType": "jamb",
-    "subject": "english-language",
-    "year": 2027,
-    "educationLevel": "senior_secondary",
-    "topic": "Wounds to Wings - Chapter One: Reality Check",
-    "chapter": 1,
-    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter One: Reality Check",
-    "provenance": {
-      "reviewStatus": "reviewed",
-      "sourceType": "book"
-    }
-  },
-  {
-    "id": "w2w-c1-025",
-    "text": "The chapter's lesson about future opportunities is that readiness is best built by",
-    "options": {
-      "A": "waiting until success is certain before beginning to prepare.",
-      "B": "relying on natural ability instead of developing it.",
-      "C": "using past achievements as a substitute for further effort.",
-      "D": "building readiness through regular preparation before an opportunity arrives."
+      "A": "physical strength is more valuable than careful planning",
+      "B": "working in large bursts is always more efficient than routine effort",
+      "C": "a task should not be attempted unless success is certain",
+      "D": "regular progress can be more dependable than delaying work for a last-minute effort"
     },
     "correctAnswer": "D",
     "examType": "jamb",
@@ -545,7 +501,51 @@
     "chapter": 1,
     "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter One: Reality Check",
     "provenance": {
-      "reviewStatus": "reviewed",
+      "reviewStatus": "editorially-revised; source-checked against available chapter scan",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c1-024",
+    "text": "The consultant's arrival at the agreed deadline is significant because it shows that",
+    "options": {
+      "A": "the quality of the work matters less than the worker's strength",
+      "B": "completing a task after the opportunity has passed may not achieve its intended purpose",
+      "C": "Ara succeeded only because Agbara refused to cooperate",
+      "D": "deadlines are useful only for people who lack determination"
+    },
+    "correctAnswer": "B",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter One: Reality Check",
+    "chapter": 1,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter One: Reality Check",
+    "provenance": {
+      "reviewStatus": "editorially-revised; source-checked against available chapter scan",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c1-025",
+    "text": "The father's statement that hard work should not become self-sabotage means that",
+    "options": {
+      "A": "effort should be directed wisely and consistently, not wasted through avoidable delay",
+      "B": "people should avoid demanding tasks whenever possible",
+      "C": "success depends on doing several tasks at the same time",
+      "D": "planning is a substitute for taking action"
+    },
+    "correctAnswer": "A",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter One: Reality Check",
+    "chapter": 1,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter One: Reality Check",
+    "provenance": {
+      "reviewStatus": "editorially-revised; source-checked against available chapter scan",
       "sourceType": "book"
     }
   }
