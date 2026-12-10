@@ -179,12 +179,12 @@
     "id": "w2w-c11-009",
     "text": "Where was David?",
     "options": {
-      "A": "He was in prison",
-      "B": "He was working at the hospital",
-      "C": "He was at home caring for his mother",
-      "D": "He was abroad on a scholarship"
+      "A": "He was abroad on a scholarship",
+      "B": "He was in prison",
+      "C": "He was working at the hospital",
+      "D": "He was at home caring for his mother"
     },
-    "correctAnswer": "D",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
