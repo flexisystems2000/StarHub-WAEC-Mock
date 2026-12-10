@@ -419,28 +419,6 @@
   },
   {
     "id": "w2w-c3-020",
-    "text": "Why does Ade reconsider buying a cheaper laptop after speaking with Mr Gideon?",
-    "options": {
-      "A": "He no longer needs the practical features.",
-      "B": "He wants to spend his savings on unrelated items.",
-      "C": "He believes used computers cannot be useful.",
-      "D": "He realises that the cheapest option may not meet the requirements of his work."
-    },
-    "correctAnswer": "D",
-    "examType": "jamb",
-    "subject": "english-language",
-    "year": 2027,
-    "educationLevel": "senior_secondary",
-    "topic": "Wounds to Wings - Chapter Three: The Tides",
-    "chapter": 3,
-    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Three: The Tides",
-    "provenance": {
-      "reviewStatus": "reviewed",
-      "sourceType": "book"
-    }
-  },
-  {
-    "id": "w2w-c3-021",
     "text": "What does Mr Fredrick’s offer of financial support suggest about Ade’s conduct?",
     "options": {
       "A": "His visible commitment and explanation of his goal encourage someone to help him.",
@@ -462,7 +440,7 @@
     }
   },
   {
-    "id": "w2w-c3-022",
+    "id": "w2w-c3-021",
     "text": "The Yoruba saying about a child spreading his arms is used to emphasise that",
     "options": {
       "A": "success depends entirely on luck.",
@@ -484,7 +462,7 @@
     }
   },
   {
-    "id": "w2w-c3-023",
+    "id": "w2w-c3-022",
     "text": "What is the significance of Ade planning tasks for the laptop before he receives it?",
     "options": {
       "A": "He assumes that planning can replace learning.",
@@ -506,7 +484,7 @@
     }
   },
   {
-    "id": "w2w-c3-024",
+    "id": "w2w-c3-023",
     "text": "How does Simi differ from David in Ade’s experience of the household?",
     "options": {
       "A": "Both are equally hostile towards him.",
@@ -528,7 +506,7 @@
     }
   },
   {
-    "id": "w2w-c3-025",
+    "id": "w2w-c3-024",
     "text": "David’s response when Ade asks to use his phone mainly reveals",
     "options": {
       "A": "his resentment and unwillingness to treat Ade as part of the family.",
@@ -550,7 +528,7 @@
     }
   },
   {
-    "id": "w2w-c3-026",
+    "id": "w2w-c3-025",
     "text": "Why does Mrs Deji ask Ade and Simi to retrieve items from her car boot before handing over the pay?",
     "options": {
       "A": "She wants them to deliver the items to Mr Gideon.",
@@ -572,7 +550,7 @@
     }
   },
   {
-    "id": "w2w-c3-027",
+    "id": "w2w-c3-026",
     "text": "What makes the revelation about the foodstuffs especially painful for Ade?",
     "options": {
       "A": "He had expected to receive a larger bonus.",
@@ -594,7 +572,7 @@
     }
   },
   {
-    "id": "w2w-c3-028",
+    "id": "w2w-c3-027",
     "text": "Which conclusion is best supported by the conflict over Ade’s wages?",
     "options": {
       "A": "Mrs Deji has no financial responsibilities of her own.",
@@ -616,7 +594,7 @@
     }
   },
   {
-    "id": "w2w-c3-029",
+    "id": "w2w-c3-028",
     "text": "What does the order that Ade stop his training represent in the development of the chapter?",
     "options": {
       "A": "A major setback that forces him away from the path he had begun to build.",
@@ -638,7 +616,7 @@
     }
   },
   {
-    "id": "w2w-c3-030",
+    "id": "w2w-c3-029",
     "text": "Why does Ade eventually become a full-time street hawker?",
     "options": {
       "A": "He prefers street work to every form of education.",
@@ -660,7 +638,7 @@
     }
   },
   {
-    "id": "w2w-c3-031",
+    "id": "w2w-c3-030",
     "text": "What is the effect of Simi bringing Ade medical books every Friday?",
     "options": {
       "A": "It guarantees that he can study effectively despite his workload.",
@@ -682,7 +660,7 @@
     }
   },
   {
-    "id": "w2w-c3-032",
+    "id": "w2w-c3-031",
     "text": "What does Ade’s inability to concentrate on the books after hawking reveal?",
     "options": {
       "A": "He has lost all interest in medicine.",
@@ -704,7 +682,7 @@
     }
   },
   {
-    "id": "w2w-c3-033",
+    "id": "w2w-c3-032",
     "text": "Why is Mr Fredrick’s invitation to Ade significant at the chapter’s close?",
     "options": {
       "A": "It introduces a possible source of guidance and support at a moment when Ade feels overwhelmed.",
