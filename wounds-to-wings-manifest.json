@@ -132,15 +132,40 @@
     "uniqueQuestionStems": true,
     "allAnswerKeysValid": true,
     "globalAnswerDistribution": {
-      "A": 71,
+      "A": 72,
       "B": 70,
       "C": 68,
-      "D": 73
+      "D": 72
     },
     "sourceAudit": {
       "chapter": 11,
       "status": "checked_against_uploaded_pdf",
       "notes": "Chapter 11 question facts checked against the original scanned PDF; six stems clarified. Chapters 1-10 were structurally audited in this pass but were not fully re-verified against every source page."
+    },
+    "editorialRevision": {
+      "date": "2026-12-10",
+      "questionsImproved": 73,
+      "chaptersUpdated": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "focus": [
+        "critical_thinking_and_interpretation",
+        "plausible_distractors"
+      ],
+      "answerKeyCorrections": [
+        "w2w-c10-025"
+      ],
+      "notes": "A targeted editorial pass revised 73 question stems and/or distractor sets across all chapters. Existing question counts and IDs were retained. Chapter 10 question 25 was corrected to key A (Jimmy). This pass improves question construction but does not constitute a complete independent source verification of every question."
     }
   }
 }
