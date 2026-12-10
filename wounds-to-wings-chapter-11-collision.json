@@ -1,12 +1,12 @@
 [
   {
     "id": "w2w-c11-001",
-    "text": "What is the title of Chapter Eleven?",
+    "text": "The title 'Collision' most plausibly points to the chapter's convergence of",
     "options": {
-      "A": "Collision",
-      "B": "The Cost of Freedom",
-      "C": "The Written Words",
-      "D": "The Four Letters of Love"
+      "A": "Ade's medical ambitions, the Deji family's crisis and unresolved tensions from the past.",
+      "B": "a road accident involving every major character.",
+      "C": "a disagreement about the design of the hospital.",
+      "D": "two competing plans for the prison."
     },
     "correctAnswer": "A",
     "examType": "jamb",
@@ -23,12 +23,12 @@
   },
   {
     "id": "w2w-c11-002",
-    "text": "Who brought Ade into the Deji family's home?",
+    "text": "Simi's role in bringing Ade back to the Deji home is significant because it",
     "options": {
-      "A": "Mrs Bunmi",
-      "B": "Simi",
-      "C": "Mr Nagoma",
-      "D": "Dr Eze"
+      "A": "shows that she has forgotten the family's earlier difficulties.",
+      "B": "creates an opportunity for Ade to encounter the family's present hardship and reconnect with them.",
+      "C": "proves that Ade had planned to return all along.",
+      "D": "suggests that Mrs Deji had already recovered."
     },
     "correctAnswer": "B",
     "examType": "jamb",
@@ -45,12 +45,12 @@
   },
   {
     "id": "w2w-c11-003",
-    "text": "What eye condition had Mrs Deji been suffering from?",
+    "text": "Mrs Deji's eye condition is central to the chapter because it",
     "options": {
-      "A": "Cataract",
-      "B": "Glaucoma",
-      "C": "Retinal detachment in both eyes",
-      "D": "Short-sightedness"
+      "A": "provides a setting for a debate about school subjects.",
+      "B": "explains why Simi wants to leave the country.",
+      "C": "brings Ade's medical knowledge and personal history into contact with the family's urgent need.",
+      "D": "shows that the family has no interest in education."
     },
     "correctAnswer": "C",
     "examType": "jamb",
@@ -67,34 +67,12 @@
   },
   {
     "id": "w2w-c11-004",
-    "text": "Which serious condition had Mrs Deji previously undergone surgery for?",
+    "text": "The reference to Mrs Deji's earlier surgery mainly helps readers understand that",
     "options": {
-      "A": "Endophthalmitis",
-      "B": "Astigmatism",
-      "C": "Conjunctivitis",
-      "D": "Colour blindness"
-    },
-    "correctAnswer": "A",
-    "examType": "jamb",
-    "subject": "english-language",
-    "year": 2027,
-    "educationLevel": "senior_secondary",
-    "topic": "Wounds to Wings - Chapter Eleven: Collision",
-    "chapter": 11,
-    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Eleven: Collision",
-    "provenance": {
-      "reviewStatus": "reviewed",
-      "sourceType": "book"
-    }
-  },
-  {
-    "id": "w2w-c11-005",
-    "text": "How long had Mrs Deji been without vision when Simi spoke to Ade?",
-    "options": {
-      "A": "About a week",
-      "B": "About two weeks",
-      "C": "About three months",
-      "D": "Almost a month"
+      "A": "her condition had never required medical attention.",
+      "B": "the family had deliberately refused every form of treatment.",
+      "C": "she had always been able to see normally.",
+      "D": "the current problem followed an earlier serious eye-related illness and treatment."
     },
     "correctAnswer": "D",
     "examType": "jamb",
@@ -110,13 +88,35 @@
     }
   },
   {
-    "id": "w2w-c11-006",
-    "text": "The family's difficulty arranging Mrs Deji's second surgery is presented as the result of",
+    "id": "w2w-c11-005",
+    "text": "The period Mrs Deji had spent without vision before Ade's visit helps establish",
     "options": {
-      "A": "financial exhaustion combined with existing debts and earlier business problems.",
-      "B": "a refusal by the family to consider medical treatment.",
-      "C": "a decision by the hospital to stop treating all patients.",
-      "D": "Mrs Deji's preference to remain without further assessment."
+      "A": "the length of time the family had been dealing with the crisis.",
+      "B": "that her sight had already returned completely.",
+      "C": "that the family had only just discovered the problem that day.",
+      "D": "that the condition had no effect on family life."
+    },
+    "correctAnswer": "A",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Eleven: Collision",
+    "chapter": 11,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Eleven: Collision",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c11-006",
+    "text": "The family's difficulty arranging another operation is attributed mainly to",
+    "options": {
+      "A": "a lack of interest in Mrs Deji's recovery.",
+      "B": "financial strain, existing debts and earlier business difficulties.",
+      "C": "a decision by the hospital to stop offering treatment.",
+      "D": "Mrs Deji's refusal to be assessed."
     },
     "correctAnswer": "B",
     "examType": "jamb",
@@ -133,12 +133,12 @@
   },
   {
     "id": "w2w-c11-007",
-    "text": "The account of Mrs Deji's drink business suggests that the family's financial problems were made worse by",
+    "text": "The account of Mrs Deji's drinks business suggests that the family's financial problems were worsened by",
     "options": {
-      "A": "poor management and deception that undermined the business.",
-      "B": "a decision to close a profitable business to fund a holiday.",
-      "C": "a sudden increase in customers that the family could not serve.",
-      "D": "the family's refusal to sell any products outside their neighbourhood."
+      "A": "a sudden shortage of customers despite successful management.",
+      "B": "the family's decision to close a profitable business for a holiday.",
+      "C": "poor management and deception that damaged the business.",
+      "D": "a refusal to sell products beyond their street."
     },
     "correctAnswer": "C",
     "examType": "jamb",
@@ -155,14 +155,14 @@
   },
   {
     "id": "w2w-c11-008",
-    "text": "What had happened to Simi's father, Uncle Deji?",
+    "text": "Uncle Deji's struggle with addiction is relevant to the family's situation because it",
     "options": {
-      "A": "He was struggling with addiction",
-      "B": "He had become a doctor",
-      "C": "He had travelled on a scholarship",
-      "D": "He was working at Ade's hospital"
+      "A": "means he has become the main source of financial support.",
+      "B": "has no effect on the responsibilities faced by the household.",
+      "C": "explains why David has returned from abroad.",
+      "D": "adds another difficulty to an already strained family situation."
     },
-    "correctAnswer": "A",
+    "correctAnswer": "D",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -177,12 +177,34 @@
   },
   {
     "id": "w2w-c11-009",
-    "text": "David's absence abroad helps explain the family's situation because it means",
+    "text": "David's absence abroad helps explain the family's circumstances because",
     "options": {
-      "A": "he has permanently ended his relationship with his mother.",
-      "B": "he has already arranged and paid for the entire surgery.",
-      "C": "he is working at the hospital where Mrs Deji is being treated.",
+      "A": "he has permanently rejected his mother.",
+      "B": "he has already paid every expense connected with the treatment.",
+      "C": "he is working at the hospital.",
       "D": "he is not physically present to share the immediate responsibilities at home."
+    },
+    "correctAnswer": "D",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Eleven: Collision",
+    "chapter": 11,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Eleven: Collision",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c11-010",
+    "text": "Ade's use of a B-scan in the chapter primarily shows",
+    "options": {
+      "A": "his effort to assess Mrs Deji's condition rather than rely on assumptions.",
+      "B": "that he can guarantee the outcome of any procedure.",
+      "C": "that the family no longer needs specialist care.",
+      "D": "that the examination was intended to replace all further assessment."
     },
     "correctAnswer": "A",
     "examType": "jamb",
@@ -198,35 +220,13 @@
     }
   },
   {
-    "id": "w2w-c11-010",
-    "text": "What test did Ade conduct to examine Mrs Deji's eyes?",
-    "options": {
-      "A": "An X-ray",
-      "B": "A blood test",
-      "C": "A B-scan ultrasound",
-      "D": "An ECG"
-    },
-    "correctAnswer": "C",
-    "examType": "jamb",
-    "subject": "english-language",
-    "year": 2027,
-    "educationLevel": "senior_secondary",
-    "topic": "Wounds to Wings - Chapter Eleven: Collision",
-    "chapter": 11,
-    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Eleven: Collision",
-    "provenance": {
-      "reviewStatus": "reviewed",
-      "sourceType": "book"
-    }
-  },
-  {
     "id": "w2w-c11-011",
-    "text": "What did Ade's B-scan examination reveal?",
+    "text": "The finding described after Ade's examination is important to the plot because it",
     "options": {
-      "A": "A normal retina",
-      "B": "Complete retinal detachment in both eyes",
-      "C": "A minor infection only",
-      "D": "A problem with the optic nerve alone"
+      "A": "proves that Mrs Deji's vision is already normal.",
+      "B": "helps explain why the case requires careful specialist attention.",
+      "C": "shows that the family's financial problems have ended.",
+      "D": "means that no further medical discussion is needed."
     },
     "correctAnswer": "B",
     "examType": "jamb",
@@ -243,14 +243,14 @@
   },
   {
     "id": "w2w-c11-012",
-    "text": "What does Ade's reassurance to Simi reveal about how he approached her mother's condition?",
+    "text": "Ade's reassurance to Simi is best interpreted as an attempt to",
     "options": {
-      "A": "he wanted Simi to stop asking questions about her mother.",
-      "B": "he believed the operation had already guaranteed full recovery.",
-      "C": "he was certain that no medical intervention could help.",
-      "D": "he saw a possibility of helping her mother, while recognising that the outcome was not guaranteed."
+      "A": "promise a complete recovery regardless of circumstances.",
+      "B": "discourage Simi from asking questions.",
+      "C": "offer hope while recognising that the outcome is not certain.",
+      "D": "avoid taking any responsibility for helping."
     },
-    "correctAnswer": "D",
+    "correctAnswer": "C",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -265,12 +265,12 @@
   },
   {
     "id": "w2w-c11-013",
-    "text": "What did Ade ask Simi to keep secret?",
+    "text": "Why does Ade ask Simi to keep his involvement in the planned operation secret?",
     "options": {
-      "A": "The family's financial situation",
-      "B": "The fact that David was abroad",
-      "C": "The hospital's location",
-      "D": "His involvement in the planned surgery"
+      "A": "He wants to prevent the family from learning that he knows Simi.",
+      "B": "He is trying to conceal the hospital's existence.",
+      "C": "He believes the operation should happen without the patient's knowledge.",
+      "D": "He intends to surprise the family and avoid drawing attention to his role."
     },
     "correctAnswer": "D",
     "examType": "jamb",
@@ -287,56 +287,12 @@
   },
   {
     "id": "w2w-c11-014",
-    "text": "What estimated chance of vision restoration did Ade present to his medical team?",
+    "text": "Ade's presentation of an estimated chance of restoring vision to his team shows that he",
     "options": {
-      "A": "10%",
-      "B": "30%",
-      "C": "60%",
-      "D": "90%"
-    },
-    "correctAnswer": "B",
-    "examType": "jamb",
-    "subject": "english-language",
-    "year": 2027,
-    "educationLevel": "senior_secondary",
-    "topic": "Wounds to Wings - Chapter Eleven: Collision",
-    "chapter": 11,
-    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Eleven: Collision",
-    "provenance": {
-      "reviewStatus": "reviewed",
-      "sourceType": "book"
-    }
-  },
-  {
-    "id": "w2w-c11-015",
-    "text": "Which specialist was identified as a renowned retina surgeon on Ade's team?",
-    "options": {
-      "A": "Dr Ahmad",
-      "B": "Dr Eze",
-      "C": "Dr Amaka",
-      "D": "Dr Kayode"
-    },
-    "correctAnswer": "C",
-    "examType": "jamb",
-    "subject": "english-language",
-    "year": 2027,
-    "educationLevel": "senior_secondary",
-    "topic": "Wounds to Wings - Chapter Eleven: Collision",
-    "chapter": 11,
-    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Eleven: Collision",
-    "provenance": {
-      "reviewStatus": "reviewed",
-      "sourceType": "book"
-    }
-  },
-  {
-    "id": "w2w-c11-016",
-    "text": "What role did Dr Ahmad have?",
-    "options": {
-      "A": "Anaesthesiologist",
-      "B": "Retina surgeon",
-      "C": "Surgical nurse practitioner",
-      "D": "Hospital administrator"
+      "A": "is treating the outcome as a possibility to be evaluated, not a certainty.",
+      "B": "believes statistics make further assessment unnecessary.",
+      "C": "has already decided that the operation will fail.",
+      "D": "wants the family to make a decision without information."
     },
     "correctAnswer": "A",
     "examType": "jamb",
@@ -352,13 +308,57 @@
     }
   },
   {
-    "id": "w2w-c11-017",
-    "text": "Who conducted the thorough examination and obtained consent before the procedure?",
+    "id": "w2w-c11-015",
+    "text": "The presence of a renowned retina surgeon on Ade's team emphasises",
     "options": {
-      "A": "Dr Amaka",
-      "B": "Dr Kayode",
-      "C": "Mr Nagoma",
-      "D": "Dr Eze"
+      "A": "that Ade intends to perform every part of the procedure alone.",
+      "B": "the importance of specialist expertise in a complex case.",
+      "C": "that the hospital has no other medical staff.",
+      "D": "that the family selected the team based on personal friendship."
+    },
+    "correctAnswer": "B",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Eleven: Collision",
+    "chapter": 11,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Eleven: Collision",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c11-016",
+    "text": "Dr Ahmad's role as anaesthesiologist illustrates that",
+    "options": {
+      "A": "every member of a medical team performs the same task.",
+      "B": "the operation does not require coordinated professional roles.",
+      "C": "a complex procedure depends on different specialists contributing distinct expertise.",
+      "D": "the patient's relatives are responsible for administering anaesthesia."
+    },
+    "correctAnswer": "C",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Eleven: Collision",
+    "chapter": 11,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Eleven: Collision",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c11-017",
+    "text": "The examination and consent process before the procedure highlights the importance of",
+    "options": {
+      "A": "allowing visitors to decide what treatment should be given.",
+      "B": "beginning treatment before explaining it.",
+      "C": "keeping the patient uninformed to reduce anxiety.",
+      "D": "proper assessment and informed agreement before proceeding."
     },
     "correctAnswer": "D",
     "examType": "jamb",
@@ -375,12 +375,12 @@
   },
   {
     "id": "w2w-c11-018",
-    "text": "What does the account establish about the immediate outcome of the operation, before Mrs Deji's later recovery?",
+    "text": "What can be concluded about the immediate outcome of the operation from the account?",
     "options": {
-      "A": "the operation was carried out, although its eventual effect on vision was not yet known.",
-      "B": "the procedure was cancelled before the team began.",
-      "C": "Mrs Deji was discharged immediately without recovery monitoring.",
-      "D": "the team abandoned the operation because the family could not pay."
+      "A": "The procedure took place, but its eventual effect on vision was not yet known.",
+      "B": "The operation was cancelled before it began.",
+      "C": "Mrs Deji left hospital immediately with full sight restored.",
+      "D": "The team stopped because the family could not pay."
     },
     "correctAnswer": "A",
     "examType": "jamb",
@@ -397,12 +397,12 @@
   },
   {
     "id": "w2w-c11-019",
-    "text": "What did the recovery team observe after Mrs Deji had been relieved from anaesthesia?",
+    "text": "The observation that Mrs Deji's vital signs were stable but light perception had not yet returned suggests that",
     "options": {
-      "A": "she had immediately regained normal sight in both eyes.",
-      "B": "her vital signs were stable, but she did not yet show light perception.",
-      "C": "she had developed a new condition unrelated to the operation.",
-      "D": "she was awake and ready to leave the hospital."
+      "A": "the operation had been declared a complete failure.",
+      "B": "her immediate recovery signs did not yet establish whether her sight would improve.",
+      "C": "she was ready to leave the hospital without further observation.",
+      "D": "the team had not carried out the procedure."
     },
     "correctAnswer": "B",
     "examType": "jamb",
@@ -419,78 +419,12 @@
   },
   {
     "id": "w2w-c11-020",
-    "text": "What did Mrs Deji do that brought Simi joy in the corridor?",
+    "text": "Mrs Deji's gesture towards Simi in the corridor is emotionally significant because it",
     "options": {
-      "A": "She wrapped her hand around Simi and called her daughter",
-      "B": "She stood up and walked away",
-      "C": "She began singing",
-      "D": "She asked to go home"
-    },
-    "correctAnswer": "A",
-    "examType": "jamb",
-    "subject": "english-language",
-    "year": 2027,
-    "educationLevel": "senior_secondary",
-    "topic": "Wounds to Wings - Chapter Eleven: Collision",
-    "chapter": 11,
-    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Eleven: Collision",
-    "provenance": {
-      "reviewStatus": "reviewed",
-      "sourceType": "book"
-    }
-  },
-  {
-    "id": "w2w-c11-021",
-    "text": "Who did Ade unexpectedly recognise among the relatives in the ward?",
-    "options": {
-      "A": "David",
-      "B": "Mr Nagoma",
-      "C": "Dr Eze",
-      "D": "Uncle Deji"
-    },
-    "correctAnswer": "D",
-    "examType": "jamb",
-    "subject": "english-language",
-    "year": 2027,
-    "educationLevel": "senior_secondary",
-    "topic": "Wounds to Wings - Chapter Eleven: Collision",
-    "chapter": 11,
-    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Eleven: Collision",
-    "provenance": {
-      "reviewStatus": "reviewed",
-      "sourceType": "book"
-    }
-  },
-  {
-    "id": "w2w-c11-022",
-    "text": "What did Uncle Deji do when he recognised Ade?",
-    "options": {
-      "A": "He pretended not to know him",
-      "B": "He embraced Ade emotionally and wept",
-      "C": "He left the hospital",
-      "D": "He asked Ade to leave the ward"
-    },
-    "correctAnswer": "B",
-    "examType": "jamb",
-    "subject": "english-language",
-    "year": 2027,
-    "educationLevel": "senior_secondary",
-    "topic": "Wounds to Wings - Chapter Eleven: Collision",
-    "chapter": 11,
-    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Eleven: Collision",
-    "provenance": {
-      "reviewStatus": "reviewed",
-      "sourceType": "book"
-    }
-  },
-  {
-    "id": "w2w-c11-023",
-    "text": "What change did the family observe in Mrs Deji over the following month?",
-    "options": {
-      "A": "her condition remained exactly the same throughout the month.",
-      "B": "she experienced a steady decline in her general health.",
-      "C": "her vision gradually improved and her sight became clearer.",
-      "D": "she regained perfect vision immediately after leaving the recovery room."
+      "A": "shows that she wants to leave her family.",
+      "B": "confirms that she has regained perfect vision instantly.",
+      "C": "offers Simi a meaningful sign of affection and connection during an uncertain time.",
+      "D": "suggests that Simi no longer recognises her mother."
     },
     "correctAnswer": "C",
     "examType": "jamb",
@@ -506,13 +440,79 @@
     }
   },
   {
-    "id": "w2w-c11-024",
-    "text": "What does Mrs Deji's apology reveal about her recognition of the effect her actions had on Ade?",
+    "id": "w2w-c11-021",
+    "text": "Ade's unexpected recognition of Uncle Deji in the ward creates dramatic tension because",
     "options": {
-      "A": "she wanted Ade to stop visiting the family.",
-      "B": "she believed Ade was responsible for the family's financial problems.",
-      "C": "she recognised that she had hurt Ade and expressed regret for it.",
-      "D": "she expected Ade to repay the family for the operation."
+      "A": "it brings a painful and unresolved family relationship into the same place as Ade's professional role.",
+      "B": "it proves that Uncle Deji arranged the operation.",
+      "C": "it reveals that Uncle Deji is one of the surgeons.",
+      "D": "it confirms that Ade has forgotten his earlier experiences."
+    },
+    "correctAnswer": "A",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Eleven: Collision",
+    "chapter": 11,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Eleven: Collision",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c11-022",
+    "text": "Uncle Deji's emotional response on recognising Ade most strongly suggests",
+    "options": {
+      "A": "that he is angry about Ade's presence.",
+      "B": "that he does not remember their shared past.",
+      "C": "that he wants Ade removed from the ward.",
+      "D": "that the reunion carries deep emotion and unresolved family history."
+    },
+    "correctAnswer": "D",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Eleven: Collision",
+    "chapter": 11,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Eleven: Collision",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c11-023",
+    "text": "The gradual improvement in Mrs Deji's vision over the following month is important because it",
+    "options": {
+      "A": "shows that recovery was immediate and required no patience.",
+      "B": "provides a hopeful resolution while emphasising that improvement took time.",
+      "C": "proves that every similar condition has the same outcome.",
+      "D": "means the earlier uncertainty was unnecessary."
+    },
+    "correctAnswer": "B",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Eleven: Collision",
+    "chapter": 11,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Eleven: Collision",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c11-024",
+    "text": "Mrs Deji's apology to Ade reveals that she",
+    "options": {
+      "A": "believes Ade caused the family's financial problems.",
+      "B": "expects him to repay the cost of treatment.",
+      "C": "recognises that her earlier actions hurt him and expresses regret.",
+      "D": "wants him to stop seeing Simi."
     },
     "correctAnswer": "C",
     "examType": "jamb",
@@ -529,12 +529,12 @@
   },
   {
     "id": "w2w-c11-025",
-    "text": "What does Jimmy's message to Ade suggest about his progress after the prison visit?",
+    "text": "Jimmy's later message to Ade links this chapter to the prison visit by showing that",
     "options": {
-      "A": "Jimmy had returned to his former routine and abandoned his plans.",
-      "B": "Jimmy had been transferred to another prison without explanation.",
-      "C": "Jimmy had become a prison officer after his release.",
-      "D": "Jimmy was maintaining the new habits and sense of purpose he had worked towards."
+      "A": "Jimmy has abandoned the changes he discussed.",
+      "B": "Jimmy's progress depended entirely on Ade making decisions for him.",
+      "C": "Jimmy has become a prison officer.",
+      "D": "Jimmy is continuing to practise the habits and sense of purpose he had begun developing."
     },
     "correctAnswer": "D",
     "examType": "jamb",
