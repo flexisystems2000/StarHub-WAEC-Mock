@@ -2,6 +2,417 @@
   "schemaVersion": 1,
   "description": "Consolidated JAMB prescribed-novel metadata overlays. Apply records by question ID to each question's metadata; this file does not mutate the source question bank by itself.",
   "years": {
+    "2008": {
+      "exam": "JAMB",
+      "subject": "literature-in-english",
+      "year": 2008,
+      "records": {
+        "3a822202-eacf-4a7d-a542-ab495f52336b": {
+          "metadata": {
+            "topic": "nineteen-eighty-four",
+            "subtopic": "jamb-novel",
+            "novelTitle": "Nineteen Eighty-Four",
+            "novelYear": 2008,
+            "author": "George Orwell",
+            "tags": [
+              "literature-in-english",
+              "jamb",
+              "jamb-novel",
+              "nineteen-eighty-four"
+            ]
+          }
+        },
+        "7f1e0ab5-0197-4db7-b1bc-fe54606043aa": {
+          "metadata": {
+            "topic": "nineteen-eighty-four",
+            "subtopic": "jamb-novel",
+            "novelTitle": "Nineteen Eighty-Four",
+            "novelYear": 2008,
+            "author": "George Orwell",
+            "tags": [
+              "literature-in-english",
+              "jamb",
+              "jamb-novel",
+              "nineteen-eighty-four"
+            ]
+          }
+        },
+        "09fa6938-8fc1-4b70-bf3f-d1ec042ebaba": {
+          "metadata": {
+            "topic": "nineteen-eighty-four",
+            "subtopic": "jamb-novel",
+            "novelTitle": "Nineteen Eighty-Four",
+            "novelYear": 2008,
+            "author": "George Orwell",
+            "tags": [
+              "literature-in-english",
+              "jamb",
+              "jamb-novel",
+              "nineteen-eighty-four"
+            ]
+          }
+        },
+        "f4b46973-229f-44df-afb8-682b23e01246": {
+          "metadata": {
+            "topic": "nineteen-eighty-four",
+            "subtopic": "jamb-novel",
+            "novelTitle": "Nineteen Eighty-Four",
+            "novelYear": 2008,
+            "author": "George Orwell",
+            "tags": [
+              "literature-in-english",
+              "jamb",
+              "jamb-novel",
+              "nineteen-eighty-four"
+            ]
+          }
+        },
+        "060cb4d7-b4b7-4e93-a428-5dad2983f10a": {
+          "metadata": {
+            "topic": "nineteen-eighty-four",
+            "subtopic": "jamb-novel",
+            "novelTitle": "Nineteen Eighty-Four",
+            "novelYear": 2008,
+            "author": "George Orwell",
+            "tags": [
+              "literature-in-english",
+              "jamb",
+              "jamb-novel",
+              "nineteen-eighty-four"
+            ]
+          }
+        },
+        "6693fe52-42eb-4350-85ba-3742425a9fd2": {
+          "metadata": {
+            "topic": "the-old-man-and-the-medal",
+            "subtopic": "jamb-novel",
+            "novelTitle": "The Old Man and the Medal",
+            "novelYear": 2008,
+            "author": "Ferdinand Oyono",
+            "tags": [
+              "literature-in-english",
+              "jamb",
+              "jamb-novel",
+              "the-old-man-and-the-medal"
+            ]
+          }
+        },
+        "7ac8fbcf-f3be-4e39-8cfd-4cbd2a31a60d": {
+          "metadata": {
+            "topic": "the-old-man-and-the-medal",
+            "subtopic": "jamb-novel",
+            "novelTitle": "The Old Man and the Medal",
+            "novelYear": 2008,
+            "author": "Ferdinand Oyono",
+            "tags": [
+              "literature-in-english",
+              "jamb",
+              "jamb-novel",
+              "the-old-man-and-the-medal"
+            ]
+          }
+        },
+        "3f05bda4-dd1d-4e1e-a3d4-778bf8017907": {
+          "metadata": {
+            "topic": "the-old-man-and-the-medal",
+            "subtopic": "jamb-novel",
+            "novelTitle": "The Old Man and the Medal",
+            "novelYear": 2008,
+            "author": "Ferdinand Oyono",
+            "tags": [
+              "literature-in-english",
+              "jamb",
+              "jamb-novel",
+              "the-old-man-and-the-medal"
+            ]
+          }
+        },
+        "437ebea5-bc3b-4521-81e5-be3af6a9b148": {
+          "metadata": {
+            "topic": "the-joys-of-motherhood",
+            "subtopic": "jamb-novel",
+            "novelTitle": "The Joys of Motherhood",
+            "novelYear": 2008,
+            "author": "Buchi Emecheta",
+            "tags": [
+              "literature-in-english",
+              "jamb",
+              "jamb-novel",
+              "the-joys-of-motherhood"
+            ]
+          }
+        },
+        "59772bb4-4532-4bd8-83c6-b6b1e751a69c": {
+          "metadata": {
+            "topic": "the-joys-of-motherhood",
+            "subtopic": "jamb-novel",
+            "novelTitle": "The Joys of Motherhood",
+            "novelYear": 2008,
+            "author": "Buchi Emecheta",
+            "tags": [
+              "literature-in-english",
+              "jamb",
+              "jamb-novel",
+              "the-joys-of-motherhood"
+            ]
+          }
+        },
+        "7411dcec-3865-4f94-a94a-acfdf1fa5496": {
+          "metadata": {
+            "topic": "the-joys-of-motherhood",
+            "subtopic": "jamb-novel",
+            "novelTitle": "The Joys of Motherhood",
+            "novelYear": 2008,
+            "author": "Buchi Emecheta",
+            "tags": [
+              "literature-in-english",
+              "jamb",
+              "jamb-novel",
+              "the-joys-of-motherhood"
+            ]
+          }
+        }
+      }
+    },
+    "2009": {
+      "exam": "JAMB",
+      "subject": "literature-in-english",
+      "year": 2009,
+      "records": {
+        "d16f8c1f-5dbf-484e-b36b-aa91dc5dcfd8": {
+          "metadata": {
+            "topic": "nineteen-eighty-four",
+            "subtopic": "jamb-novel",
+            "novelTitle": "Nineteen Eighty-Four",
+            "novelYear": 2009,
+            "author": "George Orwell",
+            "tags": [
+              "literature-in-english",
+              "jamb",
+              "jamb-novel",
+              "nineteen-eighty-four"
+            ]
+          }
+        },
+        "119a3d64-7c06-430d-8c49-009e77fc8577": {
+          "metadata": {
+            "topic": "nineteen-eighty-four",
+            "subtopic": "jamb-novel",
+            "novelTitle": "Nineteen Eighty-Four",
+            "novelYear": 2009,
+            "author": "George Orwell",
+            "tags": [
+              "literature-in-english",
+              "jamb",
+              "jamb-novel",
+              "nineteen-eighty-four"
+            ]
+          }
+        },
+        "649e2d4c-1ed0-4916-b56d-24dcce981be5": {
+          "metadata": {
+            "topic": "nineteen-eighty-four",
+            "subtopic": "jamb-novel",
+            "novelTitle": "Nineteen Eighty-Four",
+            "novelYear": 2009,
+            "author": "George Orwell",
+            "tags": [
+              "literature-in-english",
+              "jamb",
+              "jamb-novel",
+              "nineteen-eighty-four"
+            ]
+          }
+        },
+        "3dfdd75b-5e95-4750-8708-3c6a61613cf6": {
+          "metadata": {
+            "topic": "nineteen-eighty-four",
+            "subtopic": "jamb-novel",
+            "novelTitle": "Nineteen Eighty-Four",
+            "novelYear": 2009,
+            "author": "George Orwell",
+            "tags": [
+              "literature-in-english",
+              "jamb",
+              "jamb-novel",
+              "nineteen-eighty-four"
+            ]
+          }
+        },
+        "4dbe6b45-7a87-4a47-9390-d3dcc7a29805": {
+          "metadata": {
+            "topic": "the-old-man-and-the-medal",
+            "subtopic": "jamb-novel",
+            "novelTitle": "The Old Man and the Medal",
+            "novelYear": 2009,
+            "author": "Ferdinand Oyono",
+            "tags": [
+              "literature-in-english",
+              "jamb",
+              "jamb-novel",
+              "the-old-man-and-the-medal"
+            ]
+          }
+        },
+        "30db6330-864e-4776-9f18-96ed0342379b": {
+          "metadata": {
+            "topic": "the-old-man-and-the-medal",
+            "subtopic": "jamb-novel",
+            "novelTitle": "The Old Man and the Medal",
+            "novelYear": 2009,
+            "author": "Ferdinand Oyono",
+            "tags": [
+              "literature-in-english",
+              "jamb",
+              "jamb-novel",
+              "the-old-man-and-the-medal"
+            ]
+          }
+        },
+        "c0e98721-6f71-4b3f-beb8-b952fcff767a": {
+          "metadata": {
+            "topic": "the-old-man-and-the-medal",
+            "subtopic": "jamb-novel",
+            "novelTitle": "The Old Man and the Medal",
+            "novelYear": 2009,
+            "author": "Ferdinand Oyono",
+            "tags": [
+              "literature-in-english",
+              "jamb",
+              "jamb-novel",
+              "the-old-man-and-the-medal"
+            ]
+          }
+        },
+        "4b759ff2-b8f6-4594-bfb7-c235a1c9ac19": {
+          "metadata": {
+            "topic": "the-joys-of-motherhood",
+            "subtopic": "jamb-novel",
+            "novelTitle": "The Joys of Motherhood",
+            "novelYear": 2009,
+            "author": "Buchi Emecheta",
+            "tags": [
+              "literature-in-english",
+              "jamb",
+              "jamb-novel",
+              "the-joys-of-motherhood"
+            ]
+          }
+        },
+        "17268ddd-24e2-4a9a-90cb-0660c4bf1638": {
+          "metadata": {
+            "topic": "the-joys-of-motherhood",
+            "subtopic": "jamb-novel",
+            "novelTitle": "The Joys of Motherhood",
+            "novelYear": 2009,
+            "author": "Buchi Emecheta",
+            "tags": [
+              "literature-in-english",
+              "jamb",
+              "jamb-novel",
+              "the-joys-of-motherhood"
+            ]
+          }
+        },
+        "b56d8297-bfe2-41d9-94bf-25546ae7c5ce": {
+          "metadata": {
+            "topic": "the-joys-of-motherhood",
+            "subtopic": "jamb-novel",
+            "novelTitle": "The Joys of Motherhood",
+            "novelYear": 2009,
+            "author": "Buchi Emecheta",
+            "tags": [
+              "literature-in-english",
+              "jamb",
+              "jamb-novel",
+              "the-joys-of-motherhood"
+            ]
+          }
+        }
+      }
+    },
+    "2010": {
+      "exam": "JAMB",
+      "subject": "literature-in-english",
+      "year": 2010,
+      "records": {
+        "bf42188c-8e5e-47d1-9aae-a8aa68220730": {
+          "metadata": {
+            "topic": "the-old-man-and-the-medal",
+            "subtopic": "jamb-novel",
+            "novelTitle": "The Old Man and the Medal",
+            "novelYear": 2010,
+            "author": "Ferdinand Oyono",
+            "tags": [
+              "literature-in-english",
+              "jamb",
+              "jamb-novel",
+              "the-old-man-and-the-medal"
+            ]
+          }
+        },
+        "3e20015c-2db9-4f87-9f46-819d77339e93": {
+          "metadata": {
+            "topic": "the-old-man-and-the-medal",
+            "subtopic": "jamb-novel",
+            "novelTitle": "The Old Man and the Medal",
+            "novelYear": 2010,
+            "author": "Ferdinand Oyono",
+            "tags": [
+              "literature-in-english",
+              "jamb",
+              "jamb-novel",
+              "the-old-man-and-the-medal"
+            ]
+          }
+        },
+        "a4fa1d78-a8fc-453a-82dc-6f97dd3cb957": {
+          "metadata": {
+            "topic": "nineteen-eighty-four",
+            "subtopic": "jamb-novel",
+            "novelTitle": "Nineteen Eighty-Four",
+            "novelYear": 2010,
+            "author": "George Orwell",
+            "tags": [
+              "literature-in-english",
+              "jamb",
+              "jamb-novel",
+              "nineteen-eighty-four"
+            ]
+          }
+        },
+        "98fe690d-a0a6-411a-8701-0910cb16775d": {
+          "metadata": {
+            "topic": "nineteen-eighty-four",
+            "subtopic": "jamb-novel",
+            "novelTitle": "Nineteen Eighty-Four",
+            "novelYear": 2010,
+            "author": "George Orwell",
+            "tags": [
+              "literature-in-english",
+              "jamb",
+              "jamb-novel",
+              "nineteen-eighty-four"
+            ]
+          }
+        },
+        "8d19660e-c733-4355-80e3-66226a40d0f3": {
+          "metadata": {
+            "topic": "nineteen-eighty-four",
+            "subtopic": "jamb-novel",
+            "novelTitle": "Nineteen Eighty-Four",
+            "novelYear": 2010,
+            "author": "George Orwell",
+            "tags": [
+              "literature-in-english",
+              "jamb",
+              "jamb-novel",
+              "nineteen-eighty-four"
+            ]
+          }
+        }
+      }
+    },
     "2015": {
       "exam": "jamb",
       "subject": "english-language",
@@ -256,6 +667,252 @@
               "the-last-days-at-forcados-high-school"
             ]
           }
+        },
+        "145a3d7e-64b7-4087-b38b-fc4567524e4e": {
+          "metadata": {
+            "topic": "lonely-days",
+            "subtopic": "jamb-novel",
+            "novelTitle": "Lonely Days",
+            "novelYear": 2016,
+            "author": "Bayo Adebowale",
+            "tags": [
+              "literature-in-english",
+              "jamb",
+              "jamb-novel",
+              "lonely-days"
+            ]
+          }
+        },
+        "e32168e3-d9c3-4c0b-93d0-2d07dfdda4b8": {
+          "metadata": {
+            "topic": "lonely-days",
+            "subtopic": "jamb-novel",
+            "novelTitle": "Lonely Days",
+            "novelYear": 2016,
+            "author": "Bayo Adebowale",
+            "tags": [
+              "literature-in-english",
+              "jamb",
+              "jamb-novel",
+              "lonely-days"
+            ]
+          }
+        },
+        "2f65420b-2644-47a9-82a4-2005f9fb9003": {
+          "metadata": {
+            "topic": "native-son",
+            "subtopic": "jamb-novel",
+            "novelTitle": "Native Son",
+            "novelYear": 2016,
+            "author": "Richard Wright",
+            "tags": [
+              "literature-in-english",
+              "jamb",
+              "jamb-novel",
+              "native-son"
+            ]
+          }
+        },
+        "05465ca2-7a91-43f7-9de0-df4fce3bdee3": {
+          "metadata": {
+            "topic": "native-son",
+            "subtopic": "jamb-novel",
+            "novelTitle": "Native Son",
+            "novelYear": 2016,
+            "author": "Richard Wright",
+            "tags": [
+              "literature-in-english",
+              "jamb",
+              "jamb-novel",
+              "native-son"
+            ]
+          }
+        },
+        "04a66501-90a4-4387-8357-dfa42e36531c": {
+          "metadata": {
+            "topic": "faceless",
+            "subtopic": "jamb-novel",
+            "novelTitle": "Faceless",
+            "novelYear": 2016,
+            "author": "Amma Darko",
+            "tags": [
+              "literature-in-english",
+              "jamb",
+              "jamb-novel",
+              "faceless"
+            ]
+          }
+        },
+        "67547e5d-3af2-432e-87df-af29e3db7c02": {
+          "metadata": {
+            "topic": "faceless",
+            "subtopic": "jamb-novel",
+            "novelTitle": "Faceless",
+            "novelYear": 2016,
+            "author": "Amma Darko",
+            "tags": [
+              "literature-in-english",
+              "jamb",
+              "jamb-novel",
+              "faceless"
+            ]
+          }
+        },
+        "59c3ec76-e283-420d-b46a-57782aca3eaa": {
+          "metadata": {
+            "topic": "faceless",
+            "subtopic": "jamb-novel",
+            "novelTitle": "Faceless",
+            "novelYear": 2016,
+            "author": "Amma Darko",
+            "tags": [
+              "literature-in-english",
+              "jamb",
+              "jamb-novel",
+              "faceless"
+            ]
+          }
+        }
+      }
+    },
+    "2017": {
+      "exam": "JAMB",
+      "subject": "literature-in-english",
+      "year": 2017,
+      "records": {
+        "3838be27-705f-4f43-823e-6deb17784aef": {
+          "metadata": {
+            "topic": "faceless",
+            "subtopic": "jamb-novel",
+            "novelTitle": "Faceless",
+            "novelYear": 2017,
+            "author": "Amma Darko",
+            "tags": [
+              "literature-in-english",
+              "jamb",
+              "jamb-novel",
+              "faceless"
+            ]
+          }
+        },
+        "0b7efb3c-cee1-4805-9f5f-9740f4762760": {
+          "metadata": {
+            "topic": "lonely-days",
+            "subtopic": "jamb-novel",
+            "novelTitle": "Lonely Days",
+            "novelYear": 2017,
+            "author": "Bayo Adebowale",
+            "tags": [
+              "literature-in-english",
+              "jamb",
+              "jamb-novel",
+              "lonely-days"
+            ]
+          }
+        },
+        "5469f9c7-01f3-4af6-a7f7-b33dc588affa": {
+          "metadata": {
+            "topic": "native-son",
+            "subtopic": "jamb-novel",
+            "novelTitle": "Native Son",
+            "novelYear": 2017,
+            "author": "Richard Wright",
+            "tags": [
+              "literature-in-english",
+              "jamb",
+              "jamb-novel",
+              "native-son"
+            ]
+          }
+        }
+      }
+    },
+    "2018": {
+      "exam": "JAMB",
+      "subject": "literature-in-english",
+      "year": 2018,
+      "records": {
+        "44c61f39-c2f5-4af8-8a70-e7eb8593225f": {
+          "metadata": {
+            "topic": "native-son",
+            "subtopic": "jamb-novel",
+            "novelTitle": "Native Son",
+            "novelYear": 2018,
+            "author": "Richard Wright",
+            "tags": [
+              "literature-in-english",
+              "jamb",
+              "jamb-novel",
+              "native-son"
+            ]
+          }
+        },
+        "b794be8f-2957-41ca-a3b9-b20ce5ef5fb5": {
+          "metadata": {
+            "topic": "lonely-days",
+            "subtopic": "jamb-novel",
+            "novelTitle": "Lonely Days",
+            "novelYear": 2018,
+            "author": "Bayo Adebowale",
+            "tags": [
+              "literature-in-english",
+              "jamb",
+              "jamb-novel",
+              "lonely-days"
+            ]
+          }
+        },
+        "39584452-60ed-4576-95b8-d862bfb121ff": {
+          "metadata": {
+            "topic": "faceless",
+            "subtopic": "jamb-novel",
+            "novelTitle": "Faceless",
+            "novelYear": 2018,
+            "author": "Amma Darko",
+            "tags": [
+              "literature-in-english",
+              "jamb",
+              "jamb-novel",
+              "faceless"
+            ]
+          }
+        }
+      }
+    },
+    "2019": {
+      "exam": "JAMB",
+      "subject": "literature-in-english",
+      "year": 2019,
+      "records": {
+        "7d0d2242-b63f-4dd0-9391-a839ab7a08e2": {
+          "metadata": {
+            "topic": "faceless",
+            "subtopic": "jamb-novel",
+            "novelTitle": "Faceless",
+            "novelYear": 2019,
+            "author": "Amma Darko",
+            "tags": [
+              "literature-in-english",
+              "jamb",
+              "jamb-novel",
+              "faceless"
+            ]
+          }
+        },
+        "78a2b832-37a3-4297-bfef-882edf218119": {
+          "metadata": {
+            "topic": "lonely-days",
+            "subtopic": "jamb-novel",
+            "novelTitle": "Lonely Days",
+            "novelYear": 2019,
+            "author": "Bayo Adebowale",
+            "tags": [
+              "literature-in-english",
+              "jamb",
+              "jamb-novel",
+              "lonely-days"
+            ]
+          }
         }
       }
     },
@@ -334,6 +991,253 @@
               "jamb",
               "jamb-novel",
               "sweet-sixteen"
+            ]
+          }
+        },
+        "5c653917-ac8b-406e-877b-ded05668cbcb": {
+          "metadata": {
+            "topic": "wuthering-heights",
+            "subtopic": "jamb-novel",
+            "novelTitle": "Wuthering Heights",
+            "novelYear": 2020,
+            "author": "Emily Brontë",
+            "tags": [
+              "literature-in-english",
+              "jamb",
+              "jamb-novel",
+              "wuthering-heights"
+            ]
+          }
+        }
+      }
+    },
+    "2022": {
+      "exam": "JAMB",
+      "subject": "english-language",
+      "year": 2022,
+      "records": {
+        "8100aba5-a063-4d5d-bd14-15beea93216e": {
+          "metadata": {
+            "topic": "the-life-changer",
+            "subtopic": "jamb-novel",
+            "novelTitle": "The Life Changer",
+            "novelYear": 2022,
+            "author": "Khadijat Abubakar Jalli",
+            "tags": [
+              "literature-in-english",
+              "jamb",
+              "jamb-novel",
+              "the-life-changer"
+            ]
+          }
+        },
+        "ac3ca1dd-3711-4043-ae46-2cc7440dd69b": {
+          "metadata": {
+            "topic": "the-life-changer",
+            "subtopic": "jamb-novel",
+            "novelTitle": "The Life Changer",
+            "novelYear": 2022,
+            "author": "Khadijat Abubakar Jalli",
+            "tags": [
+              "literature-in-english",
+              "jamb",
+              "jamb-novel",
+              "the-life-changer"
+            ]
+          }
+        },
+        "c7986a8b-bf5c-4cb4-a660-9e0af533617a": {
+          "metadata": {
+            "topic": "the-life-changer",
+            "subtopic": "jamb-novel",
+            "novelTitle": "The Life Changer",
+            "novelYear": 2022,
+            "author": "Khadijat Abubakar Jalli",
+            "tags": [
+              "literature-in-english",
+              "jamb",
+              "jamb-novel",
+              "the-life-changer"
+            ]
+          }
+        },
+        "521de52d-5027-428e-b228-43205bc0c863": {
+          "metadata": {
+            "topic": "the-life-changer",
+            "subtopic": "jamb-novel",
+            "novelTitle": "The Life Changer",
+            "novelYear": 2022,
+            "author": "Khadijat Abubakar Jalli",
+            "tags": [
+              "literature-in-english",
+              "jamb",
+              "jamb-novel",
+              "the-life-changer"
+            ]
+          }
+        },
+        "3334e14a-6e71-42fe-892f-05b438d511f6": {
+          "metadata": {
+            "topic": "the-life-changer",
+            "subtopic": "jamb-novel",
+            "novelTitle": "The Life Changer",
+            "novelYear": 2022,
+            "author": "Khadijat Abubakar Jalli",
+            "tags": [
+              "literature-in-english",
+              "jamb",
+              "jamb-novel",
+              "the-life-changer"
+            ]
+          }
+        },
+        "60088c47-94a4-46f9-9301-fe003ff87683": {
+          "metadata": {
+            "topic": "the-life-changer",
+            "subtopic": "jamb-novel",
+            "novelTitle": "The Life Changer",
+            "novelYear": 2022,
+            "author": "Khadijat Abubakar Jalli",
+            "tags": [
+              "literature-in-english",
+              "jamb",
+              "jamb-novel",
+              "the-life-changer"
+            ]
+          }
+        },
+        "fb9f0d50-8b0a-4e5d-82ba-56e62c1baa0a": {
+          "metadata": {
+            "topic": "the-life-changer",
+            "subtopic": "jamb-novel",
+            "novelTitle": "The Life Changer",
+            "novelYear": 2022,
+            "author": "Khadijat Abubakar Jalli",
+            "tags": [
+              "literature-in-english",
+              "jamb",
+              "jamb-novel",
+              "the-life-changer"
+            ]
+          }
+        },
+        "202c7fac-51ca-4c43-b96d-120089807da9": {
+          "metadata": {
+            "topic": "the-life-changer",
+            "subtopic": "jamb-novel",
+            "novelTitle": "The Life Changer",
+            "novelYear": 2022,
+            "author": "Khadijat Abubakar Jalli",
+            "tags": [
+              "literature-in-english",
+              "jamb",
+              "jamb-novel",
+              "the-life-changer"
+            ]
+          }
+        },
+        "9735cf75-0091-4bca-bd41-01b8934efdd7": {
+          "metadata": {
+            "topic": "the-life-changer",
+            "subtopic": "jamb-novel",
+            "novelTitle": "The Life Changer",
+            "novelYear": 2022,
+            "author": "Khadijat Abubakar Jalli",
+            "tags": [
+              "literature-in-english",
+              "jamb",
+              "jamb-novel",
+              "the-life-changer"
+            ]
+          }
+        },
+        "4a4b05ca-aba9-48cd-bbd4-e913ab4dc55c": {
+          "metadata": {
+            "topic": "the-life-changer",
+            "subtopic": "jamb-novel",
+            "novelTitle": "The Life Changer",
+            "novelYear": 2022,
+            "author": "Khadijat Abubakar Jalli",
+            "tags": [
+              "literature-in-english",
+              "jamb",
+              "jamb-novel",
+              "the-life-changer"
+            ]
+          }
+        },
+        "9701adde-ba93-4561-91b8-e20f5c348b55": {
+          "metadata": {
+            "topic": "the-life-changer",
+            "subtopic": "jamb-novel",
+            "novelTitle": "The Life Changer",
+            "novelYear": 2022,
+            "author": "Khadijat Abubakar Jalli",
+            "tags": [
+              "literature-in-english",
+              "jamb",
+              "jamb-novel",
+              "the-life-changer"
+            ]
+          }
+        },
+        "f568c766-ae82-4f15-8a85-e253547ce85d": {
+          "metadata": {
+            "topic": "the-life-changer",
+            "subtopic": "jamb-novel",
+            "novelTitle": "The Life Changer",
+            "novelYear": 2022,
+            "author": "Khadijat Abubakar Jalli",
+            "tags": [
+              "literature-in-english",
+              "jamb",
+              "jamb-novel",
+              "the-life-changer"
+            ]
+          }
+        },
+        "071203b3-8783-4ac7-ad40-e7b2556dc863": {
+          "metadata": {
+            "topic": "the-life-changer",
+            "subtopic": "jamb-novel",
+            "novelTitle": "The Life Changer",
+            "novelYear": 2022,
+            "author": "Khadijat Abubakar Jalli",
+            "tags": [
+              "literature-in-english",
+              "jamb",
+              "jamb-novel",
+              "the-life-changer"
+            ]
+          }
+        },
+        "6b1e56c1-e51d-41a4-80b6-3b13e370edbd": {
+          "metadata": {
+            "topic": "the-life-changer",
+            "subtopic": "jamb-novel",
+            "novelTitle": "The Life Changer",
+            "novelYear": 2022,
+            "author": "Khadijat Abubakar Jalli",
+            "tags": [
+              "literature-in-english",
+              "jamb",
+              "jamb-novel",
+              "the-life-changer"
+            ]
+          }
+        },
+        "2295970e-032b-4e6f-9ca1-1dbe4facf6e4": {
+          "metadata": {
+            "topic": "the-life-changer",
+            "subtopic": "jamb-novel",
+            "novelTitle": "The Life Changer",
+            "novelYear": 2022,
+            "author": "Khadijat Abubakar Jalli",
+            "tags": [
+              "literature-in-english",
+              "jamb",
+              "jamb-novel",
+              "the-life-changer"
             ]
           }
         }
