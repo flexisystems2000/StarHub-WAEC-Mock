@@ -1,34 +1,12 @@
 [
   {
     "id": "w2w-c8-001",
-    "text": "What is the title of Chapter Eight?",
+    "text": "The meeting hosted by Mrs Bunmi after the trial mainly provides an opportunity to",
     "options": {
-      "A": "The Verdict",
-      "B": "The Written Words",
-      "C": "Gratitude",
-      "D": "Reasons and Reality"
-    },
-    "correctAnswer": "B",
-    "examType": "jamb",
-    "subject": "english-language",
-    "year": 2027,
-    "educationLevel": "senior_secondary",
-    "topic": "Wounds to Wings - Chapter Eight: The Written Words",
-    "chapter": 8,
-    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Eight: The Written Words",
-    "provenance": {
-      "reviewStatus": "reviewed",
-      "sourceType": "book"
-    }
-  },
-  {
-    "id": "w2w-c8-002",
-    "text": "Who hosted the meeting a few days after the trial?",
-    "options": {
-      "A": "Mrs Bunmi",
-      "B": "Mr Nagoma",
-      "C": "Barrister Jide",
-      "D": "Ade"
+      "A": "reflect on the events and relationships surrounding the case and acknowledge those involved.",
+      "B": "reopen the trial and replace the judge.",
+      "C": "announce that the hotel will be permanently closed.",
+      "D": "settle a disagreement about Ade’s school results."
     },
     "correctAnswer": "A",
     "examType": "jamb",
@@ -44,13 +22,13 @@
     }
   },
   {
-    "id": "w2w-c8-003",
-    "text": "Where was the meeting held?",
+    "id": "w2w-c8-002",
+    "text": "Mrs Bunmi’s decision to host the meeting suggests that she wishes to",
     "options": {
-      "A": "At the hotel conference hall",
-      "B": "At Mr Nagoma's office",
-      "C": "At Mrs Bunmi's house",
-      "D": "At the courthouse"
+      "A": "avoid meeting the people who supported her.",
+      "B": "make the staff responsible for the trial’s outcome.",
+      "C": "bring together people connected with the difficult experience and express her response to it.",
+      "D": "transfer ownership of the hotel to Mr Nagoma."
     },
     "correctAnswer": "C",
     "examType": "jamb",
@@ -66,13 +44,13 @@
     }
   },
   {
-    "id": "w2w-c8-004",
-    "text": "Approximately how many hotel staff attended the meeting?",
+    "id": "w2w-c8-003",
+    "text": "Holding the meeting at Mrs Bunmi’s house rather than the courthouse shifts the atmosphere from",
     "options": {
-      "A": "Two",
-      "B": "Three",
-      "C": "Ten",
-      "D": "Five"
+      "A": "a family celebration to a business negotiation.",
+      "B": "a public hearing to a formal examination of witnesses.",
+      "C": "a staff meeting to a university lecture.",
+      "D": "a legal proceeding to a more personal gathering."
     },
     "correctAnswer": "D",
     "examType": "jamb",
@@ -88,13 +66,35 @@
     }
   },
   {
-    "id": "w2w-c8-005",
-    "text": "How did Mrs Bunmi's experience in detention affect what she valued?",
+    "id": "w2w-c8-004",
+    "text": "The attendance of about five hotel staff is most relevant because it shows that",
     "options": {
-      "A": "her experience of detention made personal liberty more valuable to her.",
-      "B": "she decided that business success was the only reliable measure of happiness.",
-      "C": "she became more concerned about public recognition than family relationships.",
-      "D": "she concluded that wealth could prevent every future difficulty."
+      "A": "every employee of De-Classic Group was present.",
+      "B": "the events had affected people beyond the principal figures in the trial.",
+      "C": "the meeting was a continuation of the court hearing.",
+      "D": "the hotel staff had all testified against Mrs Bunmi."
+    },
+    "correctAnswer": "B",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Eight: The Written Words",
+    "chapter": 8,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Eight: The Written Words",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c8-005",
+    "text": "Mrs Bunmi’s reflections on detention suggest that the experience made her more aware of",
+    "options": {
+      "A": "the value of freedom and the uncertainty of taking it for granted.",
+      "B": "the importance of public praise in business.",
+      "C": "the need to avoid all personal relationships.",
+      "D": "the idea that wealth guarantees safety."
     },
     "correctAnswer": "A",
     "examType": "jamb",
@@ -111,12 +111,78 @@
   },
   {
     "id": "w2w-c8-006",
-    "text": "What distinction does Mrs Bunmi draw between genuine and conditional love?",
+    "text": "Mrs Bunmi’s distinction between genuine and conditional love emphasises that sincere care",
     "options": {
-      "A": "support is most meaningful when it is offered sincerely rather than only when convenient.",
-      "B": "love is genuine only when people receive something in return.",
-      "C": "people should support others only when they are successful.",
-      "D": "conditional support is always more useful than sincere care."
+      "A": "should be offered only when the recipient can repay it.",
+      "B": "is measured mainly by material gifts.",
+      "C": "is useful only during periods of success.",
+      "D": "does not depend solely on what one can gain in return."
+    },
+    "correctAnswer": "D",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Eight: The Written Words",
+    "chapter": 8,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Eight: The Written Words",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c8-007",
+    "text": "Barrister Jide’s description of Mrs Bunmi as a woman of integrity and hope functions mainly as",
+    "options": {
+      "A": "a formal legal ruling on the accusation.",
+      "B": "a character assessment that contrasts with the suspicion surrounding her case.",
+      "C": "proof that the trial was unnecessary.",
+      "D": "an announcement that he will manage her company."
+    },
+    "correctAnswer": "B",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Eight: The Written Words",
+    "chapter": 8,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Eight: The Written Words",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c8-008",
+    "text": "Mr Nagoma’s use of a Hausa expression of gratitude helps to",
+    "options": {
+      "A": "show that he has forgotten the events at the hotel.",
+      "B": "suggest that he is addressing the judge.",
+      "C": "give the gathering a personal expression of appreciation rooted in his language.",
+      "D": "establish that the meeting is taking place in Katsina."
+    },
+    "correctAnswer": "C",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Eight: The Written Words",
+    "chapter": 8,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Eight: The Written Words",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c8-009",
+    "text": "Dominic’s role in reporting the allegation becomes questionable in light of later revelations because it",
+    "options": {
+      "A": "raises doubts about the reliability and possible motives behind the accusation.",
+      "B": "proves that his account was accepted as accurate by everyone.",
+      "C": "shows that Mrs Bunmi had asked him to report the incident.",
+      "D": "confirms that all the hotel staff planned the accusation together."
     },
     "correctAnswer": "A",
     "examType": "jamb",
@@ -132,81 +198,15 @@
     }
   },
   {
-    "id": "w2w-c8-007",
-    "text": "Who described Mrs Bunmi as an epitome of hope and a woman of integrity?",
-    "options": {
-      "A": "Mr Nagoma",
-      "B": "Ade",
-      "C": "Barrister Jide",
-      "D": "Dominic"
-    },
-    "correctAnswer": "C",
-    "examType": "jamb",
-    "subject": "english-language",
-    "year": 2027,
-    "educationLevel": "senior_secondary",
-    "topic": "Wounds to Wings - Chapter Eight: The Written Words",
-    "chapter": 8,
-    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Eight: The Written Words",
-    "provenance": {
-      "reviewStatus": "reviewed",
-      "sourceType": "book"
-    }
-  },
-  {
-    "id": "w2w-c8-008",
-    "text": "What was the Hausa expression Mr Nagoma used to express gratitude?",
-    "options": {
-      "A": "Ekabo, baba okomi",
-      "B": "Mun gode Allah",
-      "C": "O seun gan",
-      "D": "Nagode sosai"
-    },
-    "correctAnswer": "B",
-    "examType": "jamb",
-    "subject": "english-language",
-    "year": 2027,
-    "educationLevel": "senior_secondary",
-    "topic": "Wounds to Wings - Chapter Eight: The Written Words",
-    "chapter": 8,
-    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Eight: The Written Words",
-    "provenance": {
-      "reviewStatus": "reviewed",
-      "sourceType": "book"
-    }
-  },
-  {
-    "id": "w2w-c8-009",
-    "text": "The fact that Dominic reported the allegation against Mrs Bunmi becomes significant in light of later revelations because it",
-    "options": {
-      "A": "raises questions about whether the person who initiated the accusation was being truthful.",
-      "B": "establishes that the allegation was accurate from the beginning.",
-      "C": "shows that Mrs Bunmi had asked Dominic to report herself.",
-      "D": "proves that the hotel staff had agreed on a false account."
-    },
-    "correctAnswer": "B",
-    "examType": "jamb",
-    "subject": "english-language",
-    "year": 2027,
-    "educationLevel": "senior_secondary",
-    "topic": "Wounds to Wings - Chapter Eight: The Written Words",
-    "chapter": 8,
-    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Eight: The Written Words",
-    "provenance": {
-      "reviewStatus": "reviewed",
-      "sourceType": "book"
-    }
-  },
-  {
     "id": "w2w-c8-010",
-    "text": "The identification of Miss Clara as the alleged victim is important because it",
+    "text": "Identifying Miss Clara as the alleged victim is important because it",
     "options": {
-      "A": "shows that Miss Clara was one of the lawyers in the trial.",
-      "B": "clarifies whose death formed the basis of the accusation against Mrs Bunmi.",
-      "C": "establishes that Miss Clara was the person who reported the incident.",
-      "D": "proves that the accusation concerned a business contract rather than a death."
+      "A": "shows that she was the defence lawyer in the trial.",
+      "B": "establishes that she reported the incident to the police.",
+      "C": "proves that she was the person who served the drink.",
+      "D": "makes clear whose death formed the basis of the accusation."
     },
-    "correctAnswer": "C",
+    "correctAnswer": "D",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -221,12 +221,12 @@
   },
   {
     "id": "w2w-c8-011",
-    "text": "What organisation did Mrs Bunmi, Miss Clara and Mr Dominic belong to?",
+    "text": "Mrs Bunmi, Miss Clara and Dominic’s connection to De-Classic Group matters because it",
     "options": {
-      "A": "Flexi Group",
-      "B": "De-Classic Group",
-      "C": "Nagoma Holdings",
-      "D": "Classic Hotels"
+      "A": "shows that the case had no connection with their workplace.",
+      "B": "places the people involved within the same organisation and helps explain the business relationships behind the dispute.",
+      "C": "proves that the company itself was on trial.",
+      "D": "establishes that all three held equal positions in the company."
     },
     "correctAnswer": "B",
     "examType": "jamb",
@@ -243,14 +243,14 @@
   },
   {
     "id": "w2w-c8-012",
-    "text": "Mrs Bunmi's position as chairperson of De-Classic Group helps explain why",
+    "text": "Mrs Bunmi’s position as chairperson of De-Classic Group helps the reader understand why",
     "options": {
-      "A": "the company's success and the relationships among its leaders are central to the events surrounding the case.",
-      "B": "she had no responsibility for decisions made within the organisation.",
-      "C": "the hotel was unrelated to the group and its business activities.",
-      "D": "the trial concerned only her private family life."
+      "A": "she had no influence over the company’s decisions.",
+      "B": "the hotel was unrelated to the events being discussed.",
+      "C": "company leadership, trust and the relationships among senior figures matter to the conflict.",
+      "D": "the case concerned only her family life."
     },
-    "correctAnswer": "A",
+    "correctAnswer": "C",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -265,12 +265,12 @@
   },
   {
     "id": "w2w-c8-013",
-    "text": "What achievement were they celebrating at the hotel conference hall?",
+    "text": "The celebration of a major contract achievement provides a possible context for the conflict because",
     "options": {
-      "A": "A new hotel opening",
-      "B": "A successful company merger",
-      "C": "A university graduation",
-      "D": "Winning a private contract worth millions of dollars"
+      "A": "the event was organised to announce a criminal conviction.",
+      "B": "the company had decided to stop doing business.",
+      "C": "the hotel staff were being interviewed for new jobs.",
+      "D": "business success and the interests of people within the group were closely connected."
     },
     "correctAnswer": "D",
     "examType": "jamb",
@@ -287,12 +287,12 @@
   },
   {
     "id": "w2w-c8-014",
-    "text": "Why did Mrs Bunmi order chilled wine from the hotel?",
+    "text": "Mrs Bunmi’s request for chilled wine from the hotel, despite bringing her own, is explained in the account by her need to",
     "options": {
-      "A": "The wine she brought could not be refrigerated",
-      "B": "The hotel had run out of water",
-      "C": "Mr Dominic refused to serve drinks",
-      "D": "Miss Clara requested a different brand"
+      "A": "have the drink she brought properly chilled before serving it.",
+      "B": "avoid paying for any refreshments.",
+      "C": "prevent Miss Clara from attending the celebration.",
+      "D": "replace the hotel’s entire drink supply."
     },
     "correctAnswer": "A",
     "examType": "jamb",
@@ -309,12 +309,12 @@
   },
   {
     "id": "w2w-c8-015",
-    "text": "What did Mrs Bunmi promise to do about the wine she ordered from the hotel?",
+    "text": "Her promise to replace the wine she ordered is relevant because it",
     "options": {
-      "A": "Pay for it the following year",
-      "B": "Replace it with the wine she had brought",
-      "C": "Give it to the hotel staff",
-      "D": "Return it unopened"
+      "A": "shows that she intended to cancel the celebration.",
+      "B": "offers a practical explanation for why she ordered a substitute rather than simply using the wine she brought.",
+      "C": "proves that the hotel had refused to serve her.",
+      "D": "establishes that the wine was never delivered."
     },
     "correctAnswer": "B",
     "examType": "jamb",
@@ -331,12 +331,12 @@
   },
   {
     "id": "w2w-c8-016",
-    "text": "According to Mr Dominic's account, what happened after Miss Clara reacted strangely to the drink?",
+    "text": "Dominic’s account of what happened after Miss Clara reacted strangely to the drink should be treated as",
     "options": {
-      "A": "She returned to the conference hall",
-      "B": "She called Mrs Bunmi",
-      "C": "He drove her to the hospital",
-      "D": "She went home alone"
+      "A": "an unquestionable account because he reported it first.",
+      "B": "proof that Mrs Bunmi was responsible for her death.",
+      "C": "one version of events that must be assessed against other evidence.",
+      "D": "irrelevant because he worked for the company."
     },
     "correctAnswer": "C",
     "examType": "jamb",
@@ -353,12 +353,12 @@
   },
   {
     "id": "w2w-c8-017",
-    "text": "Why did Mr Dominic accuse Mrs Bunmi of killing Miss Clara?",
+    "text": "Dominic’s accusation that Mrs Bunmi wanted more shares and a larger part of the contract suggests that he attributed her actions to",
     "options": {
-      "A": "He said she wanted to close the hotel",
-      "B": "He said she wanted to punish the staff",
-      "C": "He said she wanted to leave the group",
-      "D": "He alleged she wanted more company shares and a larger portion of the contract"
+      "A": "a desire to leave the hotel business completely.",
+      "B": "a wish to protect the interests of the staff.",
+      "C": "a personal disagreement unrelated to the company.",
+      "D": "an alleged financial motive connected with control and business benefits."
     },
     "correctAnswer": "D",
     "examType": "jamb",
@@ -375,14 +375,14 @@
   },
   {
     "id": "w2w-c8-018",
-    "text": "What warning does Barrister Jide make about remaining silent in the face of wrongdoing?",
+    "text": "Barrister Jide’s warning about remaining silent in the face of wrongdoing argues that silence can",
     "options": {
-      "A": "remaining silent is the best way to prevent wrongdoing from spreading.",
-      "B": "refusing to challenge wrongdoing can allow it to continue.",
-      "C": "speaking up always creates more harm than keeping quiet.",
-      "D": "corruption disappears when people avoid discussing it."
+      "A": "allow harmful conduct to continue without challenge.",
+      "B": "guarantee that a conflict will end peacefully.",
+      "C": "replace the need for evidence.",
+      "D": "make every accusation automatically true."
     },
-    "correctAnswer": "B",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -397,12 +397,12 @@
   },
   {
     "id": "w2w-c8-019",
-    "text": "According to Barrister Jide, what should people fight when correcting bad characters?",
+    "text": "Barrister Jide’s advice to challenge corrupt thinking rather than attack a person physically promotes",
     "options": {
-      "A": "The person physically",
-      "B": "The person's mind and corrupt thinking",
-      "C": "The person's family",
-      "D": "The person's business interests"
+      "A": "retaliation as the best way to correct wrongdoing.",
+      "B": "addressing harmful attitudes and ideas without resorting to violence.",
+      "C": "avoiding all discussion of misconduct.",
+      "D": "punishing a person’s relatives for their actions."
     },
     "correctAnswer": "B",
     "examType": "jamb",
@@ -419,34 +419,12 @@
   },
   {
     "id": "w2w-c8-020",
-    "text": "What does Ade's explanation for helping Mrs Bunmi reveal about his motivation?",
+    "text": "Ade’s explanation for helping Mrs Bunmi reveals that his decision was guided mainly by",
     "options": {
-      "A": "he believed that doing nothing would conflict with his conscience.",
-      "B": "he expected Mrs Bunmi to give him a financial reward.",
-      "C": "he wanted to become a director in De-Classic Group.",
-      "D": "he hoped Dominic would offer him a job."
-    },
-    "correctAnswer": "A",
-    "examType": "jamb",
-    "subject": "english-language",
-    "year": 2027,
-    "educationLevel": "senior_secondary",
-    "topic": "Wounds to Wings - Chapter Eight: The Written Words",
-    "chapter": 8,
-    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Eight: The Written Words",
-    "provenance": {
-      "reviewStatus": "reviewed",
-      "sourceType": "book"
-    }
-  },
-  {
-    "id": "w2w-c8-021",
-    "text": "What career dream did Ade say had seemed to become a lifeless plan?",
-    "options": {
-      "A": "Becoming a lawyer",
-      "B": "Becoming a business executive",
-      "C": "Becoming a teacher",
-      "D": "Becoming one of the best ophthalmologists"
+      "A": "the expectation of a job in the company.",
+      "B": "a desire to become famous.",
+      "C": "the promise of a financial reward.",
+      "D": "his conscience and the belief that he should not ignore what he knew."
     },
     "correctAnswer": "D",
     "examType": "jamb",
@@ -462,35 +440,13 @@
     }
   },
   {
-    "id": "w2w-c8-022",
-    "text": "Mrs Bunmi's offer to adopt Ade symbolises her willingness to provide?",
+    "id": "w2w-c8-021",
+    "text": "When Ade describes his ambition to become an ophthalmologist as almost lifeless, he is expressing",
     "options": {
-      "A": "To employ him as a hotel manager",
-      "B": "To adopt him as her son",
-      "C": "To send him abroad immediately",
-      "D": "To make him a shareholder in De-Classic Group"
-    },
-    "correctAnswer": "B",
-    "examType": "jamb",
-    "subject": "english-language",
-    "year": 2027,
-    "educationLevel": "senior_secondary",
-    "topic": "Wounds to Wings - Chapter Eight: The Written Words",
-    "chapter": 8,
-    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Eight: The Written Words",
-    "provenance": {
-      "reviewStatus": "reviewed",
-      "sourceType": "book"
-    }
-  },
-  {
-    "id": "w2w-c8-023",
-    "text": "What does the quick return to education show about the effect of practical support?",
-    "options": {
-      "A": "Ade decided to postpone his education until he had become wealthy.",
-      "B": "he returned to graphic design instead of continuing his studies.",
-      "C": "practical support helped turn his educational ambition into immediate action.",
-      "D": "he was admitted to university before obtaining the required books."
+      "A": "a decision to abandon medicine permanently.",
+      "B": "resentment towards people who attend university.",
+      "C": "how hardship had weakened a once important educational dream.",
+      "D": "a preference for becoming a hotel manager."
     },
     "correctAnswer": "C",
     "examType": "jamb",
@@ -506,13 +462,57 @@
     }
   },
   {
-    "id": "w2w-c8-024",
-    "text": "What did Ade achieve a few months later?",
+    "id": "w2w-c8-022",
+    "text": "Mrs Bunmi’s offer to adopt Ade is significant because it represents",
     "options": {
-      "A": "He became a hotel director",
-      "B": "He opened a private hospital",
-      "C": "He gained admission to one of Nigeria's best universities to study medicine and surgery",
-      "D": "He became a company chairperson"
+      "A": "a willingness to offer him lasting family support and a sense of belonging.",
+      "B": "a plan to make him responsible for the hotel.",
+      "C": "an attempt to prevent him from continuing his education.",
+      "D": "a business agreement giving him company shares."
+    },
+    "correctAnswer": "A",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Eight: The Written Words",
+    "chapter": 8,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Eight: The Written Words",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c8-023",
+    "text": "Ade’s return to education demonstrates that practical support can",
+    "options": {
+      "A": "remove the need for personal effort or commitment.",
+      "B": "help turn a weakened ambition into a realistic next step.",
+      "C": "guarantee immediate professional success.",
+      "D": "make earlier hardships irrelevant to his life."
+    },
+    "correctAnswer": "B",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Eight: The Written Words",
+    "chapter": 8,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Eight: The Written Words",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c8-024",
+    "text": "Ade’s admission to a leading Nigerian university to study medicine and surgery marks",
+    "options": {
+      "A": "the end of his interest in ophthalmology.",
+      "B": "his decision to take over De-Classic Group.",
+      "C": "a concrete step towards the medical career he had once feared he might lose.",
+      "D": "proof that he had already qualified as a doctor."
     },
     "correctAnswer": "C",
     "examType": "jamb",
@@ -529,12 +529,12 @@
   },
   {
     "id": "w2w-c8-025",
-    "text": "What does Ade's later establishment of a hospital suggest about the long-term development of his ambition?",
+    "text": "Ade’s later establishment of a hospital, which eventually became part of a larger healthcare group, suggests that",
     "options": {
-      "A": "he established a business unrelated to healthcare.",
-      "B": "he opened a law firm to support Mrs Bunmi.",
-      "C": "he became a hotel owner and stopped practising medicine.",
-      "D": "he used his experience to establish a private hospital that later joined a larger healthcare group."
+      "A": "he abandoned his medical ambitions after university.",
+      "B": "his success depended only on the help he received.",
+      "C": "he chose business leadership instead of healthcare.",
+      "D": "he developed his original ambition into a wider contribution to healthcare."
     },
     "correctAnswer": "D",
     "examType": "jamb",
