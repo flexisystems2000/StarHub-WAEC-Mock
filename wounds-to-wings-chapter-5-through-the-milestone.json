@@ -1,34 +1,12 @@
 [
   {
     "id": "w2w-c5-001",
-    "text": "What is the title of Chapter Five?",
+    "text": "Ade's expulsion from Uncle Deji's home follows an accusation involving his bag. What makes the incident especially damaging to him?",
     "options": {
-      "A": "Gratitude",
-      "B": "The Tides",
-      "C": "Through the Milestone",
-      "D": "Reasons and Reality"
-    },
-    "correctAnswer": "C",
-    "examType": "jamb",
-    "subject": "english-language",
-    "year": 2027,
-    "educationLevel": "senior_secondary",
-    "topic": "Wounds to Wings - Chapter Five: Through the Milestone",
-    "chapter": 5,
-    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Five: Through the Milestone",
-    "provenance": {
-      "reviewStatus": "reviewed",
-      "sourceType": "book"
-    }
-  },
-  {
-    "id": "w2w-c5-002",
-    "text": "Why was Ade forced to leave Uncle Deji's house?",
-    "options": {
-      "A": "He was accused of having cocaine in his bag",
-      "B": "He refused to attend school",
-      "C": "He damaged the family car",
-      "D": "He argued with David about money"
+      "A": "A sudden loss of shelter is joined to the collapse of trust within the family",
+      "B": "He is required to change schools immediately",
+      "C": "His uncle asks him to take responsibility for the household",
+      "D": "He discovers that his father had concealed a second home"
     },
     "correctAnswer": "A",
     "examType": "jamb",
@@ -44,15 +22,37 @@
     }
   },
   {
-    "id": "w2w-c5-003",
-    "text": "What does the image of a severed family thread reveal about Ade's feelings after leaving Uncle Deji's house?",
+    "id": "w2w-c5-002",
+    "text": "The image of a severed family thread most strongly suggests that Ade",
     "options": {
-      "A": "Ade felt that his relationship with the family had become stronger after the accusation.",
-      "B": "Ade believed the family would soon reunite without any effort.",
-      "C": "Ade saw the separation as a minor disagreement that would quickly pass.",
-      "D": "Ade felt that a bond he had depended on had been broken by the accusation and expulsion."
+      "A": "expects the disagreement to strengthen family loyalty",
+      "B": "believes the separation is only temporary",
+      "C": "experiences the accusation as a rupture in a bond he relied on",
+      "D": "has decided that family relationships no longer matter"
     },
-    "correctAnswer": "D",
+    "correctAnswer": "C",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Five: Through the Milestone",
+    "chapter": 5,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Five: Through the Milestone",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c5-003",
+    "text": "Ade's decision to visit Mr Fredrick's former apartment after leaving the house is best understood as an attempt to",
+    "options": {
+      "A": "find a place associated with a familiar source of support",
+      "B": "recover property that legally belongs to him",
+      "C": "avoid seeking any kind of employment",
+      "D": "force his uncle to reconsider the accusation"
+    },
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -67,12 +67,12 @@
   },
   {
     "id": "w2w-c5-004",
-    "text": "Ade's decision to go to Mr Fredrick's former apartment after leaving his uncle's house shows that he was",
+    "text": "What does Ade's discovery that a new family occupies the apartment contribute to the chapter?",
     "options": {
-      "A": "returning to claim ownership of the apartment.",
-      "B": "seeking a familiar point of contact after suddenly losing his place to stay.",
-      "C": "trying to avoid finding work until his uncle apologised.",
-      "D": "expecting Mr Fredrick to have arranged a permanent job for him."
+      "A": "It proves Mr Fredrick deliberately deceived him",
+      "B": "It shows that Ade has lost another possible point of refuge",
+      "C": "It confirms that the new occupants know his uncle",
+      "D": "It suggests that the apartment has become a public shelter"
     },
     "correctAnswer": "B",
     "examType": "jamb",
@@ -89,14 +89,14 @@
   },
   {
     "id": "w2w-c5-005",
-    "text": "What did Ade discover when he reached Mr Fredrick's former apartment?",
+    "text": "Ade's search for work across several businesses mainly demonstrates his",
     "options": {
-      "A": "It had been occupied by a new family",
-      "B": "Mr Fredrick was waiting for him",
-      "C": "It had become an orphanage",
-      "D": "It was being renovated"
+      "A": "belief that he deserves a senior position",
+      "B": "refusal to accept help from anyone",
+      "C": "intention to return to school immediately",
+      "D": "willingness to act constructively despite sudden hardship"
     },
-    "correctAnswer": "A",
+    "correctAnswer": "D",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -111,14 +111,14 @@
   },
   {
     "id": "w2w-c5-006",
-    "text": "What does Ade's search across several businesses reveal about his response to being displaced?",
+    "text": "The reference to Ade's mother's experience at an orphanage deepens the narrative by",
     "options": {
-      "A": "he expected every business to offer him a senior position.",
-      "B": "he was unwilling to work unless Mr Fredrick recommended him.",
-      "C": "he wanted to avoid asking anyone for help.",
-      "D": "he was actively searching for honest work despite having lost his home and support."
+      "A": "linking his present uncertainty with an earlier part of his family history",
+      "B": "proving that Ade himself grew up in the same orphanage",
+      "C": "explaining why his father abandoned the family",
+      "D": "showing that the orphanage arranged his education"
     },
-    "correctAnswer": "D",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -133,14 +133,14 @@
   },
   {
     "id": "w2w-c5-007",
-    "text": "The fact that Ade's mother had once lived in an orphanage adds an important layer to the story because it",
+    "text": "Why does the familiar name of the orphanage affect Ade so strongly?",
     "options": {
-      "A": "connects Ade's present search for shelter with an earlier part of his family's history.",
-      "B": "proves that Ade had already lived at the same orphanage.",
-      "C": "explains why Ade decided to stop looking for employment.",
-      "D": "shows that the orphanage had arranged his parents' marriage."
+      "A": "He remembers working there as a child",
+      "B": "It was the place where Jerry first met him",
+      "C": "It recalls his father's account of meeting his mother",
+      "D": "He believes Mr Fredrick owns the institution"
     },
-    "correctAnswer": "A",
+    "correctAnswer": "C",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -155,14 +155,14 @@
   },
   {
     "id": "w2w-c5-008",
-    "text": "The familiar name of the orphanage connects Ade's present situation with?",
+    "text": "Jerry's reappearance is dramatically significant because he",
     "options": {
-      "A": "He had worked there before",
-      "B": "Simi had mentioned it",
-      "C": "It reminded him of his father's story about meeting his mother",
-      "D": "Mr Fredrick owned it"
+      "A": "offers Ade a safe route back into formal education",
+      "B": "appears when Ade is vulnerable and presents an offer that tests his principles",
+      "C": "takes responsibility for the accusation at Uncle Deji's house",
+      "D": "helps Ade secure one of the jobs he had applied for"
     },
-    "correctAnswer": "C",
+    "correctAnswer": "B",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -177,14 +177,14 @@
   },
   {
     "id": "w2w-c5-009",
-    "text": "Where had Ade's mother spent time before his father met her?",
+    "text": "Jerry's description of the men accompanying him as his 'loyal guys' chiefly helps to establish",
     "options": {
-      "A": "At an orphanage",
-      "B": "At a hotel",
-      "C": "At a hospital",
-      "D": "At a university hostel"
+      "A": "the close-knit nature of Ade's former school group",
+      "B": "the men's professional qualifications",
+      "C": "that the men are relatives of Uncle Deji",
+      "D": "Jerry's influence over a group prepared to follow him"
     },
-    "correctAnswer": "A",
+    "correctAnswer": "D",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -199,14 +199,14 @@
   },
   {
     "id": "w2w-c5-010",
-    "text": "Meeting Jerry near the orphanage creates tension in the chapter because Jerry",
+    "text": "Jerry's claim that he is involved in 'strategic robbery' creates a contrast between",
     "options": {
-      "A": "offers Ade a guaranteed return to school through a scholarship.",
-      "B": "arrives to apologise for a misunderstanding at their former school.",
-      "C": "helps Ade find a legitimate job connected to graphic design.",
-      "D": "reappears at a moment when Ade is vulnerable and offers him a path that conflicts with Ade's values."
+      "A": "his stated occupation and the respectable work Ade is seeking",
+      "B": "his interest in sports and Ade's interest in medicine",
+      "C": "his family background and Uncle Deji's family",
+      "D": "his lack of money and Ade's financial security"
     },
-    "correctAnswer": "D",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -221,14 +221,14 @@
   },
   {
     "id": "w2w-c5-011",
-    "text": "How many men were with Jerry in the car?",
+    "text": "Ade's inability to give Jerry a phone number is explained by the fact that",
     "options": {
-      "A": "One",
-      "B": "Three",
-      "C": "Two",
-      "D": "Four"
+      "A": "he has deliberately memorised a false number",
+      "B": "his phone has been permanently damaged",
+      "C": "his button phone does not yet have a SIM card",
+      "D": "he has decided to stop communicating with everyone"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "C",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -243,14 +243,14 @@
   },
   {
     "id": "w2w-c5-012",
-    "text": "How did Jerry describe the men accompanying him?",
+    "text": "The display of money from Jerry's briefcase is best read as an attempt to",
     "options": {
-      "A": "His classmates",
-      "B": "His employees at a shop",
-      "C": "His cousins",
-      "D": "His loyal guys"
+      "A": "prove that the men have legitimate employment",
+      "B": "make the offer appear financially attractive",
+      "C": "repay Ade for his earlier kindness",
+      "D": "show that Jerry has abandoned his former plans"
     },
-    "correctAnswer": "D",
+    "correctAnswer": "B",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -265,14 +265,14 @@
   },
   {
     "id": "w2w-c5-013",
-    "text": "What did Jerry claim was his occupation?",
+    "text": "Ade's refusal of Jerry's proposal is important because it shows that",
     "options": {
-      "A": "Strategic robbery",
-      "B": "Graphic designing",
-      "C": "Hotel management",
-      "D": "Security consulting"
+      "A": "he has no interest in earning money",
+      "B": "he believes every former friend is untrustworthy",
+      "C": "he is waiting for a better-paid opportunity",
+      "D": "his hardship has not displaced his sense of right and wrong"
     },
-    "correctAnswer": "A",
+    "correctAnswer": "D",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -287,14 +287,14 @@
   },
   {
     "id": "w2w-c5-014",
-    "text": "Why was Ade unable to share his phone number with Jerry?",
+    "text": "Jerry's reference to Ade's javelin ability is intended to",
     "options": {
-      "A": "He had forgotten it",
-      "B": "His phone was broken",
-      "C": "His button phone had no SIM card yet",
-      "D": "He had lost his phone"
+      "A": "use a remembered strength to make the recruitment offer persuasive",
+      "B": "remind Ade of a school competition he had lost",
+      "C": "encourage Ade to return to organised athletics",
+      "D": "prove that Jerry has become a sports coach"
     },
-    "correctAnswer": "C",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -309,166 +309,12 @@
   },
   {
     "id": "w2w-c5-015",
-    "text": "What did Jerry's associate bring out of the briefcase?",
+    "text": "What does Jerry's attempt to recruit Ade through his athletic ability reveal about his approach?",
     "options": {
-      "A": "Books and documents",
-      "B": "Bundles of cash",
-      "C": "Food and clothes",
-      "D": "A laptop"
-    },
-    "correctAnswer": "B",
-    "examType": "jamb",
-    "subject": "english-language",
-    "year": 2027,
-    "educationLevel": "senior_secondary",
-    "topic": "Wounds to Wings - Chapter Five: Through the Milestone",
-    "chapter": 5,
-    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Five: Through the Milestone",
-    "provenance": {
-      "reviewStatus": "reviewed",
-      "sourceType": "book"
-    }
-  },
-  {
-    "id": "w2w-c5-016",
-    "text": "What does Ade's response to Jerry's proposal reveal about his values?",
-    "options": {
-      "A": "he accepted because Jerry was an old school friend.",
-      "B": "he rejected the proposal and tried to persuade Jerry to leave criminal activity.",
-      "C": "he agreed to join only if the group paid him first.",
-      "D": "he avoided answering because he wanted to consider the offer later."
-    },
-    "correctAnswer": "B",
-    "examType": "jamb",
-    "subject": "english-language",
-    "year": 2027,
-    "educationLevel": "senior_secondary",
-    "topic": "Wounds to Wings - Chapter Five: Through the Milestone",
-    "chapter": 5,
-    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Five: Through the Milestone",
-    "provenance": {
-      "reviewStatus": "reviewed",
-      "sourceType": "book"
-    }
-  },
-  {
-    "id": "w2w-c5-017",
-    "text": "Which school activity did Jerry recall to argue that Ade could be useful to them?",
-    "options": {
-      "A": "Throwing javelin",
-      "B": "Long-distance running",
-      "C": "Football goalkeeping",
-      "D": "Swimming"
-    },
-    "correctAnswer": "A",
-    "examType": "jamb",
-    "subject": "english-language",
-    "year": 2027,
-    "educationLevel": "senior_secondary",
-    "topic": "Wounds to Wings - Chapter Five: Through the Milestone",
-    "chapter": 5,
-    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Five: Through the Milestone",
-    "provenance": {
-      "reviewStatus": "reviewed",
-      "sourceType": "book"
-    }
-  },
-  {
-    "id": "w2w-c5-018",
-    "text": "What does Jerry's attempt to recruit Ade through his sporting ability reveal about the group's intentions?",
-    "options": {
-      "A": "Jerry believed Ade's sporting skill could help the group plan legal security work.",
-      "B": "Jerry was trying to persuade Ade to become the group's accountant.",
-      "C": "Jerry wanted Ade to teach the men how to play javelin.",
-      "D": "Jerry was exploiting Ade's athletic ability for a violent criminal purpose."
-    },
-    "correctAnswer": "D",
-    "examType": "jamb",
-    "subject": "english-language",
-    "year": 2027,
-    "educationLevel": "senior_secondary",
-    "topic": "Wounds to Wings - Chapter Five: Through the Milestone",
-    "chapter": 5,
-    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Five: Through the Milestone",
-    "provenance": {
-      "reviewStatus": "reviewed",
-      "sourceType": "book"
-    }
-  },
-  {
-    "id": "w2w-c5-019",
-    "text": "What happened when Ade tried to leave Jerry's house?",
-    "options": {
-      "A": "Jerry drove him home",
-      "B": "Two men blocked his path and one held him at gunpoint",
-      "C": "The police arrived",
-      "D": "Jerry apologised and let him go"
-    },
-    "correctAnswer": "B",
-    "examType": "jamb",
-    "subject": "english-language",
-    "year": 2027,
-    "educationLevel": "senior_secondary",
-    "topic": "Wounds to Wings - Chapter Five: Through the Milestone",
-    "chapter": 5,
-    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Five: Through the Milestone",
-    "provenance": {
-      "reviewStatus": "reviewed",
-      "sourceType": "book"
-    }
-  },
-  {
-    "id": "w2w-c5-020",
-    "text": "What did Jerry eventually tell his men to do?",
-    "options": {
-      "A": "Take Ade's bag",
-      "B": "Keep Ade in the house",
-      "C": "Call Uncle Deji",
-      "D": "Set Ade free and let him go"
-    },
-    "correctAnswer": "D",
-    "examType": "jamb",
-    "subject": "english-language",
-    "year": 2027,
-    "educationLevel": "senior_secondary",
-    "topic": "Wounds to Wings - Chapter Five: Through the Milestone",
-    "chapter": 5,
-    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Five: Through the Milestone",
-    "provenance": {
-      "reviewStatus": "reviewed",
-      "sourceType": "book"
-    }
-  },
-  {
-    "id": "w2w-c5-021",
-    "text": "Why did Ade take refuge near the hotel after escaping Jerry's house?",
-    "options": {
-      "A": "he sought a place where he could remain out of sight and avoid immediate danger.",
-      "B": "he went there to meet Mr Fredrick for a scheduled appointment.",
-      "C": "he entered the hotel to ask for a permanent job.",
-      "D": "he returned to Jerry's house to collect his belongings."
-    },
-    "correctAnswer": "A",
-    "examType": "jamb",
-    "subject": "english-language",
-    "year": 2027,
-    "educationLevel": "senior_secondary",
-    "topic": "Wounds to Wings - Chapter Five: Through the Milestone",
-    "chapter": 5,
-    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Five: Through the Milestone",
-    "provenance": {
-      "reviewStatus": "reviewed",
-      "sourceType": "book"
-    }
-  },
-  {
-    "id": "w2w-c5-022",
-    "text": "What did Ade do while hiding near the hotel gate?",
-    "options": {
-      "A": "He called Simi",
-      "B": "He slept immediately",
-      "C": "He took out his phone and turned on the recorder to sing",
-      "D": "He tried to force the gate open"
+      "A": "He wants Ade to train young athletes",
+      "B": "He is offering Ade a scholarship based on sporting talent",
+      "C": "He is using personal knowledge of Ade to make a harmful proposal seem appealing",
+      "D": "He believes Ade should become a professional sportsman"
     },
     "correctAnswer": "C",
     "examType": "jamb",
@@ -484,15 +330,15 @@
     }
   },
   {
-    "id": "w2w-c5-023",
-    "text": "Who did Ade overhear speaking outside the hotel?",
+    "id": "w2w-c5-016",
+    "text": "Ade's attempt to leave Jerry's house reveals a sharp change in the encounter from",
     "options": {
-      "A": "Jerry and his men",
-      "B": "Dominic Otche and a driver",
-      "C": "Mr Fredrick and Mrs Deji",
-      "D": "Uncle Deji and David"
+      "A": "a friendly reunion to a situation in which his freedom is restricted",
+      "B": "a business discussion to a family celebration",
+      "C": "a sports conversation to a school examination",
+      "D": "a disagreement to a peaceful negotiation"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -506,13 +352,13 @@
     }
   },
   {
-    "id": "w2w-c5-024",
-    "text": "What did Dominic say about the people involved in the job?",
+    "id": "w2w-c5-017",
+    "text": "When Jerry eventually allows Ade to leave, the episode does not erase the danger Ade has faced. This is because",
     "options": {
-      "A": "They had all gone home",
-      "B": "They were still waiting",
-      "C": "They had refused payment",
-      "D": "They had all gotten their pay"
+      "A": "Ade has agreed to join the group later",
+      "B": "the men have promised to find him a job",
+      "C": "Jerry has asked him to keep the meeting secret",
+      "D": "the threat itself shows how coercive the supposed opportunity was"
     },
     "correctAnswer": "D",
     "examType": "jamb",
@@ -528,15 +374,169 @@
     }
   },
   {
-    "id": "w2w-c5-025",
-    "text": "Which quality is most clearly demonstrated by Ade's response to rejection and danger?",
+    "id": "w2w-c5-018",
+    "text": "Ade's decision to take refuge near the hotel after leaving Jerry's house suggests that he is",
     "options": {
-      "A": "resilience and determination to keep moving forward.",
-      "B": "a willingness to accept Jerry's criminal offer.",
-      "C": "a tendency to blame others for every setback.",
-      "D": "a belief that difficult circumstances make further effort pointless."
+      "A": "trying to arrange another meeting with Jerry",
+      "B": "seeking temporary safety while he considers what to do next",
+      "C": "waiting for Uncle Deji to arrive with his belongings",
+      "D": "looking for a permanent job at the hotel"
+    },
+    "correctAnswer": "B",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Five: Through the Milestone",
+    "chapter": 5,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Five: Through the Milestone",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c5-019",
+    "text": "Ade's use of his phone recorder while near the hotel is most closely connected with his",
+    "options": {
+      "A": "attempt to contact the police",
+      "B": "plan to record Jerry's conversation",
+      "C": "return to singing as a familiar personal outlet",
+      "D": "effort to document the money he had seen"
+    },
+    "correctAnswer": "C",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Five: Through the Milestone",
+    "chapter": 5,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Five: Through the Milestone",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c5-020",
+    "text": "The conversation Ade overhears outside the hotel introduces information about",
+    "options": {
+      "A": "the payment of people involved in a separate job",
+      "B": "the return of his missing school certificates",
+      "C": "a plan to reopen Mr Fredrick's apartment",
+      "D": "Uncle Deji's decision to search for him"
     },
     "correctAnswer": "A",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Five: Through the Milestone",
+    "chapter": 5,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Five: Through the Milestone",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c5-021",
+    "text": "The contrast between Ade's circumstances and the conversation about payment outside the hotel highlights",
+    "options": {
+      "A": "how quickly Ade has become wealthy",
+      "B": "that every person in the chapter shares the same priorities",
+      "C": "that financial success always depends on crime",
+      "D": "the unequal positions of someone seeking basic security and people discussing paid work"
+    },
+    "correctAnswer": "D",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Five: Through the Milestone",
+    "chapter": 5,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Five: Through the Milestone",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c5-022",
+    "text": "Across the chapter, Ade's repeated search for shelter and honest work develops the theme of",
+    "options": {
+      "A": "the certainty that family conflicts resolve themselves",
+      "B": "resilience under pressure without surrendering personal values",
+      "C": "the superiority of wealth over education",
+      "D": "the idea that friendship guarantees safety"
+    },
+    "correctAnswer": "B",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Five: Through the Milestone",
+    "chapter": 5,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Five: Through the Milestone",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c5-023",
+    "text": "Which interpretation best explains the title 'Through the Milestone' in light of Ade's experiences?",
+    "options": {
+      "A": "Ade has completed every goal he set for himself",
+      "B": "Ade's life has returned to the comfort he knew before",
+      "C": "he is passing through a difficult turning point that may shape his next stage",
+      "D": "he has decided that his ambitions are no longer important"
+    },
+    "correctAnswer": "C",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Five: Through the Milestone",
+    "chapter": 5,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Five: Through the Milestone",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c5-024",
+    "text": "The chapter's sequence of rejection, a risky offer and temporary refuge mainly serves to",
+    "options": {
+      "A": "show how successive pressures test Ade's judgement and resolve",
+      "B": "prove that Ade is responsible for every setback",
+      "C": "suggest that he should accept any offer of help",
+      "D": "shift the story away from his personal development"
+    },
+    "correctAnswer": "A",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Five: Through the Milestone",
+    "chapter": 5,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Five: Through the Milestone",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c5-025",
+    "text": "Which statement best captures the central conflict Ade faces in this chapter?",
+    "options": {
+      "A": "He must choose between returning to sports and studying medicine",
+      "B": "He must decide whether to forgive his uncle before finding work",
+      "C": "He must choose between staying with Jerry and returning to school",
+      "D": "He must navigate material insecurity while resisting pressure to compromise his principles"
+    },
+    "correctAnswer": "D",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
