@@ -132,9 +132,9 @@
     "uniqueQuestionStems": true,
     "allAnswerKeysValid": true,
     "globalAnswerDistribution": {
-      "A": 73,
-      "B": 70,
-      "C": 68,
+      "A": 76,
+      "B": 71,
+      "C": 64,
       "D": 71
     },
     "sourceAudit": {
@@ -164,9 +164,42 @@
       ],
       "answerKeyCorrections": [
         "w2w-c7-020",
-        "w2w-c10-025"
+        "w2w-c10-025",
+        "w2w-c3-014",
+        "w2w-c3-017",
+        "w2w-c3-022",
+        "w2w-c3-023",
+        "w2w-c3-031",
+        "w2w-c4-014",
+        "w2w-c4-015",
+        "w2w-c4-020",
+        "w2w-c5-016",
+        "w2w-c7-024",
+        "w2w-c9-024",
+        "w2w-c10-014",
+        "w2w-c10-020"
       ],
-      "notes": "A targeted editorial pass revised 73 question stems and/or distractor sets across all chapters. Existing question counts and IDs were retained. Two answer keys were corrected after reviewing the option sets: w2w-c7-020 now points to the recording-related answer (A), and w2w-c10-025 now points to Jimmy (A). This pass improves question construction but does not constitute a complete independent source verification of every question."
+      "notes": "A targeted editorial pass revised 73 question stems and/or distractor sets across all chapters. A subsequent answer-key audit found 13 additional mismatches caused by replacing option sets without relocating the answer key; those keys have now been corrected. Two earlier corrections (Chapter 7 Q20 and Chapter 10 Q25) remain. Five Chapter 1 option sets were also polished for grammatical fit. This does not constitute complete source verification of all 282 questions."
+    },
+    "finalReaudit": {
+      "date": "2026-12-10",
+      "totalQuestions": 282,
+      "invalidOptionSets": 0,
+      "invalidAnswerKeys": 0,
+      "duplicateIds": 0,
+      "duplicateStems": 0,
+      "chapterMetadataMismatches": 0,
+      "answerDistribution": {
+        "A": 76,
+        "B": 71,
+        "C": 64,
+        "D": 71
+      },
+      "qualityCaveats": [
+        "A sizeable portion of the bank still tests direct factual recall rather than inference or application.",
+        "Many distractors remain noticeably shorter or less detailed than the correct answer, creating answer-length cues.",
+        "Chapters 1-10 have not been fully re-verified question-by-question against every original PDF page."
+      ]
     }
   }
 }
