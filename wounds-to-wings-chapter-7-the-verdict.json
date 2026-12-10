@@ -1,56 +1,12 @@
 [
   {
     "id": "w2w-c7-001",
-    "text": "What is the title of Chapter Seven?",
+    "text": "The chapter’s courtroom setting mainly shifts the story from Ade’s private hardship to",
     "options": {
-      "A": "The Written Words",
-      "B": "Gratitude",
-      "C": "The Verdict",
-      "D": "The Tides"
-    },
-    "correctAnswer": "C",
-    "examType": "jamb",
-    "subject": "english-language",
-    "year": 2027,
-    "educationLevel": "senior_secondary",
-    "topic": "Wounds to Wings - Chapter Seven: The Verdict",
-    "chapter": 7,
-    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Seven: The Verdict",
-    "provenance": {
-      "reviewStatus": "reviewed",
-      "sourceType": "book"
-    }
-  },
-  {
-    "id": "w2w-c7-002",
-    "text": "Who called the courtroom to order at the beginning of the chapter?",
-    "options": {
-      "A": "The judge",
-      "B": "Barrister Tony Otche",
-      "C": "Mr Nagoma",
-      "D": "The bailiff"
-    },
-    "correctAnswer": "D",
-    "examType": "jamb",
-    "subject": "english-language",
-    "year": 2027,
-    "educationLevel": "senior_secondary",
-    "topic": "Wounds to Wings - Chapter Seven: The Verdict",
-    "chapter": 7,
-    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Seven: The Verdict",
-    "provenance": {
-      "reviewStatus": "reviewed",
-      "sourceType": "book"
-    }
-  },
-  {
-    "id": "w2w-c7-003",
-    "text": "What was the judge wearing when she entered the courtroom?",
-    "options": {
-      "A": "A black robe and a judicial wig",
-      "B": "A white gown and a cap",
-      "C": "A police uniform",
-      "D": "A business suit"
+      "A": "a public examination of events that may determine another person’s future.",
+      "B": "a celebration of Ade’s academic achievements.",
+      "C": "a dispute over who should manage the hotel.",
+      "D": "a discussion of the family’s travel plans."
     },
     "correctAnswer": "A",
     "examType": "jamb",
@@ -66,57 +22,13 @@
     }
   },
   {
-    "id": "w2w-c7-004",
-    "text": "Who was sitting beside Ade in the courtroom?",
+    "id": "w2w-c7-002",
+    "text": "The bailiff’s call for order at the opening of the hearing establishes",
     "options": {
-      "A": "Mr Dominic",
-      "B": "Mr Fredrick",
-      "C": "Barrister Jide Bode",
-      "D": "Mr Nagoma"
-    },
-    "correctAnswer": "D",
-    "examType": "jamb",
-    "subject": "english-language",
-    "year": 2027,
-    "educationLevel": "senior_secondary",
-    "topic": "Wounds to Wings - Chapter Seven: The Verdict",
-    "chapter": 7,
-    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Seven: The Verdict",
-    "provenance": {
-      "reviewStatus": "reviewed",
-      "sourceType": "book"
-    }
-  },
-  {
-    "id": "w2w-c7-005",
-    "text": "How old was Mr Nagoma, according to the account given to Ade?",
-    "options": {
-      "A": "Mid-forties",
-      "B": "Twenty years old",
-      "C": "Fifty years old",
-      "D": "Thirty-six years old"
-    },
-    "correctAnswer": "D",
-    "examType": "jamb",
-    "subject": "english-language",
-    "year": 2027,
-    "educationLevel": "senior_secondary",
-    "topic": "Wounds to Wings - Chapter Seven: The Verdict",
-    "chapter": 7,
-    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Seven: The Verdict",
-    "provenance": {
-      "reviewStatus": "reviewed",
-      "sourceType": "book"
-    }
-  },
-  {
-    "id": "w2w-c7-006",
-    "text": "Where were Mrs Bunmi's two children living?",
-    "options": {
-      "A": "Nigeria and Ghana",
-      "B": "The United States and France",
-      "C": "The United Kingdom and Canada",
-      "D": "South Africa and Kenya"
+      "A": "that the lawyers have already reached an agreement.",
+      "B": "that the witness has withdrawn the allegation.",
+      "C": "the formal setting in which competing accounts will be examined.",
+      "D": "that the judge has delivered the final decision."
     },
     "correctAnswer": "C",
     "examType": "jamb",
@@ -132,13 +44,35 @@
     }
   },
   {
-    "id": "w2w-c7-007",
-    "text": "Who represented the prosecution?",
+    "id": "w2w-c7-003",
+    "text": "The judge’s formal robe and wig most directly reinforce the idea that",
     "options": {
-      "A": "Barrister Jide Bode",
-      "B": "Barrister Tony Otche",
-      "C": "Mr Nagoma",
-      "D": "Dominic"
+      "A": "the hearing is a social gathering rather than a legal proceeding.",
+      "B": "the judge is personally connected to the hotel.",
+      "C": "the accused has already been found guilty.",
+      "D": "the court is an institution expected to apply formal procedures."
+    },
+    "correctAnswer": "D",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Seven: The Verdict",
+    "chapter": 7,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Seven: The Verdict",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c7-004",
+    "text": "Mr Nagoma’s presence beside Ade is significant because he",
+    "options": {
+      "A": "is appearing as the prosecution’s principal witness.",
+      "B": "provides Ade with support while they follow a case involving people they know.",
+      "C": "has been appointed to decide the case.",
+      "D": "is representing Mrs Bunmi as her lawyer."
     },
     "correctAnswer": "B",
     "examType": "jamb",
@@ -154,13 +88,13 @@
     }
   },
   {
-    "id": "w2w-c7-008",
-    "text": "Who was Mrs Bunmi's lawyer?",
+    "id": "w2w-c7-005",
+    "text": "The detail that Mr Nagoma is thirty-six contributes mainly to",
     "options": {
-      "A": "Barrister Jide Bode",
-      "B": "Barrister Tony Otche",
-      "C": "Mr Moses",
-      "D": "Mr Fredrick"
+      "A": "the reader’s understanding of the background information Ade has about him.",
+      "B": "proof that Mr Nagoma is too young to give evidence.",
+      "C": "an explanation for why the judge recognises him.",
+      "D": "evidence that he owns the hotel."
     },
     "correctAnswer": "A",
     "examType": "jamb",
@@ -176,13 +110,79 @@
     }
   },
   {
-    "id": "w2w-c7-009",
-    "text": "The accusation against Mrs Bunmi is especially serious because it concerns",
+    "id": "w2w-c7-006",
+    "text": "Mrs Bunmi’s children living in different countries helps explain why",
     "options": {
-      "A": "the alleged poisoning and murder of someone known to the people involved.",
-      "B": "a disagreement over the ownership of the hotel.",
-      "C": "the loss of company documents during a business meeting.",
-      "D": "a dispute about the payment of hotel employees."
+      "A": "they are serving as witnesses in the courtroom.",
+      "B": "the hotel has been closed permanently.",
+      "C": "Mr Nagoma is unable to recognise Dominic.",
+      "D": "her family is not physically present with her during the proceedings."
+    },
+    "correctAnswer": "D",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Seven: The Verdict",
+    "chapter": 7,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Seven: The Verdict",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c7-007",
+    "text": "Barrister Tony Otche’s role as prosecution counsel means that he is expected to",
+    "options": {
+      "A": "defend Mrs Bunmi against the accusation.",
+      "B": "decide whether the witnesses are telling the truth.",
+      "C": "present the case against Mrs Bunmi on behalf of the prosecution.",
+      "D": "give the judge a private account outside the hearing."
+    },
+    "correctAnswer": "C",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Seven: The Verdict",
+    "chapter": 7,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Seven: The Verdict",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c7-008",
+    "text": "Barrister Jide Bode’s role differs from Tony Otche’s because Jide",
+    "options": {
+      "A": "represents Mrs Bunmi’s defence while Tony presents the prosecution’s case.",
+      "B": "is the court official who calls the hearing to order.",
+      "C": "is the witness who reported the incident.",
+      "D": "is responsible for recording the proceedings."
+    },
+    "correctAnswer": "B",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Seven: The Verdict",
+    "chapter": 7,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Seven: The Verdict",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c7-009",
+    "text": "The accusation against Mrs Bunmi is especially grave because it involves an alleged",
+    "options": {
+      "A": "poisoning and death, making the evidence and its reliability central to the hearing.",
+      "B": "disagreement over hotel ownership and management.",
+      "C": "failure to keep accurate records of room service.",
+      "D": "breach of an ordinary employment agreement."
     },
     "correctAnswer": "A",
     "examType": "jamb",
@@ -199,14 +199,14 @@
   },
   {
     "id": "w2w-c7-010",
-    "text": "Dominic's role in reporting the incident becomes important to the case because his account",
+    "text": "Dominic’s report of the incident should be treated as",
     "options": {
-      "A": "helps set the legal process in motion but must still be tested against other evidence.",
-      "B": "automatically establishes Mrs Bunmi's guilt without further examination.",
-      "C": "removes the need for witnesses to give evidence in court.",
-      "D": "proves that no one else could have been involved."
+      "A": "conclusive proof that Mrs Bunmi is guilty.",
+      "B": "irrelevant because only physical evidence matters.",
+      "C": "a substitute for hearing the other witnesses.",
+      "D": "an account that helps initiate the case but still requires careful examination."
     },
-    "correctAnswer": "B",
+    "correctAnswer": "D",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -221,12 +221,12 @@
   },
   {
     "id": "w2w-c7-011",
-    "text": "Why did the defence object to the use of close-ended questions?",
+    "text": "The defence’s objection to close-ended questions suggests concern that such questions may",
     "options": {
-      "A": "closed questions are always unlawful in every courtroom.",
-      "B": "the questions could restrict the witness's explanation and shape the answer unfairly.",
-      "C": "the witness had refused to enter the courtroom.",
-      "D": "the prosecution had not prepared any questions."
+      "A": "allow the witness to give unlimited unrelated details.",
+      "B": "limit the witness’s explanation or steer the response toward a particular answer.",
+      "C": "prevent the judge from hearing the prosecution.",
+      "D": "make every statement by the witness inadmissible."
     },
     "correctAnswer": "B",
     "examType": "jamb",
@@ -243,34 +243,12 @@
   },
   {
     "id": "w2w-c7-012",
-    "text": "Why had Mrs Bunmi replaced the drink, according to her lawyer?",
+    "text": "Mrs Bunmi’s explanation for replacing the drink is relevant because it offers",
     "options": {
-      "A": "She wanted to avoid paying for it",
-      "B": "She did not drink alcohol and wanted accurate sales records",
-      "C": "The waiter had spilled it",
-      "D": "The drink belonged to the deceased"
-    },
-    "correctAnswer": "B",
-    "examType": "jamb",
-    "subject": "english-language",
-    "year": 2027,
-    "educationLevel": "senior_secondary",
-    "topic": "Wounds to Wings - Chapter Seven: The Verdict",
-    "chapter": 7,
-    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Seven: The Verdict",
-    "provenance": {
-      "reviewStatus": "reviewed",
-      "sourceType": "book"
-    }
-  },
-  {
-    "id": "w2w-c7-013",
-    "text": "Who did the prosecution call after questioning Mrs Bunmi?",
-    "options": {
-      "A": "Ade",
-      "B": "Mr Nagoma",
-      "C": "Miss Zani, a room-service worker",
-      "D": "Mrs Bunmi's daughter"
+      "A": "proof that the drink was never served to anyone.",
+      "B": "evidence that she owned the deceased’s property.",
+      "C": "an alternative explanation for an action that might otherwise appear suspicious.",
+      "D": "confirmation that the waiter deliberately altered the drink."
     },
     "correctAnswer": "C",
     "examType": "jamb",
@@ -286,13 +264,35 @@
     }
   },
   {
-    "id": "w2w-c7-014",
-    "text": "What was Mr Nagoma's reaction when Zani approached the witness stand?",
+    "id": "w2w-c7-013",
+    "text": "Calling Miss Zani after Mrs Bunmi has been questioned allows the court to",
     "options": {
-      "A": "He applauded her",
-      "B": "He laughed",
-      "C": "He left the courtroom",
-      "D": "He exclaimed in surprise and disappointment"
+      "A": "hear another account that may support or challenge the claims already presented.",
+      "B": "avoid examining the events surrounding the incident.",
+      "C": "treat the defence’s explanation as automatically true.",
+      "D": "end the trial without considering further evidence."
+    },
+    "correctAnswer": "A",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Seven: The Verdict",
+    "chapter": 7,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Seven: The Verdict",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c7-014",
+    "text": "Mr Nagoma’s visible surprise and disappointment when Zani approaches the stand suggest that",
+    "options": {
+      "A": "he has never seen her before.",
+      "B": "he knows she has already been acquitted.",
+      "C": "he is pleased that she has been promoted.",
+      "D": "he did not expect her to appear as a witness, given what he remembers about her."
     },
     "correctAnswer": "D",
     "examType": "jamb",
@@ -309,34 +309,12 @@
   },
   {
     "id": "w2w-c7-015",
-    "text": "Why was Ade's recognition of Dominic important to the case?",
+    "text": "Ade’s recognition of Dominic matters because it connects",
     "options": {
-      "A": "it linked the man Ade had seen near the hotel with the person involved in the case.",
-      "B": "it proved Dominic had been Ade's teacher.",
-      "C": "it showed Dominic had been working as the hotel gateman.",
-      "D": "it established that Dominic was related to Mr Gideon."
-    },
-    "correctAnswer": "A",
-    "examType": "jamb",
-    "subject": "english-language",
-    "year": 2027,
-    "educationLevel": "senior_secondary",
-    "topic": "Wounds to Wings - Chapter Seven: The Verdict",
-    "chapter": 7,
-    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Seven: The Verdict",
-    "provenance": {
-      "reviewStatus": "reviewed",
-      "sourceType": "book"
-    }
-  },
-  {
-    "id": "w2w-c7-016",
-    "text": "Ade's memory of hearing the word 'death' becomes significant when?",
-    "options": {
-      "A": "That he would resign from the hotel",
-      "B": "The word 'death'",
-      "C": "That Mrs Bunmi had apologised",
-      "D": "That Zani had been promoted"
+      "A": "the judge’s ruling with the hotel’s ownership records.",
+      "B": "a person Ade encountered around the hotel with an individual relevant to the case.",
+      "C": "Mr Nagoma’s family history with the prosecution.",
+      "D": "Zani’s testimony with Mrs Bunmi’s children."
     },
     "correctAnswer": "B",
     "examType": "jamb",
@@ -352,35 +330,13 @@
     }
   },
   {
-    "id": "w2w-c7-017",
-    "text": "What was Ade's likely reason for asking to speak privately with Mr Nagoma?",
+    "id": "w2w-c7-016",
+    "text": "Ade’s recollection of hearing the word “death” becomes important when he",
     "options": {
-      "A": "he wanted to ask the judge to end the trial immediately.",
-      "B": "he wanted to leave before the next witness was called.",
-      "C": "he wanted to discuss a private business arrangement.",
-      "D": "he wanted to share a memory that might affect how Mr Nagoma understood the case."
-    },
-    "correctAnswer": "D",
-    "examType": "jamb",
-    "subject": "english-language",
-    "year": 2027,
-    "educationLevel": "senior_secondary",
-    "topic": "Wounds to Wings - Chapter Seven: The Verdict",
-    "chapter": 7,
-    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Seven: The Verdict",
-    "provenance": {
-      "reviewStatus": "reviewed",
-      "sourceType": "book"
-    }
-  },
-  {
-    "id": "w2w-c7-018",
-    "text": "What did Ade tell Mr Nagoma about Dominic?",
-    "options": {
-      "A": "Dominic had offered him a job",
-      "B": "Dominic was Mrs Bunmi's brother",
-      "C": "Dominic was the murderer",
-      "D": "Dominic had left the country"
+      "A": "decides that the trial should be postponed indefinitely.",
+      "B": "realises that the word was spoken by the judge during sentencing.",
+      "C": "connects what he overheard near the hotel with the death being discussed in court.",
+      "D": "remembers that Mr Nagoma had used the word during their first meeting."
     },
     "correctAnswer": "C",
     "examType": "jamb",
@@ -396,15 +352,59 @@
     }
   },
   {
-    "id": "w2w-c7-019",
-    "text": "What did Mr Nagoma remember about Zani?",
+    "id": "w2w-c7-017",
+    "text": "Ade’s request to speak privately with Mr Nagoma most reasonably indicates that he",
     "options": {
-      "A": "She had volunteered to secure the hotel gate on his behalf that night",
-      "B": "She had given him a room key",
-      "C": "She had called the judge",
-      "D": "She had worked as his personal assistant"
+      "A": "has remembered information that may change how Mr Nagoma understands the case.",
+      "B": "wants Mr Nagoma to influence the judge personally.",
+      "C": "plans to withdraw from the courtroom without explanation.",
+      "D": "wishes to discuss an unrelated business opportunity."
     },
     "correctAnswer": "A",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Seven: The Verdict",
+    "chapter": 7,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Seven: The Verdict",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c7-018",
+    "text": "When Ade tells Mr Nagoma that Dominic was involved in the conversation he overheard, he is",
+    "options": {
+      "A": "offering a final legal judgement about Dominic’s guilt.",
+      "B": "claiming that Dominic is related to Mrs Bunmi.",
+      "C": "repeating a rumour without identifying its source.",
+      "D": "sharing a connection between his earlier experience and the person in the case."
+    },
+    "correctAnswer": "D",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Seven: The Verdict",
+    "chapter": 7,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Seven: The Verdict",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c7-019",
+    "text": "Mr Nagoma’s memory that Zani volunteered to secure the hotel gate is important because it",
+    "options": {
+      "A": "proves that Zani could not have been present elsewhere that night.",
+      "B": "may affect how he evaluates her account and the events surrounding the incident.",
+      "C": "establishes that she was responsible for the hotel’s finances.",
+      "D": "shows that she had been appointed as Mrs Bunmi’s lawyer."
+    },
+    "correctAnswer": "B",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -419,14 +419,14 @@
   },
   {
     "id": "w2w-c7-020",
-    "text": "What possibility occurred to Ade when he remembered the voice recorder on his phone?",
+    "text": "Ade’s memory of the voice recorder creates a possible evidential lead because",
     "options": {
-      "A": "that the recording might contain the conversation he had overheard.",
-      "B": "that the recording was a message from Mrs Bunmi.",
-      "C": "that the recording had been deleted before he left the hotel.",
-      "D": "that the recording would automatically prove every detail of the case."
+      "A": "any phone recording is automatically accepted as proof.",
+      "B": "the recording must contain a complete view of the incident.",
+      "C": "it may preserve part of the conversation he previously overheard.",
+      "D": "it confirms that every person in the courtroom was recorded."
     },
-    "correctAnswer": "A",
+    "correctAnswer": "C",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -441,12 +441,12 @@
   },
   {
     "id": "w2w-c7-021",
-    "text": "What concern did Mr Nagoma raise about relying on the recording?",
+    "text": "Mr Nagoma’s caution about the recording reflects the need to consider",
     "options": {
-      "A": "the recording's clarity and context, as well as the risk of making an unsupported accusation.",
-      "B": "whether Ade had enough storage space on his phone.",
-      "C": "whether the recording had been made on a new device.",
-      "D": "whether the hotel staff would recognise the sound of the phone."
+      "A": "whether its sound, context and meaning can be established before relying on it.",
+      "B": "whether Ade can replace the judge in assessing evidence.",
+      "C": "whether a recording is more important than every witness.",
+      "D": "whether the phone is newer than the hotel’s security system."
     },
     "correctAnswer": "A",
     "examType": "jamb",
@@ -463,56 +463,12 @@
   },
   {
     "id": "w2w-c7-022",
-    "text": "Finding the saved voice recording matters to the case because it may",
+    "text": "The saved recording could assist the case chiefly by",
     "options": {
-      "A": "provide an independent account that can be compared with the claims made in court.",
-      "B": "replace the judge's responsibility to assess all the evidence.",
-      "C": "prove every detail of the case even if the audio is unclear.",
-      "D": "show that Ade had recorded the entire incident in person."
-    },
-    "correctAnswer": "B",
-    "examType": "jamb",
-    "subject": "english-language",
-    "year": 2027,
-    "educationLevel": "senior_secondary",
-    "topic": "Wounds to Wings - Chapter Seven: The Verdict",
-    "chapter": 7,
-    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Seven: The Verdict",
-    "provenance": {
-      "reviewStatus": "reviewed",
-      "sourceType": "book"
-    }
-  },
-  {
-    "id": "w2w-c7-023",
-    "text": "What did Mr Nagoma do after finding the recording?",
-    "options": {
-      "A": "He deleted it",
-      "B": "He sent it to Dominic",
-      "C": "He played the saved recordings until he found the muffled audio",
-      "D": "He handed the phone to the bailiff immediately"
-    },
-    "correctAnswer": "C",
-    "examType": "jamb",
-    "subject": "english-language",
-    "year": 2027,
-    "educationLevel": "senior_secondary",
-    "topic": "Wounds to Wings - Chapter Seven: The Verdict",
-    "chapter": 7,
-    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Seven: The Verdict",
-    "provenance": {
-      "reviewStatus": "reviewed",
-      "sourceType": "book"
-    }
-  },
-  {
-    "id": "w2w-c7-024",
-    "text": "What does Ade's offer to testify reveal about his role in the trial?",
-    "options": {
-      "A": "he chose to remain a silent observer throughout the proceedings.",
-      "B": "he decided to leave the courtroom without explaining what he knew.",
-      "C": "he asked the prosecution to speak on his behalf.",
-      "D": "he accepted that he had information to share and offered to testify."
+      "A": "proving guilt regardless of what can be heard.",
+      "B": "making the testimony of every witness unnecessary.",
+      "C": "showing that Ade personally witnessed the alleged poisoning.",
+      "D": "providing material that can be assessed alongside the accounts given in court."
     },
     "correctAnswer": "D",
     "examType": "jamb",
@@ -528,15 +484,59 @@
     }
   },
   {
-    "id": "w2w-c7-025",
-    "text": "What evidence did Ade present in court?",
+    "id": "w2w-c7-023",
+    "text": "Mr Nagoma’s decision to play saved recordings until he finds the muffled audio shows",
     "options": {
-      "A": "A written confession from Zani",
-      "B": "A voice recording of the conversation involving Dominic and his friend",
-      "C": "A hotel receipt",
-      "D": "A letter from Mrs Bunmi's children"
+      "A": "that the recording is already clear and conclusive.",
+      "B": "a careful attempt to locate the relevant material, although its quality may still need assessment.",
+      "C": "that he intends to delete evidence that may be inconvenient.",
+      "D": "that the court has ordered him to question Dominic."
     },
     "correctAnswer": "B",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Seven: The Verdict",
+    "chapter": 7,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Seven: The Verdict",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c7-024",
+    "text": "Ade’s offer to testify marks a change in his position because he moves from",
+    "options": {
+      "A": "being the accused to becoming the judge.",
+      "B": "being a lawyer to becoming a witness.",
+      "C": "observing the proceedings to actively offering information relevant to them.",
+      "D": "supporting the prosecution to representing the defence."
+    },
+    "correctAnswer": "C",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Seven: The Verdict",
+    "chapter": 7,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Seven: The Verdict",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c7-025",
+    "text": "The voice recording Ade presents is best understood as",
+    "options": {
+      "A": "potentially relevant evidence of a conversation involving Dominic and another person, to be assessed with the rest of the case.",
+      "B": "a written confession signed by Zani.",
+      "C": "proof that Mrs Bunmi personally made the recording.",
+      "D": "a hotel receipt establishing who paid for the drink."
+    },
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
