@@ -221,12 +221,12 @@
   },
   {
     "id": "w2w-c7-011",
-    "text": "The objection to close-ended questions reflects the concern that such questions may?",
+    "text": "Why did the defence object to the use of close-ended questions?",
     "options": {
-      "A": "He said the witness was absent",
-      "B": "He said they could manipulate answers and prevent his client from explaining herself",
-      "C": "He wanted the judge to leave the courtroom",
-      "D": "He said the questions were too difficult to hear"
+      "A": "closed questions are always unlawful in every courtroom.",
+      "B": "the questions could restrict the witness's explanation and shape the answer unfairly.",
+      "C": "the witness had refused to enter the courtroom.",
+      "D": "the prosecution had not prepared any questions."
     },
     "correctAnswer": "B",
     "examType": "jamb",
@@ -309,12 +309,12 @@
   },
   {
     "id": "w2w-c7-015",
-    "text": "Ade's recognition of Dominic is important because it connects?",
+    "text": "Why was Ade's recognition of Dominic important to the case?",
     "options": {
-      "A": "He was the man he had seen leaving the hotel that night",
-      "B": "He was his former teacher",
-      "C": "He was the hotel gateman",
-      "D": "He was Mr Gideon's business partner"
+      "A": "it linked the man Ade had seen near the hotel with the person involved in the case.",
+      "B": "it proved Dominic had been Ade's teacher.",
+      "C": "it showed Dominic had been working as the hotel gateman.",
+      "D": "it established that Dominic was related to Mr Gideon."
     },
     "correctAnswer": "A",
     "examType": "jamb",
@@ -353,12 +353,12 @@
   },
   {
     "id": "w2w-c7-017",
-    "text": "Ade's request to speak privately with Mr Nagoma suggests he wanted to?",
+    "text": "What was Ade's likely reason for asking to speak privately with Mr Nagoma?",
     "options": {
-      "A": "He wanted to escape the trial",
-      "B": "He wanted to call the police",
-      "C": "He wanted to confront the judge",
-      "D": "He wanted to speak privately about what he remembered"
+      "A": "he wanted to ask the judge to end the trial immediately.",
+      "B": "he wanted to leave before the next witness was called.",
+      "C": "he wanted to discuss a private business arrangement.",
+      "D": "he wanted to share a memory that might affect how Mr Nagoma understood the case."
     },
     "correctAnswer": "D",
     "examType": "jamb",
@@ -419,12 +419,12 @@
   },
   {
     "id": "w2w-c7-020",
-    "text": "What did Ade initially think about the voice recording on his phone?",
+    "text": "What possibility occurred to Ade when he remembered the voice recorder on his phone?",
     "options": {
-      "A": "It had been deleted",
-      "B": "It was too short to matter",
-      "C": "It could not be played in court",
-      "D": "It might contain the conversation he had heard that night"
+      "A": "he believed the recording would certainly prove every detail of the case.",
+      "B": "he suspected the recording might contain the conversation he had overheard.",
+      "C": "he thought the recording was a message from Mrs Bunmi.",
+      "D": "he remembered deleting the recording before leaving the hotel."
     },
     "correctAnswer": "D",
     "examType": "jamb",
@@ -441,12 +441,12 @@
   },
   {
     "id": "w2w-c7-021",
-    "text": "Mr Nagoma's concern about the recording shows that evidence must be considered alongside?",
+    "text": "What concern did Mr Nagoma raise about relying on the recording?",
     "options": {
-      "A": "He thought it was not clear and could expose them to a defamation claim",
-      "B": "He feared the phone would be confiscated",
-      "C": "He did not know how to operate a phone",
-      "D": "He believed the judge would refuse all audio evidence"
+      "A": "the recording's clarity and context, as well as the risk of making an unsupported accusation.",
+      "B": "whether Ade had enough storage space on his phone.",
+      "C": "whether the recording had been made on a new device.",
+      "D": "whether the hotel staff would recognise the sound of the phone."
     },
     "correctAnswer": "A",
     "examType": "jamb",
@@ -507,12 +507,12 @@
   },
   {
     "id": "w2w-c7-024",
-    "text": "Ade's decision to offer testimony marks a shift from being an observer to?",
+    "text": "What does Ade's offer to testify reveal about his role in the trial?",
     "options": {
-      "A": "He remained seated",
-      "B": "He stood up and offered to testify for Mrs Bunmi",
-      "C": "He asked Mr Nagoma to speak",
-      "D": "He walked out of the courtroom"
+      "A": "he chose to remain a silent observer throughout the proceedings.",
+      "B": "he decided to leave the courtroom without explaining what he knew.",
+      "C": "he asked the prosecution to speak on his behalf.",
+      "D": "he accepted that he had information to share and offered to testify."
     },
     "correctAnswer": "B",
     "examType": "jamb",
