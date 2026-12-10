@@ -89,14 +89,14 @@
   },
   {
     "id": "w2w-c8-005",
-    "text": "What did Mrs Bunmi say she had learned to appreciate most during her detention?",
+    "text": "Mrs Bunmi's experience in detention changed her priorities by making her value?",
     "options": {
-      "A": "Her business success",
-      "B": "Her liberty",
+      "A": "Her liberty",
+      "B": "Her business success",
       "C": "Her wealth",
       "D": "Her public reputation"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -111,14 +111,14 @@
   },
   {
     "id": "w2w-c8-006",
-    "text": "What distinction did Mrs Bunmi say she had come to understand better?",
+    "text": "Her reflection on genuine and conditional love suggests that support is most meaningful when it?",
     "options": {
-      "A": "The difference between genuine love and conditional love",
-      "B": "The difference between wealth and poverty",
-      "C": "The difference between business and politics",
+      "A": "The difference between wealth and poverty",
+      "B": "The difference between business and politics",
+      "C": "The difference between genuine love and conditional love",
       "D": "The difference between fear and anger"
     },
-    "correctAnswer": "A",
+    "correctAnswer": "C",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -375,14 +375,14 @@
   },
   {
     "id": "w2w-c8-018",
-    "text": "What did Barrister Jide say silence towards corruption amounted to?",
+    "text": "Barrister Jide's statement about silence and corruption argues that refusing to speak can?",
     "options": {
-      "A": "Permitting it to continue",
-      "B": "Avoiding unnecessary conflict",
-      "C": "Protecting innocent people",
-      "D": "Respecting authority"
+      "A": "Avoiding unnecessary conflict",
+      "B": "Protecting innocent people",
+      "C": "Respecting authority",
+      "D": "Permitting it to continue"
     },
-    "correctAnswer": "A",
+    "correctAnswer": "D",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -419,14 +419,14 @@
   },
   {
     "id": "w2w-c8-020",
-    "text": "Why did Ade say he chose to help Mrs Bunmi?",
+    "text": "Ade's explanation for helping Mrs Bunmi shows that his decision was guided mainly by?",
     "options": {
-      "A": "He expected a financial reward",
-      "B": "He wanted to become a hotel employee",
-      "C": "His conscience would trouble him if he had done nothing",
+      "A": "His conscience would trouble him if he had done nothing",
+      "B": "He expected a financial reward",
+      "C": "He wanted to become a hotel employee",
       "D": "He wanted to impress Dominic"
     },
-    "correctAnswer": "C",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -463,14 +463,14 @@
   },
   {
     "id": "w2w-c8-022",
-    "text": "What did Mrs Bunmi offer Ade after hearing about his struggles?",
+    "text": "Mrs Bunmi's offer to adopt Ade symbolises her willingness to provide?",
     "options": {
-      "A": "To adopt him as her son",
-      "B": "To employ him as a hotel manager",
+      "A": "To employ him as a hotel manager",
+      "B": "To adopt him as her son",
       "C": "To send him abroad immediately",
       "D": "To make him a shareholder in De-Classic Group"
     },
-    "correctAnswer": "A",
+    "correctAnswer": "B",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -485,14 +485,14 @@
   },
   {
     "id": "w2w-c8-023",
-    "text": "What happened to Ade's education after the meeting?",
+    "text": "The quick return to education after the meeting demonstrates the practical effect of?",
     "options": {
       "A": "He abandoned school permanently",
-      "B": "Mrs Bunmi arranged for his books to be obtained and he began classes a week later",
-      "C": "He immediately started working at the hotel",
+      "B": "He immediately started working at the hotel",
+      "C": "Mrs Bunmi arranged for his books to be obtained and he began classes a week later",
       "D": "He enrolled in graphic design again"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "C",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
