@@ -1,34 +1,12 @@
 [
   {
     "id": "w2w-c6-001",
-    "text": "What is the title of Chapter Six?",
+    "text": "Ade's condition when the gateman approaches him is important because it",
     "options": {
-      "A": "The Verdict",
-      "B": "Gratitude",
-      "C": "Through the Milestone",
-      "D": "The Written Words"
-    },
-    "correctAnswer": "B",
-    "examType": "jamb",
-    "subject": "english-language",
-    "year": 2027,
-    "educationLevel": "senior_secondary",
-    "topic": "Wounds to Wings - Chapter Six: Gratitude",
-    "chapter": 6,
-    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Six: Gratitude",
-    "provenance": {
-      "reviewStatus": "reviewed",
-      "sourceType": "book"
-    }
-  },
-  {
-    "id": "w2w-c6-002",
-    "text": "At what time did Ade wake up the morning after spending the night near the hotel gate?",
-    "options": {
-      "A": "About 6:30 a.m.",
-      "B": "About 5:00 a.m.",
-      "C": "About 7:30 a.m.",
-      "D": "About 8:00 a.m."
+      "A": "shows how exposed he has become after losing a stable place to stay",
+      "B": "proves that he has been employed by the hotel",
+      "C": "suggests that he is waiting for a relative",
+      "D": "shows that he has deliberately avoided the hotel staff"
     },
     "correctAnswer": "A",
     "examType": "jamb",
@@ -44,13 +22,35 @@
     }
   },
   {
-    "id": "w2w-c6-003",
-    "text": "Who first approached Ade at the hotel gate that morning?",
+    "id": "w2w-c6-002",
+    "text": "The gateman's suspicion changes after Ade explains himself. What does this shift reveal?",
     "options": {
-      "A": "The hotel manager",
-      "B": "A police officer",
-      "C": "A gateman",
-      "D": "Mr Fredrick"
+      "A": "The gateman had already recognised Ade",
+      "B": "The gateman responds to new information rather than holding rigidly to his first impression",
+      "C": "The gateman is afraid of Mr Nagoma",
+      "D": "The gateman wants Ade to leave without delay"
+    },
+    "correctAnswer": "B",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Six: Gratitude",
+    "chapter": 6,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Six: Gratitude",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c6-003",
+    "text": "The gateman's offer of water and a place to sit is significant mainly because it",
+    "options": {
+      "A": "solves all of Ade's financial problems",
+      "B": "shows that Ade has become a hotel guest",
+      "C": "provides immediate kindness at a moment when Ade has very little",
+      "D": "guarantees Ade a permanent position"
     },
     "correctAnswer": "C",
     "examType": "jamb",
@@ -67,34 +67,12 @@
   },
   {
     "id": "w2w-c6-004",
-    "text": "What was the gateman carrying when he approached Ade?",
+    "text": "Mr Nagoma's introduction to Ade helps develop the chapter's theme of",
     "options": {
-      "A": "A briefcase",
-      "B": "A large torchlight",
-      "C": "A tray of food",
-      "D": "A telephone"
-    },
-    "correctAnswer": "B",
-    "examType": "jamb",
-    "subject": "english-language",
-    "year": 2027,
-    "educationLevel": "senior_secondary",
-    "topic": "Wounds to Wings - Chapter Six: Gratitude",
-    "chapter": 6,
-    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Six: Gratitude",
-    "provenance": {
-      "reviewStatus": "reviewed",
-      "sourceType": "book"
-    }
-  },
-  {
-    "id": "w2w-c6-005",
-    "text": "Why was the gateman suspicious of Ade?",
-    "options": {
-      "A": "Ade was carrying a large box",
-      "B": "Ade was asking for money",
-      "C": "Ade had entered the hotel room",
-      "D": "Ade had slept near the gate and had a bag"
+      "A": "competition between workers",
+      "B": "the danger of formal education",
+      "C": "the importance of social rank",
+      "D": "unexpected kindness from people outside one's family"
     },
     "correctAnswer": "D",
     "examType": "jamb",
@@ -110,13 +88,13 @@
     }
   },
   {
-    "id": "w2w-c6-006",
-    "text": "What did Ade tell the gateman about himself?",
+    "id": "w2w-c6-005",
+    "text": "Mr Nagoma's explanation of his name and background mainly serves to",
     "options": {
-      "A": "He was an orphan looking for somewhere to stay",
-      "B": "He was a hotel employee",
-      "C": "He was visiting a friend who worked there",
-      "D": "He was a student waiting for a bus"
+      "A": "make their conversation personal and build mutual understanding",
+      "B": "show that Ade already knows his family",
+      "C": "explain why he refuses to help strangers",
+      "D": "prove that names determine a person's future"
     },
     "correctAnswer": "A",
     "examType": "jamb",
@@ -132,13 +110,13 @@
     }
   },
   {
-    "id": "w2w-c6-007",
-    "text": "The gateman's attitude changes after Ade explains his circumstances. This suggests that the gateman's initial suspicion",
+    "id": "w2w-c6-006",
+    "text": "Ade's decision to explain how he became homeless shows that he",
     "options": {
-      "A": "was actually a plan to send Ade away permanently.",
-      "B": "gave way to empathy when he understood why Ade was there.",
-      "C": "was based on a personal disagreement with Mr Nagoma.",
-      "D": "remained unchanged despite Ade's explanation."
+      "A": "expects Mr Nagoma to solve every problem immediately",
+      "B": "is willing to be honest about his circumstances in order to seek help",
+      "C": "wants to blame the hotel for his situation",
+      "D": "is trying to conceal his connection with Jerry"
     },
     "correctAnswer": "B",
     "examType": "jamb",
@@ -154,13 +132,13 @@
     }
   },
   {
-    "id": "w2w-c6-008",
-    "text": "The gateman's offer of a place to sit and a bottle of water is a small but important act because it",
+    "id": "w2w-c6-007",
+    "text": "The earlier death at the hotel makes Mr Nagoma's caution about staffing understandable because",
     "options": {
-      "A": "responds to Ade's immediate needs before any larger solution is discussed.",
-      "B": "shows that Ade no longer needs to find somewhere to stay.",
-      "C": "guarantees Ade permanent employment at the hotel.",
-      "D": "replaces the need for Ade to explain his circumstances."
+      "A": "he wants to close the hotel permanently",
+      "B": "he believes no young person can learn a trade",
+      "C": "a serious incident has made him more careful about responsibility and experience",
+      "D": "he has decided to dismiss every employee"
     },
     "correctAnswer": "C",
     "examType": "jamb",
@@ -176,13 +154,13 @@
     }
   },
   {
-    "id": "w2w-c6-009",
-    "text": "What name did the gateman give Ade?",
+    "id": "w2w-c6-008",
+    "text": "Mr Nagoma's advice about hardship encourages Ade to",
     "options": {
-      "A": "Mr Deji",
-      "B": "Dominic Otche",
-      "C": "Jerry",
-      "D": "Nagoma Maikasu"
+      "A": "treat suffering as proof that success is impossible",
+      "B": "forget the past and avoid all challenges",
+      "C": "depend entirely on other people's generosity",
+      "D": "learn from setbacks while continuing to make constructive efforts"
     },
     "correctAnswer": "D",
     "examType": "jamb",
@@ -198,13 +176,13 @@
     }
   },
   {
-    "id": "w2w-c6-010",
-    "text": "Where did Mr Nagoma say he came from?",
+    "id": "w2w-c6-009",
+    "text": "Ade's continued ambition to become an ophthalmologist is important because it shows that",
     "options": {
-      "A": "Katsina State",
-      "B": "Lagos State",
-      "C": "Oyo State",
-      "D": "Enugu State"
+      "A": "his difficult circumstances have not erased his long-term educational goal",
+      "B": "he has already qualified as a medical specialist",
+      "C": "he no longer needs to earn a living",
+      "D": "he intends to abandon every practical opportunity"
     },
     "correctAnswer": "A",
     "examType": "jamb",
@@ -220,13 +198,35 @@
     }
   },
   {
-    "id": "w2w-c6-011",
-    "text": "What did the name Nagoma mean in his culture, as he explained it?",
+    "id": "w2w-c6-010",
+    "text": "Mr Nagoma's offer of temporary shelter and work gives Ade",
     "options": {
-      "A": "A child born during a festival",
-      "B": "The first child of a family",
-      "C": "The tenth child",
-      "D": "A child born on a market day"
+      "A": "a guarantee of wealth and permanent security",
+      "B": "an opportunity to regain some stability while learning and earning",
+      "C": "ownership of the hotel",
+      "D": "a reason to stop pursuing his education"
+    },
+    "correctAnswer": "B",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Six: Gratitude",
+    "chapter": 6,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Six: Gratitude",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c6-011",
+    "text": "The poultry and other business opportunities Mr Nagoma mentions suggest that he values",
+    "options": {
+      "A": "only academic qualifications",
+      "B": "quick profit without training",
+      "C": "practical skills and willingness to learn",
+      "D": "work that requires no responsibility"
     },
     "correctAnswer": "C",
     "examType": "jamb",
@@ -243,14 +243,14 @@
   },
   {
     "id": "w2w-c6-012",
-    "text": "Why did Ade explain his recent difficulties to Mr Nagoma?",
+    "text": "The scale of Mr Nagoma's poultry operation is less important to the chapter than what it reveals about his",
     "options": {
-      "A": "he wanted to impress Mr Nagoma with a story about his achievements.",
-      "B": "he was explaining the events that had left him without a stable home.",
-      "C": "he was asking Mr Nagoma to contact Jerry on his behalf.",
-      "D": "he was claiming that he owned the hotel."
+      "A": "desire to impress Ade with wealth",
+      "B": "belief that business should remain secret",
+      "C": "intention to leave the hotel immediately",
+      "D": "capacity to build and manage productive work through experience"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "D",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -265,14 +265,14 @@
   },
   {
     "id": "w2w-c6-013",
-    "text": "What had happened to someone in the hotel two weeks before Ade arrived?",
+    "text": "Mr Nagoma's account of a previous incident and his hiring decisions suggests that he",
     "options": {
-      "A": "A guest had gone missing",
-      "B": "A fire had broken out",
-      "C": "The hotel had been robbed",
-      "D": "Someone had died in one of the rooms"
+      "A": "has learned to take competence and responsibility seriously",
+      "B": "believes experience is never useful",
+      "C": "prefers to employ people without training",
+      "D": "has no interest in protecting his business"
     },
-    "correctAnswer": "D",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -287,14 +287,14 @@
   },
   {
     "id": "w2w-c6-014",
-    "text": "Which lesson about hardship does Mr Nagoma encourage Ade to apply?",
+    "text": "Mr Nagoma's role as a driver, despite his other business interests, most strongly illustrates that",
     "options": {
-      "A": "he should treat hardship as proof that his ambitions are unrealistic.",
-      "B": "he should wait for other people to solve his problems.",
-      "C": "he should forget the lessons of the past and take no risks.",
-      "D": "he should learn from difficult experiences without allowing them to end his effort."
+      "A": "a person's job title reveals their entire financial position",
+      "B": "work should be judged only by its prestige",
+      "C": "a person's visible occupation may not reveal the full extent of their experience or responsibilities",
+      "D": "wealth makes ordinary work unnecessary"
     },
-    "correctAnswer": "D",
+    "correctAnswer": "C",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -309,12 +309,12 @@
   },
   {
     "id": "w2w-c6-015",
-    "text": "Ade's statement that he hopes to become an ophthalmologist helps explain why his interest in work and practical skills is",
+    "text": "The way Mr Nagoma speaks about Mrs Bunmi suggests that he regards her as",
     "options": {
-      "A": "part of a longer effort to support a future career rather than an abandonment of it.",
-      "B": "evidence that he has decided to leave healthcare permanently.",
-      "C": "a way of avoiding further education altogether.",
-      "D": "unrelated to the choices he makes after losing his home."
+      "A": "someone whose success should be hidden",
+      "B": "a mentor whose guidance and treatment of others deserve respect",
+      "C": "a person who owes him the hotel",
+      "D": "an employer who never trusted her workers"
     },
     "correctAnswer": "B",
     "examType": "jamb",
@@ -331,34 +331,12 @@
   },
   {
     "id": "w2w-c6-016",
-    "text": "What does Mr Nagoma's offer of temporary shelter and work make possible for Ade?",
+    "text": "Mrs Bunmi's mentorship of Mr Nagoma supports the idea that",
     "options": {
-      "A": "a chance to begin earning and regain stability while receiving temporary shelter.",
-      "B": "a promise that Ade would inherit the hotel.",
-      "C": "an offer to pay all of Ade's future expenses without conditions.",
-      "D": "a permanent appointment as the hotel's chief manager."
-    },
-    "correctAnswer": "A",
-    "examType": "jamb",
-    "subject": "english-language",
-    "year": 2027,
-    "educationLevel": "senior_secondary",
-    "topic": "Wounds to Wings - Chapter Six: Gratitude",
-    "chapter": 6,
-    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Six: Gratitude",
-    "provenance": {
-      "reviewStatus": "reviewed",
-      "sourceType": "book"
-    }
-  },
-  {
-    "id": "w2w-c6-017",
-    "text": "How many chickens did Mr Nagoma say he had?",
-    "options": {
-      "A": "About 500",
-      "B": "About 1,000",
-      "C": "About 2,000",
-      "D": "About 1,500"
+      "A": "people should avoid learning from those in authority",
+      "B": "success depends only on inherited wealth",
+      "C": "kindness is unrelated to professional development",
+      "D": "guidance and respectful treatment can help another person grow"
     },
     "correctAnswer": "D",
     "examType": "jamb",
@@ -374,13 +352,35 @@
     }
   },
   {
-    "id": "w2w-c6-018",
-    "text": "What kind of work did Mr Nagoma say Ade could learn at his business?",
+    "id": "w2w-c6-017",
+    "text": "Mrs Bunmi's absence from the hotel is connected to",
     "options": {
-      "A": "Work in a factory or poultry business",
-      "B": "Driving a commercial bus",
-      "C": "Running a restaurant",
-      "D": "Working as a security guard"
+      "A": "a family celebration",
+      "B": "a business trip abroad",
+      "C": "her being in prison while her trial is pending",
+      "D": "her decision to retire"
+    },
+    "correctAnswer": "C",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Six: Gratitude",
+    "chapter": 6,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Six: Gratitude",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c6-018",
+    "text": "The pending trial introduces a note of uncertainty because",
+    "options": {
+      "A": "the reader is left aware that Mrs Bunmi's situation has not yet been resolved",
+      "B": "the hotel has already been sold",
+      "C": "Mr Nagoma has been convicted",
+      "D": "Ade knows the final court judgment"
     },
     "correctAnswer": "A",
     "examType": "jamb",
@@ -397,34 +397,12 @@
   },
   {
     "id": "w2w-c6-019",
-    "text": "Why did Mr Nagoma say he had promised to hire experienced people after a previous incident?",
+    "text": "Mr Nagoma's intention to stand by Mrs Bunmi during the trial reveals",
     "options": {
-      "A": "He had lost money in a market",
-      "B": "His business had been closed",
-      "C": "There had been more than 200 deaths",
-      "D": "He had been unable to find customers"
-    },
-    "correctAnswer": "C",
-    "examType": "jamb",
-    "subject": "english-language",
-    "year": 2027,
-    "educationLevel": "senior_secondary",
-    "topic": "Wounds to Wings - Chapter Six: Gratitude",
-    "chapter": 6,
-    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Six: Gratitude",
-    "provenance": {
-      "reviewStatus": "reviewed",
-      "sourceType": "book"
-    }
-  },
-  {
-    "id": "w2w-c6-020",
-    "text": "What was Mr Nagoma's actual role at the hotel?",
-    "options": {
-      "A": "The gateman",
-      "B": "The driver who drove Mrs Bumni",
-      "C": "The hotel manager",
-      "D": "The security supervisor"
+      "A": "a plan to take over her business",
+      "B": "loyalty that continues even when the person he respects faces difficulty",
+      "C": "fear that the hotel will close",
+      "D": "a desire to avoid being associated with her"
     },
     "correctAnswer": "B",
     "examType": "jamb",
@@ -440,13 +418,13 @@
     }
   },
   {
-    "id": "w2w-c6-021",
-    "text": "Who was Mr Nagoma driving for?",
+    "id": "w2w-c6-020",
+    "text": "Ade's question about why Mr Nagoma works in a modest hotel role despite his resources indicates that Ade",
     "options": {
-      "A": "Mrs Deji",
-      "B": "Uncle Deji",
-      "C": "Mr Fredrick",
-      "D": "Mrs Bumni"
+      "A": "believes only wealthy people should work",
+      "B": "has already decided to become a driver",
+      "C": "is suspicious of every successful person",
+      "D": "is trying to understand the difference between outward status and a person's wider life"
     },
     "correctAnswer": "D",
     "examType": "jamb",
@@ -462,13 +440,35 @@
     }
   },
   {
-    "id": "w2w-c6-022",
-    "text": "What broader lesson does Mr Nagoma's account of Mrs Bunmi's mentorship illustrate?",
+    "id": "w2w-c6-021",
+    "text": "The chapter's title, 'Gratitude', is most closely connected with",
     "options": {
-      "A": "professional success requires people to hide their background.",
-      "B": "business knowledge and respectful treatment of others should accompany status.",
-      "C": "wealth gives a person the right to disregard junior workers.",
-      "D": "helping others is useful only when it brings public recognition."
+      "A": "recognising help and kindness received from others",
+      "B": "expecting assistance as a right",
+      "C": "repaying every favour with money",
+      "D": "forgetting people once circumstances improve"
+    },
+    "correctAnswer": "A",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Six: Gratitude",
+    "chapter": 6,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Six: Gratitude",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c6-022",
+    "text": "The contrast between Jerry's earlier offer and Mr Nagoma's assistance highlights the difference between",
+    "options": {
+      "A": "two equally safe ways of earning money",
+      "B": "help that respects Ade's dignity and an offer that pressures him toward wrongdoing",
+      "C": "family support and school support",
+      "D": "work that requires skill and work that requires study"
     },
     "correctAnswer": "B",
     "examType": "jamb",
@@ -485,12 +485,12 @@
   },
   {
     "id": "w2w-c6-023",
-    "text": "Why had the hotel become quiet and why was Mrs Bumni not there?",
+    "text": "Ade's response to Mr Nagoma's kindness suggests that he",
     "options": {
-      "A": "She had travelled for business",
-      "B": "She had resigned",
-      "C": "She was in prison awaiting the resumption of her trial",
-      "D": "She was attending a family wedding"
+      "A": "expects every stranger to become a guardian",
+      "B": "has stopped valuing independence",
+      "C": "recognises the importance of support while remaining focused on rebuilding his life",
+      "D": "believes gratitude means abandoning his ambitions"
     },
     "correctAnswer": "C",
     "examType": "jamb",
@@ -507,14 +507,14 @@
   },
   {
     "id": "w2w-c6-024",
-    "text": "What did Ade ask Mr Nagoma about after hearing his story?",
+    "text": "Which statement best describes the role of Mr Nagoma in Ade's development?",
     "options": {
-      "A": "Whether he could borrow a car",
-      "B": "Why he worked as a security man despite his wealth",
-      "C": "Whether he knew Jerry",
-      "D": "How to become a hotel manager"
+      "A": "He removes every obstacle from Ade's future",
+      "B": "He replaces Ade's father in every respect",
+      "C": "He persuades Ade to give up his education",
+      "D": "He offers practical support and an example of resilience without deciding Ade's future for him"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "D",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -529,14 +529,14 @@
   },
   {
     "id": "w2w-c6-025",
-    "text": "What does Mr Nagoma's intention to support Mrs Bunmi during the trial reveal about their relationship?",
+    "text": "Taken as a whole, Chapter Six develops the idea that",
     "options": {
-      "A": "he intended to withdraw from the case and avoid Mrs Bunmi.",
-      "B": "he planned to take over the hotel while she was away.",
-      "C": "he intended to stand by Mrs Bunmi during the trial.",
-      "D": "he wanted Ade to stop asking questions about the case."
+      "A": "a timely act of kindness can restore hope and create room for a person to move forward",
+      "B": "success comes only from family inheritance",
+      "C": "hardship always makes people abandon their values",
+      "D": "gratitude requires a person to stop pursuing personal goals"
     },
-    "correctAnswer": "C",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
