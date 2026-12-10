@@ -1,12 +1,34 @@
 [
   {
     "id": "w2w-c4-001",
-    "text": "What is the title of Chapter Four?",
+    "text": "Why does Ade prepare carefully for his meeting with Mr Fredrick?",
     "options": {
-      "A": "The Tides",
-      "B": "Reasons and Reality",
-      "C": "Through the Milestone",
-      "D": "Fragility"
+      "A": "He wants to show that he values the opportunity and intends to use the meeting well.",
+      "B": "He expects to be examined before being allowed into the house.",
+      "C": "He hopes to persuade Mr Fredrick to employ him as a driver.",
+      "D": "He wants to prove that he can arrive earlier than the household staff."
+    },
+    "correctAnswer": "A",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Four: Reasons and Reality",
+    "chapter": 4,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Four: Reasons and Reality",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c4-002",
+    "text": "What does Ade’s decision to carry a jotter and pen instead of his hawking money reveal?",
+    "options": {
+      "A": "He expects to sell drinks during the visit.",
+      "B": "He intends to record advice that may guide his development.",
+      "C": "He plans to take notes for a school assignment.",
+      "D": "He wants to copy the contents of Mr Fredrick’s library."
     },
     "correctAnswer": "B",
     "examType": "jamb",
@@ -22,13 +44,13 @@
     }
   },
   {
-    "id": "w2w-c4-002",
-    "text": "At what time was Ade ready to meet Mr Fredrick?",
+    "id": "w2w-c4-003",
+    "text": "Margret’s polite welcome and prior knowledge of Ade’s visit suggest that",
     "options": {
-      "A": "6 a.m.",
-      "B": "8 a.m.",
-      "C": "7 a.m.",
-      "D": "9 a.m."
+      "A": "Mr Fredrick has forgotten the appointment.",
+      "B": "Ade has visited the house many times before.",
+      "C": "Mr Fredrick had arranged for his visitor to be received.",
+      "D": "Margret expects Ade to deliver household supplies."
     },
     "correctAnswer": "C",
     "examType": "jamb",
@@ -44,37 +66,15 @@
     }
   },
   {
-    "id": "w2w-c4-003",
-    "text": "What does Ade's early preparation for the meeting reveal about his attitude towards the opportunity?",
-    "options": {
-      "A": "he understood that arriving prepared and on time would show respect for the meeting.",
-      "B": "he expected Mr Fredrick to cancel if he arrived early.",
-      "C": "he wanted to avoid speaking about his plans.",
-      "D": "he believed the meeting would be brief and required no preparation."
-    },
-    "correctAnswer": "A",
-    "examType": "jamb",
-    "subject": "english-language",
-    "year": 2027,
-    "educationLevel": "senior_secondary",
-    "topic": "Wounds to Wings - Chapter Four: Reasons and Reality",
-    "chapter": 4,
-    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Four: Reasons and Reality",
-    "provenance": {
-      "reviewStatus": "reviewed",
-      "sourceType": "book"
-    }
-  },
-  {
     "id": "w2w-c4-004",
-    "text": "Ade's choice of blue jeans and a T-shirt for the meeting is significant mainly because it",
+    "text": "Why is Ade initially uncertain about how to greet Mr Fredrick?",
     "options": {
-      "A": "shows that he approached the visit in ordinary clothes rather than relying on formal appearance to make his case.",
-      "B": "suggests that he intended to attend the meeting as a schoolboy.",
-      "C": "indicates that he had mistaken the meeting for a social celebration.",
-      "D": "shows that he had no intention of taking the meeting seriously."
+      "A": "He has forgotten his own cultural background.",
+      "B": "He thinks Mr Fredrick does not speak Yoruba.",
+      "C": "He believes greetings are unnecessary in a formal meeting.",
+      "D": "He is weighing the difference between his Yoruba custom and Mr Fredrick’s Igbo identity."
     },
-    "correctAnswer": "A",
+    "correctAnswer": "D",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -89,12 +89,34 @@
   },
   {
     "id": "w2w-c4-005",
-    "text": "Ade's decision to carry a jotter and pen instead of his usual hawking money suggests that he expected the meeting to",
+    "text": "How does Mr Fredrick interpret Ade’s accidental prostration?",
     "options": {
-      "A": "require him to calculate the day's sales before speaking.",
-      "B": "provide advice or information worth recording for future use.",
-      "C": "involve a formal examination that he had to sit immediately.",
-      "D": "focus on buying supplies for his graphic-design work."
+      "A": "As an expression of cultural respect, which he appreciates.",
+      "B": "As an attempt to ask for financial assistance.",
+      "C": "As a sign that Ade is unwilling to speak to him.",
+      "D": "As a deliberate act of disrespect."
+    },
+    "correctAnswer": "A",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Four: Reasons and Reality",
+    "chapter": 4,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Four: Reasons and Reality",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c4-006",
+    "text": "What concern about modernisation emerges from their conversation?",
+    "options": {
+      "A": "Modernisation should be rejected completely.",
+      "B": "People may adopt new ways while neglecting valuable parts of their own culture.",
+      "C": "Traditional customs can never coexist with modern life.",
+      "D": "Young people should avoid learning from other cultures."
     },
     "correctAnswer": "B",
     "examType": "jamb",
@@ -110,35 +132,13 @@
     }
   },
   {
-    "id": "w2w-c4-006",
-    "text": "What does Ade's decision to carry a jotter and pen suggest he intended to do during the meeting?",
-    "options": {
-      "A": "to record useful advice and organise the ideas discussed.",
-      "B": "to keep a list of the drinks he had sold.",
-      "C": "to make sketches for a possible design commission.",
-      "D": "to copy Mr Fredrick's private documents."
-    },
-    "correctAnswer": "A",
-    "examType": "jamb",
-    "subject": "english-language",
-    "year": 2027,
-    "educationLevel": "senior_secondary",
-    "topic": "Wounds to Wings - Chapter Four: Reasons and Reality",
-    "chapter": 4,
-    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Four: Reasons and Reality",
-    "provenance": {
-      "reviewStatus": "reviewed",
-      "sourceType": "book"
-    }
-  },
-  {
     "id": "w2w-c4-007",
-    "text": "What had Similoluwa told Ade about Mr Fredrick?",
+    "text": "What do the photographs in Mr Fredrick’s sitting room mainly help Ade understand?",
     "options": {
-      "A": "He disliked visitors",
-      "B": "He rarely spoke to students",
-      "C": "He was talkative when coaching",
-      "D": "He was leaving the country"
+      "A": "Mr Fredrick has no family responsibilities.",
+      "B": "Mr Fredrick spends most of his time travelling.",
+      "C": "Mr Fredrick’s life includes family relationships and experiences beyond the coaching role Ade knows.",
+      "D": "Mr Fredrick intends to move permanently into Ade’s neighbourhood."
     },
     "correctAnswer": "C",
     "examType": "jamb",
@@ -155,12 +155,12 @@
   },
   {
     "id": "w2w-c4-008",
-    "text": "Who opened the door when Ade arrived at Mr Fredrick's house?",
+    "text": "What does the sticky note in the library reveal about Mr Fredrick’s approach to time?",
     "options": {
-      "A": "Simi",
-      "B": "Mrs Deji",
-      "C": "David",
-      "D": "Margret, Mr Fredrick's maid"
+      "A": "He relies on memory and avoids written schedules.",
+      "B": "He plans only the tasks he enjoys.",
+      "C": "He changes his priorities every few minutes.",
+      "D": "He assigns time to tasks in a written daily plan."
     },
     "correctAnswer": "D",
     "examType": "jamb",
@@ -177,14 +177,14 @@
   },
   {
     "id": "w2w-c4-009",
-    "text": "Margret's estimate that Mr Fredrick would take about thirty minutes before coming out of the library gives Ade an opportunity to",
+    "text": "Why does Mr Fredrick prefer writing his plans instead of keeping them only in his mind?",
     "options": {
-      "A": "assume that Mr Fredrick has cancelled the meeting.",
-      "B": "wait patiently and prepare himself rather than abandon the appointment.",
-      "C": "leave the house and return without informing anyone.",
-      "D": "begin the meeting without the person he came to see."
+      "A": "Written plans make tasks easier to recall and help him use time deliberately.",
+      "B": "Writing guarantees that unexpected events will never occur.",
+      "C": "A written schedule removes the need for personal discipline.",
+      "D": "He believes the brain cannot remember ordinary responsibilities."
     },
-    "correctAnswer": "B",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -199,12 +199,12 @@
   },
   {
     "id": "w2w-c4-010",
-    "text": "Who was expected to pay for the drinks Ade brought?",
+    "text": "What is the central point of Mr Fredrick’s comparison between urgent medical cases and the brain’s functions?",
     "options": {
-      "A": "Ade himself",
-      "B": "Mr Fredrick",
-      "C": "Mrs Deji",
-      "D": "Simi"
+      "A": "The brain should ignore every task that is not urgent.",
+      "B": "The brain prioritises vital automatic functions, so people should support their plans with written reminders.",
+      "C": "People should never trust their memory when making decisions.",
+      "D": "A person can manage time only by working in a hospital."
     },
     "correctAnswer": "B",
     "examType": "jamb",
@@ -221,12 +221,12 @@
   },
   {
     "id": "w2w-c4-011",
-    "text": "What did Ade notice on the wall of the sitting room?",
+    "text": "What does Mr Fredrick’s advice about beginning with simple tasks aim to achieve?",
     "options": {
-      "A": "A large school timetable",
-      "B": "A map of Nigeria",
-      "C": "A collection of photographs showing Mr Fredrick's life and family",
-      "D": "A collection of paintings by Ade"
+      "A": "It makes difficult goals unnecessary.",
+      "B": "It encourages people to postpone demanding work indefinitely.",
+      "C": "Small completed actions can build momentum and confidence for harder tasks.",
+      "D": "It proves that only easy tasks deserve attention."
     },
     "correctAnswer": "C",
     "examType": "jamb",
@@ -243,12 +243,12 @@
   },
   {
     "id": "w2w-c4-012",
-    "text": "How many children did Mr Fredrick have, according to the family photographs Ade observed?",
+    "text": "Which statement best expresses the chapter’s explanation of discipline?",
     "options": {
-      "A": "One",
-      "B": "Three",
-      "C": "Four",
-      "D": "Two"
+      "A": "Discipline means waiting until one feels motivated.",
+      "B": "Discipline is doing only tasks that bring immediate enjoyment.",
+      "C": "Discipline depends on having more free time than other people.",
+      "D": "Discipline involves continuing towards a worthwhile goal even when motivation is absent."
     },
     "correctAnswer": "D",
     "examType": "jamb",
@@ -265,12 +265,12 @@
   },
   {
     "id": "w2w-c4-013",
-    "text": "What did Ade do when he met Mr Fredrick in the library?",
+    "text": "Which description correctly captures the SMART framework as discussed in the meeting?",
     "options": {
-      "A": "He greeted him with a traditional gesture of respect",
-      "B": "He ignored him and sat down",
-      "C": "He asked for money immediately",
-      "D": "He began arranging the books"
+      "A": "Specific, measurable, achievable, relevant and time-bound goals.",
+      "B": "Simple, memorable, active, rapid and traditional goals.",
+      "C": "Strategic, meaningful, automatic, regular and tested goals.",
+      "D": "Specific, motivational, ambitious, realistic and timeless goals."
     },
     "correctAnswer": "A",
     "examType": "jamb",
@@ -287,12 +287,12 @@
   },
   {
     "id": "w2w-c4-014",
-    "text": "What does Mr Fredrick's response to Ade's greeting reveal about his attitude towards cultural respect?",
+    "text": "Why does Mr Fredrick break a difficult reading task into small steps?",
     "options": {
-      "A": "he considered the greeting inappropriate in a modern setting.",
-      "B": "he valued the respect expressed through Ade's cultural greeting.",
-      "C": "he misunderstood the greeting as a request for money.",
-      "D": "he believed cultural practices should be used only at home."
+      "A": "He thinks reading should always be limited to two pages.",
+      "B": "He makes the first actions manageable so that progress becomes easier to sustain.",
+      "C": "He wants Ade to avoid reading challenging books.",
+      "D": "He believes planning matters more than understanding."
     },
     "correctAnswer": "B",
     "examType": "jamb",
@@ -309,12 +309,12 @@
   },
   {
     "id": "w2w-c4-015",
-    "text": "What concern about modernisation emerges from Ade's conversation with Mr Fredrick?",
+    "text": "What does Mr Fredrick mean when he says that people should prepare for what they hope for?",
     "options": {
-      "A": "modern technology had made traditional languages impossible to preserve.",
-      "B": "young people were no longer interested in education.",
-      "C": "progress and modernisation could come at the cost of cultural practices.",
-      "D": "traditional customs should prevent people from adopting useful changes."
+      "A": "Hope alone will make circumstances change.",
+      "B": "Preparation is useful only after success has arrived.",
+      "C": "Genuine hope should be accompanied by practical action.",
+      "D": "People should avoid making plans until their problems disappear."
     },
     "correctAnswer": "C",
     "examType": "jamb",
@@ -331,12 +331,12 @@
   },
   {
     "id": "w2w-c4-016",
-    "text": "What was on the circular table in Mr Fredrick's library?",
+    "text": "Why does Ade admit that he has not been reading regularly?",
     "options": {
-      "A": "Only a laptop and a telephone",
-      "B": "Food and drinks",
-      "C": "School uniforms",
-      "D": "Many books, some open and marked with highlighters"
+      "A": "He no longer wants to study medicine.",
+      "B": "He believes the books are not useful.",
+      "C": "He wants Mr Fredrick to stop advising him.",
+      "D": "His work and exhaustion have made it difficult to find time and energy for study."
     },
     "correctAnswer": "D",
     "examType": "jamb",
@@ -353,12 +353,12 @@
   },
   {
     "id": "w2w-c4-017",
-    "text": "What does the agenda on the sticky note reveal about how Mr Fredrick organised his day?",
+    "text": "What lesson does the story of the hunter mainly illustrate?",
     "options": {
-      "A": "he planned his day by assigning tasks and time to them.",
-      "B": "he wrote down only tasks that he had already completed.",
-      "C": "he used the note to record visitors to the library.",
-      "D": "he relied on spontaneous decisions rather than a schedule."
+      "A": "A strong purpose can help a person face difficult realities without losing sight of the reason for acting.",
+      "B": "Success comes from repeating the same failed approach without reflection.",
+      "C": "People should ignore every warning sign when pursuing a goal.",
+      "D": "A person’s worth is measured by how much suffering they endure."
     },
     "correctAnswer": "A",
     "examType": "jamb",
@@ -375,12 +375,12 @@
   },
   {
     "id": "w2w-c4-018",
-    "text": "What name did Mr Fredrick give to his daily agenda?",
+    "text": "What distinguishes the successful hunter’s second attempt from his earlier attempt?",
     "options": {
-      "A": "A weekly timetable",
-      "B": "A time management method",
-      "C": "A school calendar",
-      "D": "A business proposal"
+      "A": "He receives better equipment from the king.",
+      "B": "He reflects on his earlier failure and strengthens his purpose instead of focusing only on the obstacle.",
+      "C": "He persuades the villagers to solve the problem for him.",
+      "D": "He assumes the challenge will become easier without changing his approach."
     },
     "correctAnswer": "B",
     "examType": "jamb",
@@ -397,12 +397,12 @@
   },
   {
     "id": "w2w-c4-019",
-    "text": "How much time did Mr Fredrick say he used each morning to draft his agenda?",
+    "text": "In the hunter’s story, what is the relationship between his reasons and the reality he faces?",
     "options": {
-      "A": "Thirty minutes",
-      "B": "One hour",
-      "C": "Five minutes",
-      "D": "Fifteen minutes"
+      "A": "The reality is imaginary and should be ignored.",
+      "B": "His reasons remove every difficulty from the task.",
+      "C": "His purpose gives him a larger perspective than the immediate difficulty.",
+      "D": "His purpose matters only after the task has been completed."
     },
     "correctAnswer": "C",
     "examType": "jamb",
@@ -419,14 +419,168 @@
   },
   {
     "id": "w2w-c4-020",
-    "text": "What practical advantage of written planning is illustrated by Mr Fredrick's routine?",
+    "text": "What does the image of scars symbolise in Mr Fredrick’s explanation?",
     "options": {
-      "A": "a written plan can make responsibilities visible and reduce the chance of forgetting them.",
-      "B": "writing a plan guarantees that every task will be completed perfectly.",
-      "C": "a schedule removes the need to adjust when circumstances change.",
-      "D": "planning is useful only for people who have no responsibilities."
+      "A": "Evidence that a person should conceal every past difficulty.",
+      "B": "Proof that hardship automatically makes someone successful.",
+      "C": "A reminder that people should avoid telling their experiences.",
+      "D": "Signs of past wounds that have healed and can represent resilience."
+    },
+    "correctAnswer": "D",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Four: Reasons and Reality",
+    "chapter": 4,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Four: Reasons and Reality",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c4-021",
+    "text": "Why does Mr Fredrick caution Ade against sharing his story only while he is still overwhelmed by hardship?",
+    "options": {
+      "A": "He wants Ade to turn experience into an account of growth and resilience rather than seek sympathy alone.",
+      "B": "He believes people should never discuss difficult experiences.",
+      "C": "He thinks hardship should be hidden from family members.",
+      "D": "He expects Ade to become successful immediately."
     },
     "correctAnswer": "A",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Four: Reasons and Reality",
+    "chapter": 4,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Four: Reasons and Reality",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c4-022",
+    "text": "What change occurs in Ade after the meeting?",
+    "options": {
+      "A": "He becomes more focused on changing Mrs Deji’s behaviour.",
+      "B": "He shifts attention from blaming what he cannot control to improving what he can control.",
+      "C": "He decides that education is no longer important.",
+      "D": "He stops accepting help from Mr Fredrick."
+    },
+    "correctAnswer": "B",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Four: Reasons and Reality",
+    "chapter": 4,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Four: Reasons and Reality",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c4-023",
+    "text": "How does Mr Fredrick’s support affect Ade’s daily routine?",
+    "options": {
+      "A": "He pays Ade to stop learning graphic design.",
+      "B": "He asks Ade to move into his home permanently.",
+      "C": "He buys from Ade more regularly, giving him time to rest and study.",
+      "D": "He arranges for Ade to leave the country."
+    },
+    "correctAnswer": "C",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Four: Reasons and Reality",
+    "chapter": 4,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Four: Reasons and Reality",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c4-024",
+    "text": "What event brings the chapter’s earlier sense of progress into sudden uncertainty?",
+    "options": {
+      "A": "Uncle Deji announces that he is closing his business.",
+      "B": "Ade loses the phone Mr Fredrick gave him.",
+      "C": "Mr Fredrick moves into a different city.",
+      "D": "Mrs Deji reports that her necklace is missing, and a suspicious substance is found in Ade’s bag."
+    },
+    "correctAnswer": "D",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Four: Reasons and Reality",
+    "chapter": 4,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Four: Reasons and Reality",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c4-025",
+    "text": "What makes the accusation against Ade especially difficult for him to answer?",
+    "options": {
+      "A": "He does not know how the substance came to be in his bag, while the adults quickly draw conclusions.",
+      "B": "He admits that he placed it there as a joke.",
+      "C": "He refuses to speak because he wants to leave the house.",
+      "D": "He has already been warned that the police are coming."
+    },
+    "correctAnswer": "A",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Four: Reasons and Reality",
+    "chapter": 4,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Four: Reasons and Reality",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c4-026",
+    "text": "What does Mrs Deji’s decision to send Ade away rather than allow him to explain suggest about the household at this moment?",
+    "options": {
+      "A": "The family has carefully investigated the incident.",
+      "B": "Fear and suspicion have overtaken trust and a fair hearing.",
+      "C": "Ade is being rewarded for his recent progress.",
+      "D": "Uncle Deji has already confirmed that the accusation is false."
+    },
+    "correctAnswer": "B",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Four: Reasons and Reality",
+    "chapter": 4,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Four: Reasons and Reality",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c4-027",
+    "text": "How does the chapter’s ending contrast with the lessons Ade has just received from Mr Fredrick?",
+    "options": {
+      "A": "Ade has forgotten every lesson about planning.",
+      "B": "Ade has achieved all his goals without further difficulty.",
+      "C": "He has begun to practise greater focus, but an accusation beyond his control threatens his stability.",
+      "D": "The family disagreement proves that personal discipline is useless."
+    },
+    "correctAnswer": "C",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
