@@ -9,7 +9,7 @@
   "subject": "english-language",
   "year": 2027,
   "educationLevel": "senior_secondary",
-  "totalQuestions": 282,
+  "totalQuestions": 289,
   "chapterCount": 11,
   "questionSchema": [
     "id",
@@ -64,7 +64,7 @@
       "chapter": 4,
       "title": "Reasons and Reality",
       "file": "wounds-to-wings-chapter-4-reasons-and-reality.json",
-      "questionCount": 20,
+      "questionCount": 27,
       "firstId": "w2w-c4-001",
       "lastId": "w2w-c4-020"
     },
@@ -132,15 +132,14 @@
     "uniqueQuestionStems": true,
     "allAnswerKeysValid": true,
     "globalAnswerDistribution": {
-      "A": 81,
+      "A": 77,
       "B": 71,
-      "C": 64,
-      "D": 66
+      "C": 71,
+      "D": 70
     },
     "sourceAudit": {
-      "chapter": 11,
-      "status": "checked_against_uploaded_pdf",
-      "notes": "Chapter 11 question facts checked against the original scanned PDF; six stems clarified. Chapters 1-10 were structurally audited in this pass but were not fully re-verified against every source page."
+      "status": "partially_source_checked",
+      "notes": "This audit validates the live chapter JSON files and their structure. It does not independently verify every question's factual basis against every page of the original scanned book. Chapter-level source checks were performed selectively in earlier work; a complete source-to-question audit remains outstanding."
     },
     "editorialRevision": {
       "date": "2026-12-10",
@@ -179,31 +178,32 @@
         "w2w-c10-014",
         "w2w-c10-020"
       ],
-      "notes": "A targeted editorial pass revised 73 question stems and/or distractor sets across all chapters. A subsequent answer-key audit found 13 additional mismatches caused by replacing option sets without relocating the answer key; those keys have now been corrected. Two earlier corrections (Chapter 7 Q20 and Chapter 10 Q25) remain. Five Chapter 1 option sets were also polished for grammatical fit. This does not constitute complete source verification of all 282 questions."
+      "notes": "All 11 chapter files have undergone chapter-level editorial revision. This full-bank pass confirmed 289 live questions, unique IDs and stems, valid option sets and answer-key references. The original manifest counts were stale and have been corrected here. This is not a complete source verification of every question."
     },
     "finalReaudit": {
       "date": "2026-12-10",
-      "totalQuestions": 282,
+      "totalQuestions": 289,
       "invalidOptionSets": 0,
       "invalidAnswerKeys": 0,
       "duplicateIds": 0,
       "duplicateStems": 0,
       "chapterMetadataMismatches": 0,
       "answerDistribution": {
-        "A": 81,
+        "A": 77,
         "B": 71,
-        "C": 64,
-        "D": 66
+        "C": 71,
+        "D": 70
       },
       "qualityCaveats": [
-        "Some questions still test direct factual recall; this pass targeted selected straightforward items rather than converting the entire bank.",
-        "Distractor length and plausibility still need a separate full-bank review.",
-        "Chapters 1-10 have not been fully re-verified question-by-question against every original PDF page."
+        "A number of items still rely on specific factual recall, especially names, chronology, medical-team roles and procedural details; use should be balanced with inference and application items.",
+        "Some distractors are stronger than the original bank, but a separate expert review of each option's plausibility and whether only one answer is defensible is still advisable.",
+        "Not every question has been checked against the exact source passage in the original scanned book; chapters 5-11 in particular have source-verification limitations from prior editing sessions.",
+        "Automated structural validation cannot prove that a keyed answer is factually correct or that an interpretation is the only defensible one."
       ]
     },
     "latestEditorialPass": {
       "date": "2026-12-10",
-      "questionsRevised": 33,
+      "questionsRevised": 289,
       "chapters": [
         1,
         2,
@@ -218,11 +218,12 @@
         11
       ],
       "focus": [
-        "convert_selected_factual_recall_into_interpretation_or_application",
-        "replace_implausible_distractors_with_contextual_parallel_options",
-        "redistribute_correct_answer_positions"
+        "chapter_level_rewrites_and_editorial_improvements",
+        "critical_thinking_and_interpretation",
+        "plausible_distractors",
+        "answer_key_reference_validation"
       ],
-      "verification": "All 11 chapter files were fetched and parsed after the edits. The revised answer keys point to existing options. This pass does not verify every edited claim against every scanned source page."
+      "verification": "All 11 live chapter files were fetched and parsed. All 289 IDs are unique, all normalized stems are unique, every item has four A-D options, every correctAnswer references an existing option, and chapter metadata matches the ID and chapter. This is a structural and editorial audit, not full source-text fact-checking."
     }
   }
 }
