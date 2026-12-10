@@ -1,12 +1,12 @@
 [
   {
     "id": "w2w-c2-001",
-    "text": "Uncle Deji's controlled manner at the reception most likely suggests that he",
+    "text": "Uncle Deji's slow steps and trembling voice before delivering the news suggest that he",
     "options": {
-      "A": "was pleased that the hospital visit had ended",
-      "B": "was trying to communicate painful news without losing control",
-      "C": "was hiding excitement about a surprise",
-      "D": "was impatient to return to work"
+      "A": "was uncertain about which hospital department to visit",
+      "B": "was trying to steady himself before communicating something painful",
+      "C": "believed Ade would not understand the announcement",
+      "D": "was preparing to discuss the family's travel plans"
     },
     "correctAnswer": "B",
     "examType": "jamb",
@@ -17,18 +17,18 @@
     "chapter": 2,
     "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Two: Fragility",
     "provenance": {
-      "reviewStatus": "reviewed",
+      "reviewStatus": "editorially-revised; checked against chapter scan",
       "sourceType": "book"
     }
   },
   {
     "id": "w2w-c2-002",
-    "text": "Uncle Deji's announcement that the doctors could not save Ade's father marks a turning point because Ade must now",
+    "text": "The announcement that the doctors could not save Ade's father changes the chapter's emotional direction from",
     "options": {
-      "A": "face the loss of his father and the uncertainty that follows it.",
-      "B": "prepare to take his father home after a short recovery.",
-      "C": "decide which hospital should continue the treatment.",
-      "D": "return to the planned excursion without his father."
+      "A": "uncertainty about a medical outcome to the reality of bereavement",
+      "B": "a family disagreement to a celebration",
+      "C": "a discussion of school to a competition",
+      "D": "a journey home to a planned holiday"
     },
     "correctAnswer": "A",
     "examType": "jamb",
@@ -39,20 +39,20 @@
     "chapter": 2,
     "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Two: Fragility",
     "provenance": {
-      "reviewStatus": "reviewed",
+      "reviewStatus": "editorially-revised; checked against chapter scan",
       "sourceType": "book"
     }
   },
   {
     "id": "w2w-c2-003",
-    "text": "How did Ade initially react to the news about his father?",
+    "text": "Ade's immediate silence after hearing the news is most likely a response to",
     "options": {
-      "A": "He immediately began asking for food",
-      "B": "He laughed in disbelief",
-      "C": "He ran out of the hospital",
-      "D": "He froze and could not find words"
+      "A": "anger that Uncle Deji had interrupted him",
+      "B": "relief that the waiting had ended",
+      "C": "shock that temporarily leaves him unable to process what he has heard",
+      "D": "disappointment that the family outing has been cancelled"
     },
-    "correctAnswer": "D",
+    "correctAnswer": "C",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -61,20 +61,20 @@
     "chapter": 2,
     "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Two: Fragility",
     "provenance": {
-      "reviewStatus": "reviewed",
+      "reviewStatus": "editorially-revised; checked against chapter scan",
       "sourceType": "book"
     }
   },
   {
     "id": "w2w-c2-004",
-    "text": "Ade's reluctance to let Uncle Deji call his wife reveals that Ade was",
+    "text": "Ade's attempt to stop Uncle Deji from calling his wife reveals that Ade",
     "options": {
-      "A": "struggling to accept the reality of his father's death",
-      "B": "trying to protect his father's phone from damage",
-      "C": "angry that Uncle Deji had arrived late",
-      "D": "afraid that the hospital would charge for the call"
+      "A": "does not want his uncle to speak to anyone at the hospital",
+      "B": "believes the news can still be reversed if nobody discusses it",
+      "C": "is concerned about the cost of a telephone call",
+      "D": "is struggling to accept that making the news known will make the loss feel real"
     },
-    "correctAnswer": "A",
+    "correctAnswer": "D",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -83,20 +83,20 @@
     "chapter": 2,
     "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Two: Fragility",
     "provenance": {
-      "reviewStatus": "reviewed",
+      "reviewStatus": "editorially-revised; checked against chapter scan",
       "sourceType": "book"
     }
   },
   {
     "id": "w2w-c2-005",
-    "text": "The transfer of Ade's father's body to the morgue confirms that the hospital visit has changed from an attempt to obtain treatment into",
+    "text": "The shared embrace between Ade and Uncle Deji is significant because it shows that",
     "options": {
-      "A": "a temporary delay before the father is discharged.",
-      "B": "a routine transfer to another specialist ward.",
-      "C": "a decision to continue the original family celebration.",
-      "D": "the beginning of the family's arrangements after his death."
+      "A": "both men are affected by the loss and can offer one another comfort",
+      "B": "Uncle Deji expects Ade to take responsibility for the family",
+      "C": "Ade has already overcome his grief",
+      "D": "the two men disagree about what should happen next"
     },
-    "correctAnswer": "D",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -105,20 +105,20 @@
     "chapter": 2,
     "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Two: Fragility",
     "provenance": {
-      "reviewStatus": "reviewed",
+      "reviewStatus": "editorially-revised; checked against chapter scan",
       "sourceType": "book"
     }
   },
   {
     "id": "w2w-c2-006",
-    "text": "Ade's thought about requesting the excursion shows how grief can lead people to",
+    "text": "Ade's thought that he should not have demanded an excursion reflects a common response to loss: ",
     "options": {
-      "A": "look for ways to blame themselves for events they could not control.",
-      "B": "assume that positive memories of the person should be forgotten.",
-      "C": "believe that replaying the past can change what happened.",
-      "D": "withdraw from every relationship that reminds them of the loss."
+      "A": "assuming that other people caused every unfortunate event",
+      "B": "replaying earlier choices and imagining that a different decision might have changed the outcome",
+      "C": "believing that memories have no connection with grief",
+      "D": "deciding that future plans should never be made"
     },
-    "correctAnswer": "A",
+    "correctAnswer": "B",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -127,20 +127,20 @@
     "chapter": 2,
     "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Two: Fragility",
     "provenance": {
-      "reviewStatus": "reviewed",
+      "reviewStatus": "editorially-revised; checked against chapter scan",
       "sourceType": "book"
     }
   },
   {
     "id": "w2w-c2-007",
-    "text": "How did Ade describe his father's place in his life?",
+    "text": "The description of Ade's father as someone he looked up to establishes that the loss is especially painful because the father had been",
     "options": {
-      "A": "He was someone Ade looked up to",
-      "B": "He was a distant relative",
-      "C": "He was his school principal",
-      "D": "He was his business partner"
+      "A": "the only person Ade knew in the town",
+      "B": "a source of financial support but not guidance",
+      "C": "an admired parent whose presence and influence shaped Ade's life",
+      "D": "a person Ade rarely spent time with"
     },
-    "correctAnswer": "A",
+    "correctAnswer": "C",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -149,20 +149,20 @@
     "chapter": 2,
     "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Two: Fragility",
     "provenance": {
-      "reviewStatus": "reviewed",
+      "reviewStatus": "editorially-revised; checked against chapter scan",
       "sourceType": "book"
     }
   },
   {
     "id": "w2w-c2-008",
-    "text": "The emphasis on his father's memories and influence suggests that Ade valued him mainly as",
+    "text": "The reflection that three men left home but only two returned is effective mainly because it",
     "options": {
-      "A": "a provider whose main importance was financial support.",
-      "B": "a mentor whose example had influenced Ade's values and ambitions.",
-      "C": "a relative who had little involvement in Ade's upbringing.",
-      "D": "a companion whose role was limited to family outings."
+      "A": "provides an exact account of the journey's distance",
+      "B": "shows that Uncle Deji had changed his travel plans",
+      "C": "suggests that Ade had forgotten who travelled with them",
+      "D": "uses a simple contrast to make the father's absence feel permanent"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "D",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -171,20 +171,20 @@
     "chapter": 2,
     "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Two: Fragility",
     "provenance": {
-      "reviewStatus": "reviewed",
+      "reviewStatus": "editorially-revised; checked against chapter scan",
       "sourceType": "book"
     }
   },
   {
     "id": "w2w-c2-009",
-    "text": "Ade's reflection that three men left for the hospital but only two returned most strongly emphasises",
+    "text": "The arrival of visitors whom Ade barely recognises suggests that",
     "options": {
-      "A": "the difficulty of finding transport for the family.",
-      "B": "Uncle Deji's reluctance to remain at the hospital.",
-      "C": "Ade's uncertainty about who had accompanied them.",
-      "D": "the irreversible absence created by his father's death."
+      "A": "his father had connections and relationships beyond Ade's immediate circle",
+      "B": "the visitors had all been invited by Ade personally",
+      "C": "the family had recently moved into the neighbourhood",
+      "D": "Ade's father had kept his friendships secret from everyone"
     },
-    "correctAnswer": "D",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -193,20 +193,20 @@
     "chapter": 2,
     "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Two: Fragility",
     "provenance": {
-      "reviewStatus": "reviewed",
+      "reviewStatus": "editorially-revised; checked against chapter scan",
       "sourceType": "book"
     }
   },
   {
     "id": "w2w-c2-010",
-    "text": "How many returned home after the hospital visit?",
+    "text": "The narrator's observation that strangers showed concern for the family leads him to recognise that",
     "options": {
-      "A": "One",
-      "B": "Three",
-      "C": "Four",
-      "D": "Two"
+      "A": "only close relatives can understand another person's grief",
+      "B": "people facing difficulties can show compassion even to those they do not know well",
+      "C": "visitors attend family gatherings mainly to exchange news",
+      "D": "personal problems should always be kept private"
     },
-    "correctAnswer": "D",
+    "correctAnswer": "B",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -215,20 +215,20 @@
     "chapter": 2,
     "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Two: Fragility",
     "provenance": {
-      "reviewStatus": "reviewed",
+      "reviewStatus": "editorially-revised; checked against chapter scan",
       "sourceType": "book"
     }
   },
   {
     "id": "w2w-c2-011",
-    "text": "What was planned for Ade's father's burial?",
+    "text": "The father's habit of calling Ade 'Doctor' during their playful conversations mainly reveals",
     "options": {
-      "A": "It was to take place the following day",
-      "B": "It was to take place a month later",
-      "C": "It had already taken place",
-      "D": "It was postponed indefinitely"
+      "A": "his expectation that Ade should already know how to treat illnesses",
+      "B": "his wish that Ade should abandon his education",
+      "C": "his affectionate encouragement of Ade's professional ambition",
+      "D": "his belief that titles matter more than learning"
     },
-    "correctAnswer": "A",
+    "correctAnswer": "C",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -237,20 +237,20 @@
     "chapter": 2,
     "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Two: Fragility",
     "provenance": {
-      "reviewStatus": "reviewed",
+      "reviewStatus": "editorially-revised; checked against chapter scan",
       "sourceType": "book"
     }
   },
   {
     "id": "w2w-c2-012",
-    "text": "Ade's unfamiliarity with many visitors at the house suggests that",
+    "text": "The father's joke about a doctor's licence develops into a serious point about professional titles: ",
     "options": {
-      "A": "the visitors had all come from Ade's school",
-      "B": "the family had recently moved to a new town",
-      "C": "Ade had personally invited every visitor",
-      "D": "his father's relationships and influence extended beyond Ade's own circle"
+      "A": "a title is enough to qualify someone to practise",
+      "B": "professional respect should be gained through study and competence",
+      "C": "medical knowledge is acquired without formal learning",
+      "D": "experience is less important than a person's family background"
     },
-    "correctAnswer": "D",
+    "correctAnswer": "B",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -259,20 +259,20 @@
     "chapter": 2,
     "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Two: Fragility",
     "provenance": {
-      "reviewStatus": "reviewed",
+      "reviewStatus": "editorially-revised; checked against chapter scan",
       "sourceType": "book"
     }
   },
   {
     "id": "w2w-c2-013",
-    "text": "What nickname did Ade's father often use to get his attention?",
+    "text": "Ade's interest in optics and light phenomena helps explain why he is drawn to",
     "options": {
-      "A": "Professor",
-      "B": "Doctor",
-      "C": "Captain",
-      "D": "Engineer"
+      "A": "ophthalmology, a field concerned with the eyes and vision",
+      "B": "architecture, because it focuses on building design",
+      "C": "agriculture, because it studies crops and soil",
+      "D": "music, because it involves rhythm and performance"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -281,20 +281,20 @@
     "chapter": 2,
     "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Two: Fragility",
     "provenance": {
-      "reviewStatus": "reviewed",
+      "reviewStatus": "editorially-revised; checked against chapter scan",
       "sourceType": "book"
     }
   },
   {
     "id": "w2w-c2-014",
-    "text": "Ade's interest in ophthalmology is most closely connected to his desire to",
+    "text": "The blind drummer's confident performance challenges the assumption that",
     "options": {
-      "A": "continue his father's business career",
-      "B": "become a professional musician",
-      "C": "avoid studying science",
-      "D": "understand vision and help people affected by sight problems"
+      "A": "musical performances require preparation",
+      "B": "audiences notice presentation as well as technical skill",
+      "C": "a person with visual impairment cannot demonstrate exceptional ability",
+      "D": "an artist should know when to end a performance"
     },
-    "correctAnswer": "D",
+    "correctAnswer": "C",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -303,20 +303,20 @@
     "chapter": 2,
     "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Two: Fragility",
     "provenance": {
-      "reviewStatus": "reviewed",
+      "reviewStatus": "editorially-revised; checked against chapter scan",
       "sourceType": "book"
     }
   },
   {
     "id": "w2w-c2-015",
-    "text": "What area of knowledge had especially interested Ade?",
+    "text": "The drummer's attention to timing, presentation and audience interest makes Ade realise that excellence depends partly on",
     "options": {
-      "A": "Optics and light phenomena",
-      "B": "Agricultural science",
-      "C": "Marine biology",
-      "D": "Architecture"
+      "A": "performing for as long as possible",
+      "B": "concentrating on details and knowing how to hold an audience's attention",
+      "C": "using expensive instruments and elaborate costumes",
+      "D": "copying the style of the most popular performer"
     },
-    "correctAnswer": "A",
+    "correctAnswer": "B",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -325,20 +325,20 @@
     "chapter": 2,
     "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Two: Fragility",
     "provenance": {
-      "reviewStatus": "reviewed",
+      "reviewStatus": "editorially-revised; checked against chapter scan",
       "sourceType": "book"
     }
   },
   {
     "id": "w2w-c2-016",
-    "text": "The encounter with the blind drummer became important to Ade because it",
+    "text": "Ade's initial misunderstanding when the assistant says the drummer 'can't see that' creates a moment of",
     "options": {
-      "A": "made Ade decide that music was a more suitable career than medicine.",
-      "B": "convinced Ade that eye conditions could not affect everyday life.",
-      "C": "showed Ade that talent is more important than medical knowledge.",
-      "D": "gave Ade a personal example of how visual impairment can shape someone's experience."
+      "A": "suspense, because Ade first interprets the words differently from their intended meaning",
+      "B": "anger, because Ade thinks the drummer has insulted him",
+      "C": "humour, because the assistant is deliberately telling a joke",
+      "D": "conflict, because Ade refuses to greet the performer"
     },
-    "correctAnswer": "D",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -347,20 +347,20 @@
     "chapter": 2,
     "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Two: Fragility",
     "provenance": {
-      "reviewStatus": "reviewed",
+      "reviewStatus": "editorially-revised; checked against chapter scan",
       "sourceType": "book"
     }
   },
   {
     "id": "w2w-c2-017",
-    "text": "What impressed Ade about the drummer at the talent hunt?",
+    "text": "The drummer's calm response to his visual impairment most strongly affects Ade by",
     "options": {
-      "A": "His expensive musical instruments",
-      "B": "His skill, presentation and control of the performance",
-      "C": "His ability to sing several languages",
-      "D": "His friendship with Ade's father"
+      "A": "making him lose interest in ophthalmology",
+      "B": "convincing him that ambition is unnecessary",
+      "C": "showing him that a person's abilities and dignity cannot be judged by sight alone",
+      "D": "persuading him that medical care has no value"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "C",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -369,40 +369,18 @@
     "chapter": 2,
     "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Two: Fragility",
     "provenance": {
-      "reviewStatus": "reviewed",
+      "reviewStatus": "editorially-revised; checked against chapter scan",
       "sourceType": "book"
     }
   },
   {
     "id": "w2w-c2-018",
-    "text": "What did the drummer's assistant reveal when Ade reached out to greet him?",
+    "text": "The encounter at the talent hunt strengthens Ade's ambition because it",
     "options": {
-      "A": "The drummer could not speak",
-      "B": "The drummer was deaf",
-      "C": "The drummer was leaving the event",
-      "D": "The drummer was blind"
-    },
-    "correctAnswer": "D",
-    "examType": "jamb",
-    "subject": "english-language",
-    "year": 2027,
-    "educationLevel": "senior_secondary",
-    "topic": "Wounds to Wings - Chapter Two: Fragility",
-    "chapter": 2,
-    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Two: Fragility",
-    "provenance": {
-      "reviewStatus": "reviewed",
-      "sourceType": "book"
-    }
-  },
-  {
-    "id": "w2w-c2-019",
-    "text": "The assistant's explanation about delayed diagnosis reinforces the idea that",
-    "options": {
-      "A": "medical attention is useful only after a condition becomes severe.",
-      "B": "delays in identifying a health problem can affect the options available.",
-      "C": "a person's talent can reveal the cause of every medical condition.",
-      "D": "people should rely on personal experience instead of qualified assessment."
+      "A": "guarantees that he will become a successful doctor",
+      "B": "gives him a practical human experience that deepens his interest in vision",
+      "C": "makes him decide to become a professional drummer",
+      "D": "proves that every eye condition has the same cause"
     },
     "correctAnswer": "B",
     "examType": "jamb",
@@ -413,20 +391,42 @@
     "chapter": 2,
     "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Two: Fragility",
     "provenance": {
-      "reviewStatus": "reviewed",
+      "reviewStatus": "editorially-revised; checked against chapter scan",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c2-019",
+    "text": "Ade's father's promise to support his education, even at personal cost, primarily communicates",
+    "options": {
+      "A": "his intention to make Ade responsible for the household",
+      "B": "his belief that education is less important than property",
+      "C": "his willingness to sacrifice material comfort for his son's future",
+      "D": "his expectation that Ade should choose a career for financial gain"
+    },
+    "correctAnswer": "C",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Two: Fragility",
+    "chapter": 2,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Two: Fragility",
+    "provenance": {
+      "reviewStatus": "editorially-revised; checked against chapter scan",
       "sourceType": "book"
     }
   },
   {
     "id": "w2w-c2-020",
-    "text": "The effect of meeting the drummer on Ade's ambition demonstrates how",
+    "text": "The father's assurance that Ade would achieve his dream is important in the chapter because it",
     "options": {
-      "A": "an encounter can help a person understand why an existing interest matters.",
-      "B": "career choices should be based entirely on one impressive meeting.",
-      "C": "admiration for another person's talent should replace careful planning.",
-      "D": "a person's ambitions should remain unchanged by new experiences."
+      "A": "removes every obstacle Ade will face",
+      "B": "shows that Ade's ambition is supported by someone who believes in him",
+      "C": "means Ade no longer needs to work towards his goal",
+      "D": "suggests that his father has already arranged a medical career"
     },
-    "correctAnswer": "A",
+    "correctAnswer": "B",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -435,20 +435,20 @@
     "chapter": 2,
     "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Two: Fragility",
     "provenance": {
-      "reviewStatus": "reviewed",
+      "reviewStatus": "editorially-revised; checked against chapter scan",
       "sourceType": "book"
     }
   },
   {
     "id": "w2w-c2-021",
-    "text": "Ade's father's promise about education is significant because it",
+    "text": "The contrast between the father's modest possessions and his promise to sell his car suggests that",
     "options": {
-      "A": "suggests that Ade should stop considering his future",
-      "B": "makes education unnecessary for Ade",
-      "C": "means Ade must immediately leave the family",
-      "D": "reassures Ade that his ambition still matters despite the family's hardship"
+      "A": "he values his son's education more than maintaining outward signs of comfort",
+      "B": "he has no interest in providing for his family",
+      "C": "he believes owning a car prevents academic success",
+      "D": "he expects Ade to repay him immediately"
     },
-    "correctAnswer": "D",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -457,18 +457,18 @@
     "chapter": 2,
     "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Two: Fragility",
     "provenance": {
-      "reviewStatus": "reviewed",
+      "reviewStatus": "editorially-revised; checked against chapter scan",
       "sourceType": "book"
     }
   },
   {
     "id": "w2w-c2-022",
-    "text": "What sacrifice did Ade's father say he was willing to make for his education?",
+    "text": "Ade's concern about classmates who struggled to continue their education after losing a parent foreshadows",
     "options": {
-      "A": "Sell the family house immediately",
-      "B": "Move permanently overseas",
-      "C": "Sell his car if necessary",
-      "D": "Stop working altogether"
+      "A": "his decision to give up his ambition",
+      "B": "the certainty that he will face no financial difficulty",
+      "C": "the practical uncertainty that may threaten his own educational plans",
+      "D": "his wish to return to his former school"
     },
     "correctAnswer": "C",
     "examType": "jamb",
@@ -479,20 +479,20 @@
     "chapter": 2,
     "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Two: Fragility",
     "provenance": {
-      "reviewStatus": "reviewed",
+      "reviewStatus": "editorially-revised; checked against chapter scan",
       "sourceType": "book"
     }
   },
   {
     "id": "w2w-c2-023",
-    "text": "Who was Uncle Deji in relation to Ade's father?",
+    "text": "The fact that Ade's mother is an orphan and his father has no other sibling helps explain why",
     "options": {
-      "A": "His cousin",
-      "B": "His school friend",
-      "C": "His only sibling",
-      "D": "His business partner"
+      "A": "Ade expects to live independently from childhood",
+      "B": "Uncle Deji becomes the closest available family support after his father's death",
+      "C": "Ade refuses to maintain relationships with relatives",
+      "D": "his father's friends are unable to visit the family"
     },
-    "correctAnswer": "C",
+    "correctAnswer": "B",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -501,20 +501,20 @@
     "chapter": 2,
     "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Two: Fragility",
     "provenance": {
-      "reviewStatus": "reviewed",
+      "reviewStatus": "editorially-revised; checked against chapter scan",
       "sourceType": "book"
     }
   },
   {
     "id": "w2w-c2-024",
-    "text": "The explanation of Ade's limited family support helps the reader understand why",
+    "text": "The mention of Uncle Deji's two children is relevant not merely as family information but because it",
     "options": {
-      "A": "Ade chooses to avoid all relationships",
-      "B": "Ade is already financially independent",
-      "C": "moving in with Uncle Deji represents a major change in his security and daily life",
-      "D": "the family refuses to help him pursue education"
+      "A": "shows that Ade will enter a household with its own existing family relationships and routines",
+      "B": "proves that Ade has never met any of his cousins",
+      "C": "suggests that Uncle Deji plans to send his children away",
+      "D": "explains why Ade no longer wishes to study"
     },
-    "correctAnswer": "C",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -523,20 +523,20 @@
     "chapter": 2,
     "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Two: Fragility",
     "provenance": {
-      "reviewStatus": "reviewed",
+      "reviewStatus": "editorially-revised; checked against chapter scan",
       "sourceType": "book"
     }
   },
   {
     "id": "w2w-c2-025",
-    "text": "How many children did Uncle Deji have?",
+    "text": "David's age and Simi's school stage help establish that",
     "options": {
-      "A": "One",
-      "B": "Three",
-      "C": "Two",
-      "D": "Four"
+      "A": "both children are younger than Ade",
+      "B": "Ade is entering a household where the children are at different stages of growing up",
+      "C": "David and Simi are the same age",
+      "D": "neither child is old enough to attend school"
     },
-    "correctAnswer": "C",
+    "correctAnswer": "B",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -545,20 +545,20 @@
     "chapter": 2,
     "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Two: Fragility",
     "provenance": {
-      "reviewStatus": "reviewed",
+      "reviewStatus": "editorially-revised; checked against chapter scan",
       "sourceType": "book"
     }
   },
   {
     "id": "w2w-c2-026",
-    "text": "What were the names of Uncle Deji's children?",
+    "text": "Ade's description of his new living arrangement as a new chapter is best interpreted as",
     "options": {
-      "A": "David and Simi",
-      "B": "Jerry and Simi",
-      "C": "David and Amaka",
-      "D": "Gideon and Simi"
+      "A": "a promise that his difficulties have ended",
+      "B": "a rejection of the memories of his father",
+      "C": "recognition that his life is entering an unfamiliar stage after a major loss",
+      "D": "a decision to abandon his earlier ambitions"
     },
-    "correctAnswer": "A",
+    "correctAnswer": "C",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -567,84 +567,18 @@
     "chapter": 2,
     "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Two: Fragility",
     "provenance": {
-      "reviewStatus": "reviewed",
+      "reviewStatus": "editorially-revised; checked against chapter scan",
       "sourceType": "book"
     }
   },
   {
     "id": "w2w-c2-027",
-    "text": "How old was David when Ade arrived at Uncle Deji's home?",
+    "text": "The chapter's title, 'Fragility', is most closely connected to the idea that",
     "options": {
-      "A": "Eleven years old",
-      "B": "About twenty years old",
-      "C": "About fifteen years old",
-      "D": "About thirteen years old"
-    },
-    "correctAnswer": "C",
-    "examType": "jamb",
-    "subject": "english-language",
-    "year": 2027,
-    "educationLevel": "senior_secondary",
-    "topic": "Wounds to Wings - Chapter Two: Fragility",
-    "chapter": 2,
-    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Two: Fragility",
-    "provenance": {
-      "reviewStatus": "reviewed",
-      "sourceType": "book"
-    }
-  },
-  {
-    "id": "w2w-c2-028",
-    "text": "How old was Simi, and what class had she just completed?",
-    "options": {
-      "A": "Twelve years old; JSS 3",
-      "B": "Ten years old; JSS 1",
-      "C": "Eleven years old; JSS 2",
-      "D": "Fifteen years old; SS 1"
-    },
-    "correctAnswer": "C",
-    "examType": "jamb",
-    "subject": "english-language",
-    "year": 2027,
-    "educationLevel": "senior_secondary",
-    "topic": "Wounds to Wings - Chapter Two: Fragility",
-    "chapter": 2,
-    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Two: Fragility",
-    "provenance": {
-      "reviewStatus": "reviewed",
-      "sourceType": "book"
-    }
-  },
-  {
-    "id": "w2w-c2-029",
-    "text": "The death of Ade's father changes the practical challenge of pursuing his dream because Ade now",
-    "options": {
-      "A": "has lost all interest in his education and future career.",
-      "B": "no longer needs support because he can manage every expense.",
-      "C": "must now navigate greater uncertainty about the support available to him.",
-      "D": "is guaranteed a place in medical school because of his father's promise."
-    },
-    "correctAnswer": "C",
-    "examType": "jamb",
-    "subject": "english-language",
-    "year": 2027,
-    "educationLevel": "senior_secondary",
-    "topic": "Wounds to Wings - Chapter Two: Fragility",
-    "chapter": 2,
-    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Two: Fragility",
-    "provenance": {
-      "reviewStatus": "reviewed",
-      "sourceType": "book"
-    }
-  },
-  {
-    "id": "w2w-c2-030",
-    "text": "The closing reflection presents Ade's move to Uncle Deji's home as",
-    "options": {
-      "A": "a new stage that offers support but also brings unfamiliar relationships and adjustments.",
-      "B": "a complete solution that removes every difficulty Ade has faced.",
-      "C": "a return to the same family life he had before his father's death.",
-      "D": "the end of Ade's need to make decisions about his future."
+      "A": "human plans and security can be disrupted by events beyond one's control",
+      "B": "people should avoid forming close relationships",
+      "C": "only young people experience uncertainty",
+      "D": "ambition is a sign of weakness"
     },
     "correctAnswer": "A",
     "examType": "jamb",
@@ -655,7 +589,73 @@
     "chapter": 2,
     "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Two: Fragility",
     "provenance": {
-      "reviewStatus": "reviewed",
+      "reviewStatus": "editorially-revised; checked against chapter scan",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c2-028",
+    "text": "Which statement best captures the relationship between grief and memory in Ade's account?",
+    "options": {
+      "A": "Remembering a loved one always removes sadness",
+      "B": "Memories can deepen the pain of loss because they preserve the importance of the person",
+      "C": "Grief disappears when a person avoids familiar places",
+      "D": "Memories matter only when they are shared with visitors"
+    },
+    "correctAnswer": "B",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Two: Fragility",
+    "chapter": 2,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Two: Fragility",
+    "provenance": {
+      "reviewStatus": "editorially-revised; checked against chapter scan",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c2-029",
+    "text": "A reader can infer from the father's conversations and promises that he hoped Ade would",
+    "options": {
+      "A": "choose a career mainly to become wealthy",
+      "B": "depend entirely on his father's connections",
+      "C": "develop a meaningful profession through learning and commitment",
+      "D": "avoid taking responsibility for his future"
+    },
+    "correctAnswer": "C",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Two: Fragility",
+    "chapter": 2,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Two: Fragility",
+    "provenance": {
+      "reviewStatus": "editorially-revised; checked against chapter scan",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c2-030",
+    "text": "The chapter moves from the father's death to Ade's memories of his guidance and then to his new family circumstances. This structure helps the reader understand",
+    "options": {
+      "A": "only the sequence of events at the hospital",
+      "B": "why Ade's ambition is unrelated to his family",
+      "C": "how the loss affects both Ade emotionally and the direction of his future",
+      "D": "that the events of the chapter have no lasting consequences"
+    },
+    "correctAnswer": "C",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Two: Fragility",
+    "chapter": 2,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Two: Fragility",
+    "provenance": {
+      "reviewStatus": "editorially-revised; checked against chapter scan",
       "sourceType": "book"
     }
   }
