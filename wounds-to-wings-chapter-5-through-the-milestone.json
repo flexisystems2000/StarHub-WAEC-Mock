@@ -48,11 +48,11 @@
     "text": "The image of a severed family thread conveys Ade's feeling that?",
     "options": {
       "A": "His friendship with Jerry",
-      "B": "The fragile thread of family that bound them",
-      "C": "The bond between him and Simi",
-      "D": "His relationship with Mr Fredrick"
+      "B": "The bond between him and Simi",
+      "C": "His relationship with Mr Fredrick",
+      "D": "The fragile thread of family that bound them"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "D",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -115,10 +115,10 @@
     "options": {
       "A": "He waited at a bus stop",
       "B": "He returned to his uncle's house",
-      "C": "He approached shops, cafes, hotels and restaurants for work",
-      "D": "He called David"
+      "C": "He called David",
+      "D": "He approached shops, cafes, hotels and restaurants for work"
     },
-    "correctAnswer": "C",
+    "correctAnswer": "D",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -335,10 +335,10 @@
     "options": {
       "A": "He accepted immediately",
       "B": "He asked for time to think",
-      "C": "He remained silent and agreed",
-      "D": "He rejected the offer and urged Jerry to change his ways"
+      "C": "He rejected the offer and urged Jerry to change his ways",
+      "D": "He remained silent and agreed"
     },
-    "correctAnswer": "D",
+    "correctAnswer": "C",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -377,12 +377,12 @@
     "id": "w2w-c5-018",
     "text": "Jerry's attempt to connect Ade's sporting ability with criminal activity reveals?",
     "options": {
-      "A": "Avoid missing a target when handling a gun",
-      "B": "Drive their getaway car",
-      "C": "Keep their accounts",
-      "D": "Choose places for their operations"
+      "A": "Drive their getaway car",
+      "B": "Keep their accounts",
+      "C": "Choose places for their operations",
+      "D": "Avoid missing a target when handling a gun"
     },
-    "correctAnswer": "A",
+    "correctAnswer": "D",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -531,12 +531,12 @@
     "id": "w2w-c5-025",
     "text": "Ade's response to rejection and danger most strongly demonstrates?",
     "options": {
-      "A": "A desire to join Jerry's group",
-      "B": "Resilience and determination to keep moving forward",
+      "A": "Resilience and determination to keep moving forward",
+      "B": "A desire to join Jerry's group",
       "C": "A decision to blame everyone",
       "D": "A willingness to give up on his future"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
