@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "dataset": "wounds-to-wings",
+  "book": {
+    "title": "Wounds to Wings: A Journey of Reclamation and Rise",
+    "author": "Samuel Adekoya"
+  },
+  "examType": "jamb",
+  "subject": "english-language",
+  "year": 2027,
+  "educationLevel": "senior_secondary",
+  "totalQuestions": 282,
+  "chapterCount": 11,
+  "questionSchema": [
+    "id",
+    "text",
+    "options",
+    "correctAnswer",
+    "examType",
+    "subject",
+    "year",
+    "educationLevel",
+    "topic",
+    "chapter",
+    "source",
+    "provenance"
+  ],
+  "optionKeys": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "provenance": {
+    "reviewStatus": "reviewed",
+    "sourceType": "book"
+  },
+  "chapters": [
+    {
+      "chapter": 1,
+      "title": "Reality Check",
+      "file": "wounds-to-wings-chapter-1-reality-check.json",
+      "questionCount": 25,
+      "firstId": "w2w-c1-001",
+      "lastId": "w2w-c1-025"
+    },
+    {
+      "chapter": 2,
+      "title": "Fragility",
+      "file": "wounds-to-wings-chapter-2-fragility.json",
+      "questionCount": 30,
+      "firstId": "w2w-c2-001",
+      "lastId": "w2w-c2-030"
+    },
+    {
+      "chapter": 3,
+      "title": "The Tides",
+      "file": "wounds-to-wings-chapter-3-the-tides.json",
+      "questionCount": 32,
+      "firstId": "w2w-c3-001",
+      "lastId": "w2w-c3-032"
+    },
+    {
+      "chapter": 4,
+      "title": "Reasons and Reality",
+      "file": "wounds-to-wings-chapter-4-reasons-and-reality.json",
+      "questionCount": 20,
+      "firstId": "w2w-c4-001",
+      "lastId": "w2w-c4-020"
+    },
+    {
+      "chapter": 5,
+      "title": "Through the Milestone",
+      "file": "wounds-to-wings-chapter-5-through-the-milestone.json",
+      "questionCount": 25,
+      "firstId": "w2w-c5-001",
+      "lastId": "w2w-c5-025"
+    },
+    {
+      "chapter": 6,
+      "title": "Gratitude",
+      "file": "wounds-to-wings-chapter-6-gratitude.json",
+      "questionCount": 25,
+      "firstId": "w2w-c6-001",
+      "lastId": "w2w-c6-025"
+    },
+    {
+      "chapter": 7,
+      "title": "The Verdict",
+      "file": "wounds-to-wings-chapter-7-the-verdict.json",
+      "questionCount": 25,
+      "firstId": "w2w-c7-001",
+      "lastId": "w2w-c7-025"
+    },
+    {
+      "chapter": 8,
+      "title": "The Written Words",
+      "file": "wounds-to-wings-chapter-8-the-written-words.json",
+      "questionCount": 25,
+      "firstId": "w2w-c8-001",
+      "lastId": "w2w-c8-025"
+    },
+    {
+      "chapter": 9,
+      "title": "The Four Letters of 'Love'",
+      "file": "wounds-to-wings-chapter-9-the-four-letters-of-love.json",
+      "questionCount": 25,
+      "firstId": "w2w-c9-001",
+      "lastId": "w2w-c9-025"
+    },
+    {
+      "chapter": 10,
+      "title": "The Cost of Freedom",
+      "file": "wounds-to-wings-chapter-10-the-cost-of-freedom.json",
+      "questionCount": 25,
+      "firstId": "w2w-c10-001",
+      "lastId": "w2w-c10-025"
+    },
+    {
+      "chapter": 11,
+      "title": "Collision",
+      "file": "wounds-to-wings-chapter-11-collision.json",
+      "questionCount": 25,
+      "firstId": "w2w-c11-001",
+      "lastId": "w2w-c11-025"
+    }
+  ],
+  "validation": {
+    "allFilesParseAsJson": true,
+    "consistentQuestionSchema": true,
+    "uniqueQuestionIds": true,
+    "uniqueQuestionStems": true,
+    "allAnswerKeysValid": true,
+    "globalAnswerDistribution": {
+      "A": 71,
+      "B": 70,
+      "C": 68,
+      "D": 73
+    },
+    "sourceAudit": {
+      "chapter": 11,
+      "status": "checked_against_uploaded_pdf",
+      "notes": "Chapter 11 question facts checked against the original scanned PDF; six stems clarified. Chapters 1-10 were structurally audited in this pass but were not fully re-verified against every source page."
+    }
+  }
+}
