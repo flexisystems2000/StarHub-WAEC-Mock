@@ -177,14 +177,14 @@
   },
   {
     "id": "w2w-c7-009",
-    "text": "What crime was Mrs Bunmi accused of committing?",
+    "text": "The accusation against Mrs Bunmi is especially serious because it concerns",
     "options": {
-      "A": "Stealing from the hotel",
-      "B": "Falsifying business records",
-      "C": "Poisoning and murdering their mutual friend",
-      "D": "Abandoning her children"
+      "A": "the alleged poisoning and murder of someone known to the people involved.",
+      "B": "a disagreement over the ownership of the hotel.",
+      "C": "the loss of company documents during a business meeting.",
+      "D": "a dispute about the payment of hotel employees."
     },
-    "correctAnswer": "C",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -199,14 +199,14 @@
   },
   {
     "id": "w2w-c7-010",
-    "text": "Who reported the incident to the police?",
+    "text": "Dominic's role in reporting the incident becomes important to the case because his account",
     "options": {
-      "A": "Zani",
-      "B": "Mr Nagoma",
-      "C": "Mrs Bunmi",
-      "D": "Dominic"
+      "A": "helps set the legal process in motion but must still be tested against other evidence.",
+      "B": "automatically establishes Mrs Bunmi's guilt without further examination.",
+      "C": "removes the need for witnesses to give evidence in court.",
+      "D": "proves that no one else could have been involved."
     },
-    "correctAnswer": "D",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -463,12 +463,12 @@
   },
   {
     "id": "w2w-c7-022",
-    "text": "What happened when Mr Nagoma searched Ade's saved voice records?",
+    "text": "Finding the saved voice recording matters to the case because it may",
     "options": {
-      "A": "He found a recording of the relevant conversation",
-      "B": "He found Zani's contact details",
-      "C": "He discovered a photograph of the judge",
-      "D": "He found a message from Mrs Bunmi"
+      "A": "provide an independent account that can be compared with the claims made in court.",
+      "B": "replace the judge's responsibility to assess all the evidence.",
+      "C": "prove every detail of the case even if the audio is unclear.",
+      "D": "show that Ade had recorded the entire incident in person."
     },
     "correctAnswer": "A",
     "examType": "jamb",
