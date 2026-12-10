@@ -25,12 +25,12 @@
     "id": "w2w-c2-002",
     "text": "What news did Uncle Deji give Ade?",
     "options": {
-      "A": "The doctors could not save his father",
-      "B": "His father had been discharged",
+      "B": "The doctors could not save his father",
+      "A": "His father had been discharged",
       "C": "His father had been transferred",
       "D": "The family was going home together"
     },
-    "correctAnswer": "A",
+    "correctAnswer": "B",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -47,12 +47,12 @@
     "id": "w2w-c2-003",
     "text": "How did Ade initially react to the news about his father?",
     "options": {
-      "A": "He froze and could not find words",
-      "B": "He immediately began asking for food",
-      "C": "He laughed in disbelief",
+      "C": "He froze and could not find words",
+      "A": "He immediately began asking for food",
+      "B": "He laughed in disbelief",
       "D": "He ran out of the hospital"
     },
-    "correctAnswer": "A",
+    "correctAnswer": "C",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -69,12 +69,12 @@
     "id": "w2w-c2-004",
     "text": "Why did Ade stop Uncle Deji from calling his wife?",
     "options": {
-      "A": "He feared that the call would make the news feel final",
-      "B": "He wanted to speak to her himself later",
-      "C": "He thought the phone battery was low",
-      "D": "He did not know her number"
+      "D": "He feared that the call would make the news feel final",
+      "A": "He wanted to speak to her himself later",
+      "B": "He thought the phone battery was low",
+      "C": "He did not know her number"
     },
-    "correctAnswer": "A",
+    "correctAnswer": "D",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -113,12 +113,12 @@
     "id": "w2w-c2-006",
     "text": "What thought troubled Ade as his father's body was moved?",
     "options": {
-      "A": "He wondered what would have happened if he had not requested the excursion",
-      "B": "He regretted not travelling abroad",
+      "B": "He wondered what would have happened if he had not requested the excursion",
+      "A": "He regretted not travelling abroad",
       "C": "He worried about his school uniform",
       "D": "He wondered who would drive the car"
     },
-    "correctAnswer": "A",
+    "correctAnswer": "B",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -135,12 +135,12 @@
     "id": "w2w-c2-007",
     "text": "How did Ade describe his father's place in his life?",
     "options": {
-      "A": "He was someone Ade looked up to",
-      "B": "He was a distant relative",
-      "C": "He was his school principal",
+      "C": "He was someone Ade looked up to",
+      "A": "He was a distant relative",
+      "B": "He was his school principal",
       "D": "He was his business partner"
     },
-    "correctAnswer": "A",
+    "correctAnswer": "C",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -157,12 +157,12 @@
     "id": "w2w-c2-008",
     "text": "What did Ade find especially painful about losing his father?",
     "options": {
-      "A": "The memories and the impact his father had on him",
-      "B": "The loss of his father's car",
-      "C": "The cancellation of a school trip",
-      "D": "The visitors arriving at the house"
+      "D": "The memories and the impact his father had on him",
+      "A": "The loss of his father's car",
+      "B": "The cancellation of a school trip",
+      "C": "The visitors arriving at the house"
     },
-    "correctAnswer": "A",
+    "correctAnswer": "D",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -179,12 +179,12 @@
     "id": "w2w-c2-009",
     "text": "How many men left home for the hospital, according to Ade's reflection?",
     "options": {
-      "B": "Three",
-      "A": "Two",
+      "A": "Three",
+      "B": "Two",
       "C": "Four",
       "D": "Five"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -223,12 +223,12 @@
     "id": "w2w-c2-011",
     "text": "What was planned for Ade's father's burial?",
     "options": {
-      "B": "It was to take place the following day",
+      "C": "It was to take place the following day",
       "A": "It was to take place a month later",
-      "C": "It had already taken place",
+      "B": "It had already taken place",
       "D": "It was postponed indefinitely"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "C",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -245,12 +245,12 @@
     "id": "w2w-c2-012",
     "text": "What did Ade notice about the visitors who came to the house?",
     "options": {
-      "B": "Many were unfamiliar to him",
+      "D": "Many were unfamiliar to him",
       "A": "All were his classmates",
-      "C": "They were all doctors",
-      "D": "They were mostly neighbours he knew well"
+      "B": "They were all doctors",
+      "C": "They were mostly neighbours he knew well"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "D",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -267,12 +267,12 @@
     "id": "w2w-c2-013",
     "text": "What nickname did Ade's father often use to get his attention?",
     "options": {
-      "B": "Doctor",
-      "A": "Professor",
+      "A": "Doctor",
+      "B": "Professor",
       "C": "Captain",
       "D": "Engineer"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -311,12 +311,12 @@
     "id": "w2w-c2-015",
     "text": "What area of knowledge had especially interested Ade?",
     "options": {
-      "B": "Optics and light phenomena",
+      "C": "Optics and light phenomena",
       "A": "Agricultural science",
-      "C": "Marine biology",
+      "B": "Marine biology",
       "D": "Architecture"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "C",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -333,12 +333,12 @@
     "id": "w2w-c2-016",
     "text": "What event first strengthened Ade's interest in becoming an ophthalmologist?",
     "options": {
-      "B": "Meeting a talented blind drummer at a talent hunt",
+      "D": "Meeting a talented blind drummer at a talent hunt",
       "A": "Watching a television documentary",
-      "C": "Visiting a science laboratory",
-      "D": "Attending a school debate"
+      "B": "Visiting a science laboratory",
+      "C": "Attending a school debate"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "D",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -355,12 +355,12 @@
     "id": "w2w-c2-017",
     "text": "What impressed Ade about the drummer at the talent hunt?",
     "options": {
-      "C": "His skill, presentation and control of the performance",
-      "A": "His expensive musical instruments",
-      "B": "His ability to sing several languages",
+      "A": "His skill, presentation and control of the performance",
+      "B": "His expensive musical instruments",
+      "C": "His ability to sing several languages",
       "D": "His friendship with Ade's father"
     },
-    "correctAnswer": "C",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -377,12 +377,12 @@
     "id": "w2w-c2-018",
     "text": "What did the drummer's assistant reveal when Ade reached out to greet him?",
     "options": {
-      "C": "The drummer was blind",
+      "B": "The drummer was blind",
       "A": "The drummer could not speak",
-      "B": "The drummer was deaf",
+      "C": "The drummer was deaf",
       "D": "The drummer was leaving the event"
     },
-    "correctAnswer": "C",
+    "correctAnswer": "B",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -421,12 +421,12 @@
     "id": "w2w-c2-020",
     "text": "How did meeting the blind drummer affect Ade?",
     "options": {
-      "C": "It strengthened his desire to become an ophthalmologist",
+      "D": "It strengthened his desire to become an ophthalmologist",
       "A": "It made him abandon his education",
       "B": "It persuaded him to become a musician",
-      "D": "It made him lose interest in science"
+      "C": "It made him lose interest in science"
     },
-    "correctAnswer": "C",
+    "correctAnswer": "D",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -443,12 +443,12 @@
     "id": "w2w-c2-021",
     "text": "What did Ade's father promise concerning his education?",
     "options": {
-      "C": "He would do his best to make Ade's education possible",
-      "A": "Ade would have to pay all his school fees",
-      "B": "He would send Ade to work instead",
+      "A": "He would do his best to make Ade's education possible",
+      "B": "Ade would have to pay all his school fees",
+      "C": "He would send Ade to work instead",
       "D": "Ade should give up his dream"
     },
-    "correctAnswer": "C",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -465,12 +465,12 @@
     "id": "w2w-c2-022",
     "text": "What sacrifice did Ade's father say he was willing to make for his education?",
     "options": {
-      "C": "Sell his car if necessary",
+      "B": "Sell his car if necessary",
       "A": "Sell the family house immediately",
-      "B": "Move permanently overseas",
+      "C": "Move permanently overseas",
       "D": "Stop working altogether"
     },
-    "correctAnswer": "C",
+    "correctAnswer": "B",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -531,12 +531,12 @@
     "id": "w2w-c2-025",
     "text": "How many children did Uncle Deji have?",
     "options": {
-      "D": "Two",
-      "A": "One",
-      "B": "Three",
-      "C": "Four"
+      "A": "Two",
+      "B": "One",
+      "C": "Three",
+      "D": "Four"
     },
-    "correctAnswer": "D",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -553,12 +553,12 @@
     "id": "w2w-c2-026",
     "text": "What were the names of Uncle Deji's children?",
     "options": {
-      "D": "David and Simi",
+      "B": "David and Simi",
       "A": "Jerry and Simi",
-      "B": "David and Amaka",
-      "C": "Gideon and Simi"
+      "C": "David and Amaka",
+      "D": "Gideon and Simi"
     },
-    "correctAnswer": "D",
+    "correctAnswer": "B",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -575,12 +575,12 @@
     "id": "w2w-c2-027",
     "text": "How old was David when Ade arrived at Uncle Deji's home?",
     "options": {
-      "D": "About fifteen years old",
+      "C": "About fifteen years old",
       "A": "Eleven years old",
       "B": "About twenty years old",
-      "C": "About thirteen years old"
+      "D": "About thirteen years old"
     },
-    "correctAnswer": "D",
+    "correctAnswer": "C",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -619,12 +619,12 @@
     "id": "w2w-c2-029",
     "text": "What did Ade's father’s death change about Ade's life?",
     "options": {
-      "D": "It made the cost and difficulty of pursuing his dream greater than he had expected",
-      "A": "It ended his interest in education",
-      "B": "It made him move back to his former school",
-      "C": "It gave him immediate financial independence"
+      "A": "It made the cost and difficulty of pursuing his dream greater than he had expected",
+      "B": "It ended his interest in education",
+      "C": "It made him move back to his former school",
+      "D": "It gave him immediate financial independence"
     },
-    "correctAnswer": "D",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -641,12 +641,12 @@
     "id": "w2w-c2-030",
     "text": "What does the chapter's closing reflection suggest about Ade's move to Uncle Deji's family?",
     "options": {
-      "D": "It marked the beginning of a new phase in his life",
+      "B": "It marked the beginning of a new phase in his life",
       "A": "It meant his problems were completely over",
-      "B": "It was only a short visit",
-      "C": "It ended his ambition to study"
+      "C": "It was only a short visit",
+      "D": "It ended his ambition to study"
     },
-    "correctAnswer": "D",
+    "correctAnswer": "B",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
