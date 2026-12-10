@@ -1,12 +1,12 @@
 [
   {
     "id": "w2w-c9-001",
-    "text": "What is the title of Chapter Nine?",
+    "text": "The chapter's title places quotation marks around 'Love'. Which interpretation best explains the effect of this choice?",
     "options": {
-      "A": "The Four Letters of 'Love'",
-      "B": "The Written Words",
-      "C": "The Verdict",
-      "D": "Gratitude"
+      "A": "It invites readers to examine what people mean by love rather than accept the word at face value.",
+      "B": "It suggests that love is merely a spelling exercise.",
+      "C": "It indicates that the chapter rejects every form of affection.",
+      "D": "It shows that the events are entirely imaginary."
     },
     "correctAnswer": "A",
     "examType": "jamb",
@@ -23,34 +23,12 @@
   },
   {
     "id": "w2w-c9-002",
-    "text": "Where were Ade, Mrs Bunmi and Mr Nagoma going on their special trip?",
+    "text": "The group’s visit to the prison is most significant because it demonstrates that",
     "options": {
-      "A": "To a university",
-      "B": "To a hospital",
-      "C": "To a prison",
-      "D": "To a supermarket"
-    },
-    "correctAnswer": "C",
-    "examType": "jamb",
-    "subject": "english-language",
-    "year": 2027,
-    "educationLevel": "senior_secondary",
-    "topic": "Wounds to Wings - Chapter Nine: The Four Letters of 'Love'",
-    "chapter": 9,
-    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Nine: The Four Letters of 'Love'",
-    "provenance": {
-      "reviewStatus": "reviewed",
-      "sourceType": "book"
-    }
-  },
-  {
-    "id": "w2w-c9-003",
-    "text": "What was the purpose of their prison visit?",
-    "options": {
-      "A": "To interview prisoners for a job",
-      "B": "To extend love and care to prisoners",
-      "C": "To deliver court documents",
-      "D": "To inspect the prison buildings"
+      "A": "kindness should be reserved for people whose innocence has been established.",
+      "B": "people in difficult circumstances should be treated as human beings worthy of care.",
+      "C": "prison visits are mainly opportunities to gain public recognition.",
+      "D": "helping others requires them to repay the giver."
     },
     "correctAnswer": "B",
     "examType": "jamb",
@@ -66,13 +44,35 @@
     }
   },
   {
-    "id": "w2w-c9-004",
-    "text": "What recent achievement was still being celebrated by the group?",
+    "id": "w2w-c9-003",
+    "text": "Which action would best express the principle behind Mrs Bunmi’s outreach to prisoners?",
     "options": {
-      "A": "The opening of a new school",
-      "B": "Ade's graduation from secondary school",
-      "C": "Mrs Bunmi's promotion",
-      "D": "The completion of a hospital for people with visual impairments"
+      "A": "Offering help only when cameras are present.",
+      "B": "Demanding that recipients explain their past before receiving basic kindness.",
+      "C": "Providing practical support without making recipients feel indebted.",
+      "D": "Giving assistance only to people with influential relatives."
+    },
+    "correctAnswer": "C",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Nine: The Four Letters of 'Love'",
+    "chapter": 9,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Nine: The Four Letters of 'Love'",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c9-004",
+    "text": "The hospital’s purpose for people with visual impairments most clearly connects to Ade’s",
+    "options": {
+      "A": "interest in becoming a hotel manager.",
+      "B": "wish to avoid further education.",
+      "C": "desire to become wealthy without serving others.",
+      "D": "long-standing ambition to work in eye care and improve lives."
     },
     "correctAnswer": "D",
     "examType": "jamb",
@@ -89,12 +89,12 @@
   },
   {
     "id": "w2w-c9-005",
-    "text": "What was the mission of the newly completed hospital?",
+    "text": "The hospital is presented as a 'beacon of hope'. In this context, the phrase suggests that it",
     "options": {
-      "A": "To serve as a beacon of hope for people with visual impairments",
-      "B": "To provide accommodation for prisoners",
-      "C": "To train hotel workers",
-      "D": "To support only wealthy patients"
+      "A": "offers a route towards better care and greater possibility for people facing visual challenges.",
+      "B": "guarantees that every patient will recover completely.",
+      "C": "exists mainly to display the founders’ wealth.",
+      "D": "replaces the need for all other health services."
     },
     "correctAnswer": "A",
     "examType": "jamb",
@@ -118,72 +118,6 @@
       "C": "the thought and sincerity behind the act, not simply its monetary value.",
       "D": "the public attention the giver receives after presenting it."
     },
-    "correctAnswer": "D",
-    "examType": "jamb",
-    "subject": "english-language",
-    "year": 2027,
-    "educationLevel": "senior_secondary",
-    "topic": "Wounds to Wings - Chapter Nine: The Four Letters of 'Love'",
-    "chapter": 9,
-    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Nine: The Four Letters of 'Love'",
-    "provenance": {
-      "reviewStatus": "reviewed",
-      "sourceType": "book"
-    }
-  },
-  {
-    "id": "w2w-c9-007",
-    "text": "What did Mrs Bunmi say reaching out to someone could make them feel?",
-    "options": {
-      "A": "That they owed a debt",
-      "B": "That they had not been forgotten",
-      "C": "That they were being judged",
-      "D": "That they had to give something back"
-    },
-    "correctAnswer": "B",
-    "examType": "jamb",
-    "subject": "english-language",
-    "year": 2027,
-    "educationLevel": "senior_secondary",
-    "topic": "Wounds to Wings - Chapter Nine: The Four Letters of 'Love'",
-    "chapter": 9,
-    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Nine: The Four Letters of 'Love'",
-    "provenance": {
-      "reviewStatus": "reviewed",
-      "sourceType": "book"
-    }
-  },
-  {
-    "id": "w2w-c9-008",
-    "text": "What picture did Mrs Bunmi take down from above the television console?",
-    "options": {
-      "A": "A family portrait from childhood",
-      "B": "A photograph of the hospital",
-      "C": "A picture of Mr Nagoma at work",
-      "D": "A photograph taken with Ade at his university graduation"
-    },
-    "correctAnswer": "D",
-    "examType": "jamb",
-    "subject": "english-language",
-    "year": 2027,
-    "educationLevel": "senior_secondary",
-    "topic": "Wounds to Wings - Chapter Nine: The Four Letters of 'Love'",
-    "chapter": 9,
-    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Nine: The Four Letters of 'Love'",
-    "provenance": {
-      "reviewStatus": "reviewed",
-      "sourceType": "book"
-    }
-  },
-  {
-    "id": "w2w-c9-009",
-    "text": "What does Mrs Bunmi's description of life's beauty suggest should give life meaning?",
-    "options": {
-      "A": "the amount of wealth a person accumulates.",
-      "B": "the number of places a person visits.",
-      "C": "living with a sense of fulfilment and purpose.",
-      "D": "receiving approval from a large audience."
-    },
     "correctAnswer": "C",
     "examType": "jamb",
     "subject": "english-language",
@@ -198,13 +132,35 @@
     }
   },
   {
-    "id": "w2w-c9-010",
-    "text": "How old was Mr Nagoma described as being?",
+    "id": "w2w-c9-007",
+    "text": "Why might being remembered matter especially to people receiving support in prison?",
     "options": {
-      "A": "About 50 years old",
-      "B": "About 40 years old",
-      "C": "About 60 years old",
-      "D": "About 35 years old"
+      "A": "It proves that their legal cases will be dismissed.",
+      "B": "It assures them that they will never face consequences.",
+      "C": "It guarantees that their families will visit.",
+      "D": "It can reduce feelings of isolation and affirm their human worth."
+    },
+    "correctAnswer": "D",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Nine: The Four Letters of 'Love'",
+    "chapter": 9,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Nine: The Four Letters of 'Love'",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c9-008",
+    "text": "Mrs Bunmi’s display of the photograph with Ade at his university graduation chiefly serves to",
+    "options": {
+      "A": "show that she values his progress and the relationship they have built.",
+      "B": "prove that she dislikes her own family.",
+      "C": "remind Ade that he owes her money.",
+      "D": "suggest that academic success is the only measure of character."
     },
     "correctAnswer": "A",
     "examType": "jamb",
@@ -220,13 +176,57 @@
     }
   },
   {
-    "id": "w2w-c9-011",
-    "text": "What excuse did Mr Nagoma sometimes give for not driving?",
+    "id": "w2w-c9-009",
+    "text": "Mrs Bunmi's reflections on life's beauty suggest that fulfilment is more closely linked to",
     "options": {
-      "A": "He disliked travelling",
-      "B": "He wanted someone else to pay for fuel",
-      "C": "He was afraid of traffic",
-      "D": "He said stopping driving would make his muscles relax and reveal his age"
+      "A": "being admired by as many people as possible.",
+      "B": "living with purpose and finding meaning in one's contribution.",
+      "C": "collecting expensive possessions.",
+      "D": "avoiding responsibilities to other people."
+    },
+    "correctAnswer": "B",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Nine: The Four Letters of 'Love'",
+    "chapter": 9,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Nine: The Four Letters of 'Love'",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c9-010",
+    "text": "Why is Mr Nagoma's age mentioned during the journey?",
+    "options": {
+      "A": "To establish that he is too old to work.",
+      "B": "To suggest that he has forgotten how to drive.",
+      "C": "To add personal detail and humour to the conversation about his experience and driving.",
+      "D": "To explain why he must retire immediately."
+    },
+    "correctAnswer": "C",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Nine: The Four Letters of 'Love'",
+    "chapter": 9,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Nine: The Four Letters of 'Love'",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c9-011",
+    "text": "Mr Nagoma's humorous excuse for sometimes not driving mainly reveals his",
+    "options": {
+      "A": "resentment towards Mrs Bunmi.",
+      "B": "fear of travelling outside the city.",
+      "C": "belief that age should prevent people from working.",
+      "D": "playful way of talking about ageing while remaining active."
     },
     "correctAnswer": "D",
     "examType": "jamb",
@@ -243,56 +243,12 @@
   },
   {
     "id": "w2w-c9-012",
-    "text": "Mrs Bunmi's question about when Ade plans to marry introduces a discussion about",
+    "text": "The discussion prompted by Mrs Bunmi's question about Ade's future marriage centres on",
     "options": {
-      "A": "the importance of preparing one's character and values before making a lifelong commitment.",
-      "B": "the need to marry as soon as one's education is complete.",
+      "A": "preparing one's character and values before making a lifelong commitment.",
+      "B": "marrying immediately after completing one's education.",
       "C": "the idea that financial success alone guarantees a stable marriage.",
-      "D": "the belief that personal growth should stop once a partner is found."
-    },
-    "correctAnswer": "B",
-    "examType": "jamb",
-    "subject": "english-language",
-    "year": 2027,
-    "educationLevel": "senior_secondary",
-    "topic": "Wounds to Wings - Chapter Nine: The Four Letters of 'Love'",
-    "chapter": 9,
-    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Nine: The Four Letters of 'Love'",
-    "provenance": {
-      "reviewStatus": "reviewed",
-      "sourceType": "book"
-    }
-  },
-  {
-    "id": "w2w-c9-013",
-    "text": "Why did Ade find it easy to pretend not to hear Mrs Bunmi's question?",
-    "options": {
-      "A": "He was asleep",
-      "B": "He was outside the car",
-      "C": "He could not see her face because she sat behind him",
-      "D": "The car radio was too loud"
-    },
-    "correctAnswer": "C",
-    "examType": "jamb",
-    "subject": "english-language",
-    "year": 2027,
-    "educationLevel": "senior_secondary",
-    "topic": "Wounds to Wings - Chapter Nine: The Four Letters of 'Love'",
-    "chapter": 9,
-    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Nine: The Four Letters of 'Love'",
-    "provenance": {
-      "reviewStatus": "reviewed",
-      "sourceType": "book"
-    }
-  },
-  {
-    "id": "w2w-c9-014",
-    "text": "What topic did Mrs Bunmi and Mr Nagoma discuss with Ade?",
-    "options": {
-      "A": "Preparing for marriage while single",
-      "B": "Starting a hotel business",
-      "C": "Choosing a university course",
-      "D": "Managing prison facilities"
+      "D": "ending personal development once a partner is found."
     },
     "correctAnswer": "A",
     "examType": "jamb",
@@ -308,13 +264,57 @@
     }
   },
   {
-    "id": "w2w-c9-015",
-    "text": "What does the advice to use singlehood wisely suggest people should do before marriage?",
+    "id": "w2w-c9-013",
+    "text": "Why does Ade find it easy to pretend not to hear Mrs Bunmi's question?",
     "options": {
-      "A": "avoiding relationships until every uncertainty has disappeared.",
-      "B": "choosing a partner mainly for financial security.",
-      "C": "waiting for another person to define one's values.",
-      "D": "using the single years to develop the qualities needed for the future home one hopes to build."
+      "A": "He is distracted by a phone call.",
+      "B": "He cannot see her face because she is seated behind him.",
+      "C": "He has already left the vehicle.",
+      "D": "The noise of the engine makes every word inaudible."
+    },
+    "correctAnswer": "B",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Nine: The Four Letters of 'Love'",
+    "chapter": 9,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Nine: The Four Letters of 'Love'",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c9-014",
+    "text": "The advice about preparing for marriage while single places emphasis on",
+    "options": {
+      "A": "finding a partner before deciding what values matter.",
+      "B": "avoiding all friendships with people of the opposite sex.",
+      "C": "developing personal qualities and sound judgement before making a commitment.",
+      "D": "expecting a future spouse to correct every personal weakness."
+    },
+    "correctAnswer": "C",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Nine: The Four Letters of 'Love'",
+    "chapter": 9,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Nine: The Four Letters of 'Love'",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c9-015",
+    "text": "What is the strongest implication of advising people to use their single years wisely?",
+    "options": {
+      "A": "They should treat the period as wasted time until marriage.",
+      "B": "They should focus only on earning money.",
+      "C": "They should avoid learning about relationships.",
+      "D": "They can use the time for personal growth and preparation for the responsibilities they may later choose."
     },
     "correctAnswer": "D",
     "examType": "jamb",
@@ -333,10 +333,10 @@
     "id": "w2w-c9-016",
     "text": "Why does the chapter present learning about marriage as useful preparation?",
     "options": {
-      "A": "how to select wisely and prepare to live with another person's imperfections.",
-      "B": "how to prevent a partner from ever making mistakes.",
-      "C": "how to avoid communicating during disagreements.",
-      "D": "how to make attraction the only basis for a lasting relationship."
+      "A": "It can help a person choose thoughtfully and understand that a partner will have imperfections.",
+      "B": "It teaches a person how to prevent a partner from ever making mistakes.",
+      "C": "It removes the need for honest communication.",
+      "D": "It makes physical attraction the only reliable basis for commitment."
     },
     "correctAnswer": "A",
     "examType": "jamb",
@@ -353,12 +353,34 @@
   },
   {
     "id": "w2w-c9-017",
-    "text": "What idea is conveyed by the speaker's statement that he 'married himself and gave birth to himself'?",
+    "text": "The speaker's claim that he 'married himself and gave birth to himself' is best understood as",
     "options": {
-      "A": "he believed a person should choose a partner without reflecting on personal character.",
-      "B": "he meant that he had no interest in having a family.",
-      "C": "he examined the qualities he hoped to see in his children and sought to develop those qualities in himself and his future partner.",
-      "D": "he believed that children should determine every decision in a marriage."
+      "A": "a literal account of raising a child alone.",
+      "B": "a metaphor for developing in himself the qualities he hoped to find in his future family.",
+      "C": "a rejection of personal responsibility in relationships.",
+      "D": "a claim that children should control their parents."
+    },
+    "correctAnswer": "B",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Nine: The Four Letters of 'Love'",
+    "chapter": 9,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Nine: The Four Letters of 'Love'",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c9-018",
+    "text": "After listing the qualities he hoped to find in a wife, what did the speaker do?",
+    "options": {
+      "A": "He asked strangers to select a partner for him.",
+      "B": "He abandoned the list as unrealistic.",
+      "C": "He began cultivating those qualities in himself.",
+      "D": "He assumed that good character would develop automatically after marriage."
     },
     "correctAnswer": "C",
     "examType": "jamb",
@@ -374,35 +396,13 @@
     }
   },
   {
-    "id": "w2w-c9-018",
-    "text": "What did the speaker do after writing down the qualities he wanted in a wife?",
-    "options": {
-      "A": "He began practising those qualities himself",
-      "B": "He immediately got married",
-      "C": "He asked his friends to choose a wife",
-      "D": "He stopped thinking about marriage"
-    },
-    "correctAnswer": "A",
-    "examType": "jamb",
-    "subject": "english-language",
-    "year": 2027,
-    "educationLevel": "senior_secondary",
-    "topic": "Wounds to Wings - Chapter Nine: The Four Letters of 'Love'",
-    "chapter": 9,
-    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Nine: The Four Letters of 'Love'",
-    "provenance": {
-      "reviewStatus": "reviewed",
-      "sourceType": "book"
-    }
-  },
-  {
     "id": "w2w-c9-019",
-    "text": "In the orange-and-apple analogy, what did the water represent?",
+    "text": "In the orange-and-apple analogy, the water represents",
     "options": {
-      "A": "Physical beauty",
-      "B": "Money",
-      "C": "Marriage ceremonies",
-      "D": "Love"
+      "A": "physical appearance.",
+      "B": "wealth and social status.",
+      "C": "the wedding ceremony.",
+      "D": "love as an essential element in a relationship."
     },
     "correctAnswer": "D",
     "examType": "jamb",
@@ -419,14 +419,14 @@
   },
   {
     "id": "w2w-c9-020",
-    "text": "What did the fruit represent in the orange-and-apple analogy?",
+    "text": "In the same analogy, what do the fruits represent?",
     "options": {
-      "A": "Romantic feelings",
-      "B": "Other essential qualities in a marriage partner",
-      "C": "A person's family background",
-      "D": "The length of a relationship"
+      "A": "Other important qualities needed in a marriage partner, beyond love alone.",
+      "B": "The number of years a couple has known each other.",
+      "C": "The couple's financial possessions.",
+      "D": "The opinions of their neighbours."
     },
-    "correctAnswer": "B",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -441,12 +441,12 @@
   },
   {
     "id": "w2w-c9-021",
-    "text": "What mistaken approach to choosing a life partner does the neighbours analogy warn against?",
+    "text": "The neighbours analogy warns against choosing a life partner merely because",
     "options": {
-      "A": "that neighbours should never be trusted.",
-      "B": "that affection alone does not establish whether two people are compatible for marriage.",
-      "C": "that people should marry someone from the same neighbourhood.",
-      "D": "that marriage should be based mainly on convenience."
+      "A": "the person lives nearby.",
+      "B": "familiarity or convenience is mistaken for genuine compatibility.",
+      "C": "the person's family is well known.",
+      "D": "other people approve of the relationship."
     },
     "correctAnswer": "B",
     "examType": "jamb",
@@ -463,12 +463,12 @@
   },
   {
     "id": "w2w-c9-022",
-    "text": "What did Ade confess about his secondary-school years?",
+    "text": "What does Ade reveal about his secondary-school experience?",
     "options": {
-      "A": "He had left school without taking exams",
-      "B": "He had worked at a supermarket",
-      "C": "He had once had a girlfriend because of his friends' influence",
-      "D": "He had wanted to become a hotel manager"
+      "A": "He had planned to become a prison officer.",
+      "B": "He had never interacted with his classmates.",
+      "C": "He had once had a girlfriend under the influence of his friends.",
+      "D": "He had been the head of the school debating society."
     },
     "correctAnswer": "C",
     "examType": "jamb",
@@ -485,34 +485,12 @@
   },
   {
     "id": "w2w-c9-023",
-    "text": "Mrs Bunmi's reference to the formative phase is relevant to Ade's reflection because it highlights how",
+    "text": "Mrs Bunmi's reference to the formative phase is relevant because it highlights how",
     "options": {
-      "A": "young people's values and decisions can be strongly shaped by the influences around them.",
-      "B": "young people are unable to make thoughtful decisions for themselves.",
-      "C": "peer influence has no effect once a person enters secondary school.",
-      "D": "early experiences permanently determine every later choice."
-    },
-    "correctAnswer": "A",
-    "examType": "jamb",
-    "subject": "english-language",
-    "year": 2027,
-    "educationLevel": "senior_secondary",
-    "topic": "Wounds to Wings - Chapter Nine: The Four Letters of 'Love'",
-    "chapter": 9,
-    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Nine: The Four Letters of 'Love'",
-    "provenance": {
-      "reviewStatus": "reviewed",
-      "sourceType": "book"
-    }
-  },
-  {
-    "id": "w2w-c9-024",
-    "text": "What does Ade's reflection suggest about the possible effect of facing temptation and challenges?",
-    "options": {
-      "A": "challenges should be avoided because they always damage character.",
-      "B": "temptation affects only people who lack ambition.",
-      "C": "people should depend on other people to make every difficult choice.",
-      "D": "difficult experiences can strengthen a person's character when faced with wise choices."
+      "A": "early choices permanently determine every later decision.",
+      "B": "young people cannot think independently.",
+      "C": "peer influence disappears completely during adolescence.",
+      "D": "the people and ideas surrounding young people can shape their developing values and choices."
     },
     "correctAnswer": "D",
     "examType": "jamb",
@@ -528,15 +506,37 @@
     }
   },
   {
-    "id": "w2w-c9-025",
-    "text": "Who did Ade unexpectedly recognise among the street hawkers?",
+    "id": "w2w-c9-024",
+    "text": "Ade's reflection on temptation and difficult experiences most strongly suggests that",
     "options": {
-      "A": "Similoluwa (Simi)",
-      "B": "Amaka",
+      "A": "challenges can become opportunities for growth when a person responds with sound judgement.",
+      "B": "every hardship automatically makes a person wiser.",
+      "C": "ambition protects people from all temptation.",
+      "D": "difficult choices should always be left to someone else."
+    },
+    "correctAnswer": "A",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Nine: The Four Letters of 'Love'",
+    "chapter": 9,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Nine: The Four Letters of 'Love'",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c9-025",
+    "text": "Who does Ade unexpectedly recognise among the street hawkers?",
+    "options": {
+      "A": "Amaka",
+      "B": "Similoluwa (Simi)",
       "C": "Zani",
       "D": "Miss Clara"
     },
-    "correctAnswer": "A",
+    "correctAnswer": "B",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
