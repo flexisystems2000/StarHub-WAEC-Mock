@@ -3,12 +3,12 @@
     "id": "w2w-c10-001",
     "text": "What is the title of Chapter Ten?",
     "options": {
-      "A": "The Cost of Freedom",
-      "B": "Collision",
+      "A": "Collision",
+      "B": "The Cost of Freedom",
       "C": "The Written Words",
       "D": "The Four Letters of Love"
     },
-    "correctAnswer": "A",
+    "correctAnswer": "B",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -25,12 +25,12 @@
     "id": "w2w-c10-002",
     "text": "Where did Ade, Mrs Bunmi, Mr Nagoma and Simi go?",
     "options": {
-      "A": "A university",
-      "B": "A hospital",
-      "C": "A prison",
+      "A": "A prison",
+      "B": "A university",
+      "C": "A hospital",
       "D": "A police station"
     },
-    "correctAnswer": "C",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -47,12 +47,12 @@
     "id": "w2w-c10-003",
     "text": "Who guided the visitors through the prison?",
     "options": {
-      "A": "Officer Otche",
-      "B": "Officer Duke",
+      "A": "Officer Duke",
+      "B": "Officer Otche",
       "C": "Officer Nagoma",
       "D": "Officer Jimmy"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -70,11 +70,11 @@
     "text": "What did the visitors have to present at the entrance?",
     "options": {
       "A": "Their school certificates",
-      "B": "Their travel tickets",
-      "C": "Their medical reports",
-      "D": "Identification documents"
+      "B": "Identification documents",
+      "C": "Their travel tickets",
+      "D": "Their medical reports"
     },
-    "correctAnswer": "D",
+    "correctAnswer": "B",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -91,12 +91,12 @@
     "id": "w2w-c10-005",
     "text": "Why were the visitors asked not to take photographs or videos?",
     "options": {
-      "A": "Photography and video recording were not allowed",
-      "B": "The prison had no electricity",
-      "C": "The inmates requested privacy",
+      "A": "The prison had no electricity",
+      "B": "The inmates requested privacy",
+      "C": "Photography and video recording were not allowed",
       "D": "Their phones were out of service"
     },
-    "correctAnswer": "A",
+    "correctAnswer": "C",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -114,11 +114,11 @@
     "text": "Why did Officer Duke ask them to remove tins and cans from their gifts?",
     "options": {
       "A": "They were too heavy to carry",
-      "B": "They could spoil the food",
-      "C": "They could be used as weapons by inmates",
+      "B": "They could be used as weapons by inmates",
+      "C": "They could spoil the food",
       "D": "They were not permitted as gifts anywhere"
     },
-    "correctAnswer": "C",
+    "correctAnswer": "B",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -136,11 +136,11 @@
     "text": "How many inmates were initially housed in the first cell room?",
     "options": {
       "A": "Two",
-      "B": "Four",
-      "C": "Six",
+      "B": "Six",
+      "C": "Four",
       "D": "Eight"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "C",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -157,12 +157,12 @@
     "id": "w2w-c10-008",
     "text": "Which inmate was described as having a great sense of humour?",
     "options": {
-      "A": "Tope",
-      "B": "Jimmy",
-      "C": "Bayo",
-      "D": "Emeka"
+      "A": "Emeka",
+      "B": "Tope",
+      "C": "Jimmy",
+      "D": "Bayo"
     },
-    "correctAnswer": "D",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -203,10 +203,10 @@
     "options": {
       "A": "A New Beginning",
       "B": "Hope for Tomorrow",
-      "C": "Home Again",
-      "D": "Freedom Is Life"
+      "C": "Freedom Is Life",
+      "D": "Home Again"
     },
-    "correctAnswer": "C",
+    "correctAnswer": "D",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -224,11 +224,11 @@
     "text": "What had inspired Jimmy to create the drawing?",
     "options": {
       "A": "A prison competition",
-      "B": "A book he had read",
-      "C": "A visit from his family",
-      "D": "Thinking about leaving prison soon"
+      "B": "Thinking about leaving prison soon",
+      "C": "A book he had read",
+      "D": "A visit from his family"
     },
-    "correctAnswer": "D",
+    "correctAnswer": "B",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -246,11 +246,11 @@
     "text": "What offence had led to Jimmy's imprisonment?",
     "options": {
       "A": "Robbery",
-      "B": "Drug trafficking involving cocaine",
-      "C": "Fraud",
-      "D": "Assault"
+      "B": "Fraud",
+      "C": "Assault",
+      "D": "Drug trafficking involving cocaine"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "D",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -268,11 +268,11 @@
     "text": "How long was Jimmy sentenced to prison?",
     "options": {
       "A": "Five years",
-      "B": "Ten years",
-      "C": "Fifteen years",
+      "B": "Fifteen years",
+      "C": "Ten years",
       "D": "Twenty years"
     },
-    "correctAnswer": "C",
+    "correctAnswer": "B",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -289,12 +289,12 @@
     "id": "w2w-c10-014",
     "text": "What did Jimmy tell Ade he struggled with?",
     "options": {
-      "A": "Returning to cocaine use despite trying to change",
-      "B": "Learning to draw",
-      "C": "Finding a job in prison",
+      "A": "Learning to draw",
+      "B": "Finding a job in prison",
+      "C": "Returning to cocaine use despite trying to change",
       "D": "Communicating with his family"
     },
-    "correctAnswer": "A",
+    "correctAnswer": "C",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -311,12 +311,12 @@
     "id": "w2w-c10-015",
     "text": "Ade's advice about replacing a habit rather than merely fighting it is based on the idea that?",
     "options": {
-      "A": "Replace it with a positive habit",
-      "B": "Ignore it completely",
-      "C": "Change their environment only",
+      "A": "Ignore it completely",
+      "B": "Change their environment only",
+      "C": "Replace it with a positive habit",
       "D": "Wait for the habit to disappear"
     },
-    "correctAnswer": "A",
+    "correctAnswer": "C",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -334,11 +334,11 @@
     "text": "According to Ade, where are habits deeply seated?",
     "options": {
       "A": "In the hands",
-      "B": "In the mind and brain",
-      "C": "In the eyes",
-      "D": "In the muscles"
+      "B": "In the eyes",
+      "C": "In the muscles",
+      "D": "In the mind and brain"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "D",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -355,12 +355,12 @@
     "id": "w2w-c10-017",
     "text": "The discussion of repeated negative words suggests that self-talk can?",
     "options": {
-      "A": "Make a person forget the past",
-      "B": "Register in the subconscious and reinforce unwanted impulses",
+      "A": "Register in the subconscious and reinforce unwanted impulses",
+      "B": "Make a person forget the past",
       "C": "Automatically remove a habit",
       "D": "Prevent a person from learning"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -377,12 +377,12 @@
     "id": "w2w-c10-018",
     "text": "What positive activity did Ade suggest Jimmy could use to build a new habit?",
     "options": {
-      "A": "Regular exercise",
-      "B": "Watching television",
+      "A": "Watching television",
+      "B": "Regular exercise",
       "C": "Sleeping throughout the day",
       "D": "Avoiding all conversation"
     },
-    "correctAnswer": "A",
+    "correctAnswer": "B",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -421,12 +421,12 @@
     "id": "w2w-c10-020",
     "text": "Ade's recommendation to connect with people who have changed successfully highlights the value of?",
     "options": {
-      "A": "Connect with people who had achieved a similar goal",
-      "B": "Avoid meeting anyone",
-      "C": "Stop all physical activity",
-      "D": "Depend only on willpower"
+      "A": "Avoid meeting anyone",
+      "B": "Stop all physical activity",
+      "C": "Depend only on willpower",
+      "D": "Connect with people who had achieved a similar goal"
     },
-    "correctAnswer": "A",
+    "correctAnswer": "D",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -465,12 +465,12 @@
     "id": "w2w-c10-022",
     "text": "Ade's reflection on dreams and talents behind prison bars broadens the meaning of freedom to include?",
     "options": {
-      "A": "Only material possessions",
-      "B": "Dreams and talents yet to be expressed",
+      "A": "Dreams and talents yet to be expressed",
+      "B": "Only material possessions",
       "C": "Opportunities to travel abroad",
       "D": "Places to build houses"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -489,10 +489,10 @@
     "options": {
       "A": "A saying by Steve Jobs",
       "B": "A Yoruba proverb",
-      "C": "A statement by Mahatma Gandhi about freedom",
-      "D": "A line from Jimmy's drawing"
+      "C": "A line from Jimmy's drawing",
+      "D": "A statement by Mahatma Gandhi about freedom"
     },
-    "correctAnswer": "C",
+    "correctAnswer": "D",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -510,11 +510,11 @@
     "text": "Why was the last prison wing treated differently during the visit?",
     "options": {
       "A": "It was the prison library",
-      "B": "It was a special holding centre for high-risk profiles",
-      "C": "It was where visitors ate",
+      "B": "It was where visitors ate",
+      "C": "It was a special holding centre for high-risk profiles",
       "D": "It was reserved for prison officers"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "C",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -533,10 +533,10 @@
     "options": {
       "A": "Jimmy",
       "B": "Emeka",
-      "C": "Jerry",
-      "D": "Officer Duke"
+      "C": "Officer Duke",
+      "D": "Jerry"
     },
-    "correctAnswer": "C",
+    "correctAnswer": "D",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
