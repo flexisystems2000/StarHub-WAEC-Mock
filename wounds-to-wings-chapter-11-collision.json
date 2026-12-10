@@ -111,14 +111,14 @@
   },
   {
     "id": "w2w-c11-006",
-    "text": "Why had the family been unable to pay for a second surgery earlier?",
+    "text": "The family's financial difficulty explains why treatment had been delayed, showing how?",
     "options": {
       "A": "They had moved abroad",
-      "B": "They had lost their home",
-      "C": "They were financially drained and burdened by debt",
+      "B": "They were financially drained and burdened by debt",
+      "C": "They had lost their home",
       "D": "They had refused medical care"
     },
-    "correctAnswer": "C",
+    "correctAnswer": "B",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -133,14 +133,14 @@
   },
   {
     "id": "w2w-c11-007",
-    "text": "What had happened to Mrs Deji's drink business?",
+    "text": "The collapse of Mrs Deji's business adds to the family's crisis by illustrating?",
     "options": {
       "A": "It had expanded internationally",
-      "B": "Its management had duped her, leaving her bankrupt",
-      "C": "It had been sold to Ade",
+      "B": "It had been sold to Ade",
+      "C": "Its management had duped her, leaving her bankrupt",
       "D": "It had become a hospital supplier"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "C",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -243,14 +243,14 @@
   },
   {
     "id": "w2w-c11-012",
-    "text": "What did Ade tell Simi about her mother's prospects?",
+    "text": "Ade's response to Simi about her mother's prospects is significant because it offers?",
     "options": {
-      "A": "He believed there was a possibility of helping her see again",
-      "B": "Nothing could ever be attempted",
-      "C": "She should stop hoping",
-      "D": "The surgery had already failed"
+      "A": "Nothing could ever be attempted",
+      "B": "She should stop hoping",
+      "C": "The surgery had already failed",
+      "D": "He believed there was a possibility of helping her see again"
     },
-    "correctAnswer": "A",
+    "correctAnswer": "D",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -375,14 +375,14 @@
   },
   {
     "id": "w2w-c11-018",
-    "text": "How did the operation turn out?",
+    "text": "The successful completion of the operation demonstrates the importance of?",
     "options": {
-      "A": "It was cancelled before it began",
-      "B": "The team completed it successfully and prevented complications",
+      "A": "The team completed it successfully and prevented complications",
+      "B": "It was cancelled before it began",
       "C": "The patient was sent home immediately",
       "D": "The team decided not to proceed"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -397,14 +397,14 @@
   },
   {
     "id": "w2w-c11-019",
-    "text": "What was Mrs Deji's condition shortly after the operation?",
+    "text": "The absence of immediate light perception after surgery suggests that?",
     "options": {
       "A": "She immediately regained perfect vision",
-      "B": "She refused to speak to anyone",
-      "C": "She was recovering from anaesthesia, but there was initially no evidence of light perception",
+      "B": "She was recovering from anaesthesia, but there was initially no evidence of light perception",
+      "C": "She refused to speak to anyone",
       "D": "She left the hospital without observation"
     },
-    "correctAnswer": "C",
+    "correctAnswer": "B",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -507,14 +507,14 @@
   },
   {
     "id": "w2w-c11-024",
-    "text": "What did Mrs Deji say when she recognised Ade?",
+    "text": "Mrs Deji's apology when she recognises Ade indicates that?",
     "options": {
-      "A": "She apologised for the pain she had caused him",
-      "B": "She asked him to leave",
-      "C": "She blamed Simi",
+      "A": "She asked him to leave",
+      "B": "She blamed Simi",
+      "C": "She apologised for the pain she had caused him",
       "D": "She demanded money"
     },
-    "correctAnswer": "A",
+    "correctAnswer": "C",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
