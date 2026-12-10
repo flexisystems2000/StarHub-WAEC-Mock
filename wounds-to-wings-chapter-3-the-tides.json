@@ -177,7 +177,7 @@
   },
   {
     "id": "w2w-c3-009",
-    "text": "Why did Ade approach Uncle Deji with the idea of learning a skill or working?",
+    "text": "Ade's decision to approach Uncle Deji rather than remain idle suggests that he values?",
     "options": {
       "A": "He felt uncomfortable staying at home without doing anything productive",
       "B": "He wanted to leave the country immediately",
@@ -243,14 +243,14 @@
   },
   {
     "id": "w2w-c3-012",
-    "text": "Why did Ade prefer learning a skill to simply working for money?",
+    "text": "Ade's preference for learning a skill reflects his belief that practical competence can?",
     "options": {
       "A": "He wanted to avoid meeting people",
-      "B": "He thought working was against his values",
-      "C": "He did not want to earn money",
-      "D": "He believed a skill could help him become independent and harder to replace"
+      "B": "He believed a skill could help him become independent and harder to replace",
+      "C": "He thought working was against his values",
+      "D": "He did not want to earn money"
     },
-    "correctAnswer": "D",
+    "correctAnswer": "B",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -353,14 +353,14 @@
   },
   {
     "id": "w2w-c3-017",
-    "text": "What did Ade appreciate about Mr Gideon's approach to teaching?",
+    "text": "Mr Gideon's response to learners' questions created an environment in which?",
     "options": {
-      "A": "He was open to learners and rarely ignored their questions",
-      "B": "He allowed only advanced learners to ask questions",
-      "C": "He focused only on theory",
+      "A": "He allowed only advanced learners to ask questions",
+      "B": "He focused only on theory",
+      "C": "He was open to learners and rarely ignored their questions",
       "D": "He discouraged learners from practising"
     },
-    "correctAnswer": "A",
+    "correctAnswer": "C",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -463,14 +463,14 @@
   },
   {
     "id": "w2w-c3-022",
-    "text": "What did Mr Gideon's tightly knitted basket illustration mean?",
+    "text": "The basket illustration warns that knowledge has limited value when a learner cannot?",
     "options": {
       "A": "Ade should stop asking questions",
-      "B": "Knowledge would be wasted without a way to practise and apply it",
-      "C": "Ade should change his career",
-      "D": "Training was less important than earning money"
+      "B": "Ade should change his career",
+      "C": "Training was less important than earning money",
+      "D": "Knowledge would be wasted without a way to practise and apply it"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "D",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -485,14 +485,14 @@
   },
   {
     "id": "w2w-c3-023",
-    "text": "Why did Ade ask to pause his training for two months?",
+    "text": "Ade's decision to pause training temporarily was mainly an attempt to?",
     "options": {
-      "A": "He wanted to travel with Uncle Deji",
-      "B": "He had received admission to university",
-      "C": "He wanted to hustle and save towards buying a laptop",
+      "A": "He wanted to hustle and save towards buying a laptop",
+      "B": "He wanted to travel with Uncle Deji",
+      "C": "He had received admission to university",
       "D": "Mr Gideon had closed the training centre"
     },
-    "correctAnswer": "C",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -661,14 +661,14 @@
   },
   {
     "id": "w2w-c3-031",
-    "text": "What did Simi do to keep Ade connected to his dream of studying medicine?",
+    "text": "Simi's weekly gift of a medical book is best interpreted as an effort to?",
     "options": {
       "A": "She paid for a university course",
-      "B": "She bought him a laptop",
-      "C": "She brought him a medical book every Friday",
+      "B": "She brought him a medical book every Friday",
+      "C": "She bought him a laptop",
       "D": "She arranged for him to work in a hospital"
     },
-    "correctAnswer": "C",
+    "correctAnswer": "B",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
