@@ -4,11 +4,11 @@
     "text": "What is the title of Chapter Seven?",
     "options": {
       "A": "The Written Words",
-      "B": "The Verdict",
-      "C": "Gratitude",
+      "B": "Gratitude",
+      "C": "The Verdict",
       "D": "The Tides"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "C",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
