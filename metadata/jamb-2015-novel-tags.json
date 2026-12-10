@@ -1,0 +1,45 @@
+{
+  "exam": "jamb",
+  "subject": "english-language",
+  "year": 2015,
+  "novelTitle": "The Last Days at Forcados High School",
+  "topic": "the-last-days-at-forcados-high-school",
+  "subtopic": "jamb-prescribed-novel",
+  "tags": [
+    "english-language",
+    "jamb",
+    "jamb-novel",
+    "the-last-days-at-forcados-high-school"
+  ],
+  "records": [
+    {
+      "id": "34fc24df-62ad-45b4-9f03-2fc61a580668",
+      "questionNumber": 1
+    },
+    {
+      "id": "d2037ea5-eff6-4890-8b1c-50e7206107b9",
+      "questionNumber": 3
+    },
+    {
+      "id": "c90868c4-2135-4271-a5da-696c805bb6ec",
+      "questionNumber": 4
+    },
+    {
+      "id": "92584d8d-47eb-4075-b5db-ce047d78a0af",
+      "questionNumber": 6
+    },
+    {
+      "id": "0ba1a85b-00d4-4936-ba98-c5808d9bd990",
+      "questionNumber": 8
+    },
+    {
+      "id": "19928115-a1b7-44d3-a98e-b0bbc2124e3e",
+      "questionNumber": 13
+    },
+    {
+      "id": "e64e29c3-e859-4b93-a7d4-56f7902cc219",
+      "questionNumber": 16
+    }
+  ],
+  "note": "Metadata overlay for verified 2015 JAMB English novel records. Merge these fields into each matching question's metadata object at load time."
+}
