@@ -3,12 +3,12 @@
     "id": "w2w-c1-001",
     "text": "Where were Ade, his father and Uncle Deji travelling when the emergency occurred?",
     "options": {
-      "A": "To the zoo",
-      "B": "To a football match",
-      "C": "To the airport",
-      "D": "To a family wedding"
+      "A": "To a football match",
+      "B": "To the airport",
+      "C": "To a family wedding",
+      "D": "To the zoo"
     },
-    "correctAnswer": "A",
+    "correctAnswer": "D",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -25,12 +25,12 @@
     "id": "w2w-c1-002",
     "text": "What had the trip been intended to celebrate?",
     "options": {
-      "A": "Ade's excellent WAEC results",
-      "B": "His father's birthday",
-      "C": "Uncle Deji's promotion",
+      "A": "His father's birthday",
+      "B": "Uncle Deji's promotion",
+      "C": "Ade's excellent WAEC results",
       "D": "Jerry's talent-hunt success"
     },
-    "correctAnswer": "A",
+    "correctAnswer": "C",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -47,12 +47,12 @@
     "id": "w2w-c1-003",
     "text": "The contrast between Ade's excellent examination results and the emergency during the trip mainly highlights that",
     "options": {
-      "A": "academic success is less important than travelling",
-      "B": "achievement does not protect people from unexpected difficulties",
+      "A": "achievement does not protect people from unexpected difficulties",
+      "B": "academic success is less important than travelling",
       "C": "family celebrations usually end in disappointment",
       "D": "good results guarantee a trouble-free future"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -69,12 +69,12 @@
     "id": "w2w-c1-004",
     "text": "What happened to Ade's father while he was driving?",
     "options": {
-      "A": "He suffered a seizure",
-      "B": "He fainted from hunger",
-      "C": "He fell asleep",
-      "D": "He injured his hand"
+      "A": "He fainted from hunger",
+      "B": "He fell asleep",
+      "C": "He injured his hand",
+      "D": "He suffered a seizure"
     },
-    "correctAnswer": "A",
+    "correctAnswer": "D",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -91,12 +91,12 @@
     "id": "w2w-c1-005",
     "text": "Uncle Deji's response to the emergency chiefly shows that he",
     "options": {
-      "A": "was more concerned about reaching the zoo",
-      "B": "expected Ade to solve the problem",
-      "C": "acted quickly and took responsibility when help was needed",
+      "A": "acted quickly and took responsibility when help was needed",
+      "B": "was more concerned about reaching the zoo",
+      "C": "expected Ade to solve the problem",
       "D": "waited for the hospital to send an ambulance"
     },
-    "correctAnswer": "C",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -137,10 +137,10 @@
     "options": {
       "A": "anger that the trip had been cancelled",
       "B": "embarrassment about his examination results",
-      "C": "relief that he would be travelling alone",
-      "D": "fear and uncertainty about his father's condition"
+      "C": "fear and uncertainty about his father's condition",
+      "D": "relief that he would be travelling alone"
     },
-    "correctAnswer": "D",
+    "correctAnswer": "C",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -157,8 +157,8 @@
     "id": "w2w-c1-008",
     "text": "What did Ade's father appear unable to do when Ade looked at him on the stretcher?",
     "options": {
-      "B": "Speak",
       "A": "See",
+      "B": "Speak",
       "C": "Hear",
       "D": "Move his legs"
     },
@@ -179,8 +179,8 @@
     "id": "w2w-c1-009",
     "text": "What did Ade do while waiting outside the ward?",
     "options": {
-      "B": "Tried to remain hopeful and reassure himself that his father would survive",
       "A": "Went back home immediately",
+      "B": "Tried to remain hopeful and reassure himself that his father would survive",
       "C": "Blamed the nurses",
       "D": "Started planning another trip"
     },
@@ -202,11 +202,11 @@
     "text": "Jerry's worry about the talent hunt suggests that public support can sometimes",
     "options": {
       "A": "remove the need for personal preparation",
-      "B": "create pressure as well as encouragement",
-      "C": "make success completely predictable",
+      "B": "make success completely predictable",
+      "C": "create pressure as well as encouragement",
       "D": "prevent a person from enjoying an activity"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "C",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -223,12 +223,12 @@
     "id": "w2w-c1-011",
     "text": "Why did Jerry feel pressured about the competition?",
     "options": {
-      "B": "People had made sacrifices and expressed confidence in him",
       "A": "He had lost his competition form",
-      "C": "He did not know the venue",
-      "D": "His friends had withdrawn"
+      "B": "He did not know the venue",
+      "C": "His friends had withdrawn",
+      "D": "People had made sacrifices and expressed confidence in him"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "D",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -268,11 +268,11 @@
     "text": "Ade's advice about regret encourages a person to",
     "options": {
       "A": "replay past mistakes until every detail is remembered",
-      "B": "avoid making plans for the future",
-      "C": "hold other people responsible for earlier choices",
-      "D": "turn lessons from the past into useful action in the present"
+      "B": "turn lessons from the past into useful action in the present",
+      "C": "avoid making plans for the future",
+      "D": "hold other people responsible for earlier choices"
     },
-    "correctAnswer": "D",
+    "correctAnswer": "B",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -289,12 +289,12 @@
     "id": "w2w-c1-014",
     "text": "If a student fails an examination but studies differently and tries again, which idea from Ade's father does this demonstrate?",
     "options": {
-      "A": "Failure proves that the student has no potential",
-      "B": "Failure can become part of progress when it leads to learning and renewed effort",
+      "A": "Failure can become part of progress when it leads to learning and renewed effort",
+      "B": "Failure proves that the student has no potential",
       "C": "Success depends mainly on avoiding difficult tasks",
       "D": "A person should abandon a goal after one setback"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -311,9 +311,9 @@
     "id": "w2w-c1-015",
     "text": "According to Ade's father, how should true success be measured?",
     "options": {
-      "C": "By how much of one's potential is used",
       "A": "By how many people one defeats",
       "B": "By the amount of money earned alone",
+      "C": "By how much of one's potential is used",
       "D": "By how quickly one becomes famous"
     },
     "correctAnswer": "C",
@@ -335,10 +335,10 @@
     "options": {
       "A": "learning from people who have achieved success",
       "B": "developing skills through regular practice",
-      "C": "measuring one's potential by comparing oneself with other people",
-      "D": "choosing a goal that requires patience"
+      "C": "choosing a goal that requires patience",
+      "D": "measuring one's potential by comparing oneself with other people"
     },
-    "correctAnswer": "C",
+    "correctAnswer": "D",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -355,12 +355,12 @@
     "id": "w2w-c1-017",
     "text": "What did Ade's father recommend alongside determination?",
     "options": {
-      "C": "Discipline and consistent attention to details",
       "A": "Waiting for a major miracle",
-      "B": "Doing everything at the last minute",
+      "B": "Discipline and consistent attention to details",
+      "C": "Doing everything at the last minute",
       "D": "Working only when motivated"
     },
-    "correctAnswer": "C",
+    "correctAnswer": "B",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -379,10 +379,10 @@
     "options": {
       "A": "why physical strength is the only requirement for success",
       "B": "why deadlines should be ignored until the final day",
-      "C": "why people should refuse tasks that appear difficult",
-      "D": "why a large responsibility should be approached through steady, manageable effort"
+      "C": "why a large responsibility should be approached through steady, manageable effort",
+      "D": "why people should refuse tasks that appear difficult"
     },
-    "correctAnswer": "D",
+    "correctAnswer": "C",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -399,12 +399,12 @@
     "id": "w2w-c1-019",
     "text": "How did Ara approach the task?",
     "options": {
-      "C": "He moved one block each day",
-      "A": "He waited until the final day",
-      "B": "He tried to carry all ten blocks at once",
+      "A": "He moved one block each day",
+      "B": "He waited until the final day",
+      "C": "He tried to carry all ten blocks at once",
       "D": "He spent the first days training without working"
     },
-    "correctAnswer": "C",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -422,11 +422,11 @@
     "text": "What important difference separates Agbara's approach from Ara's?",
     "options": {
       "A": "Agbara planned carefully, while Ara acted without a plan",
-      "B": "Agbara postponed action, while Ara made consistent progress",
-      "C": "Agbara worked daily, while Ara avoided the task",
-      "D": "Agbara shared the work, while Ara refused assistance"
+      "B": "Agbara worked daily, while Ara avoided the task",
+      "C": "Agbara shared the work, while Ara refused assistance",
+      "D": "Agbara postponed action, while Ara made consistent progress"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "D",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -443,10 +443,10 @@
     "id": "w2w-c1-021",
     "text": "Why did Agbara fail to complete the task on time?",
     "options": {
-      "D": "His strength failed while he was trying to move the remaining blocks",
       "A": "The blocks were taken away",
       "B": "Ara refused to help him",
-      "C": "The consultant changed the destination"
+      "C": "The consultant changed the destination",
+      "D": "His strength failed while he was trying to move the remaining blocks"
     },
     "correctAnswer": "D",
     "examType": "jamb",
@@ -465,12 +465,12 @@
     "id": "w2w-c1-022",
     "text": "In the story of the blocks, treating each block as a manageable step would help someone to",
     "options": {
-      "A": "avoid responsibility until another person intervenes",
-      "B": "finish every task without planning",
-      "C": "make progress on a demanding goal without depending on a last-minute rush",
+      "A": "make progress on a demanding goal without depending on a last-minute rush",
+      "B": "avoid responsibility until another person intervenes",
+      "C": "finish every task without planning",
       "D": "replace effort with confidence alone"
     },
-    "correctAnswer": "C",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -487,12 +487,12 @@
     "id": "w2w-c1-023",
     "text": "What was the main lesson of the Ara and Agbara story?",
     "options": {
-      "D": "Consistent preparation and timely action are more reliable than last-minute effort",
       "A": "Physical strength is always more important than planning",
-      "B": "A person should wait for a better opportunity",
-      "C": "Large tasks should never be attempted"
+      "B": "Consistent preparation and timely action are more reliable than last-minute effort",
+      "C": "A person should wait for a better opportunity",
+      "D": "Large tasks should never be attempted"
     },
-    "correctAnswer": "D",
+    "correctAnswer": "B",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -509,12 +509,12 @@
     "id": "w2w-c1-024",
     "text": "What did Ade say about people who support and believe in us?",
     "options": {
-      "D": "Their sacrifices should motivate us to give our best",
       "A": "They should be discouraged from helping",
-      "B": "Their expectations should determine every decision",
-      "C": "They should be blamed if we fail"
+      "B": "Their sacrifices should motivate us to give our best",
+      "C": "Their expectations should determine every decision",
+      "D": "They should be blamed if we fail"
     },
-    "correctAnswer": "D",
+    "correctAnswer": "B",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
