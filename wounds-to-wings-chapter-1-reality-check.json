@@ -3,12 +3,12 @@
     "id": "w2w-c1-001",
     "text": "The journey to the zoo was interrupted by a medical emergency. What does this contrast most clearly show about the family's plans?",
     "options": {
-      "A": "A carefully planned celebration can be overtaken by an unexpected event requiring immediate attention.",
-      "B": "The family had chosen an unsuitable place to celebrate Ade's results.",
-      "C": "Ade's examination success had made the adults careless about travelling.",
+      "A": "The family had chosen an unsuitable place to celebrate Ade's results.",
+      "B": "Ade's examination success had made the adults careless about travelling.",
+      "C": "A carefully planned celebration can be overtaken by an unexpected event requiring immediate attention.",
       "D": "The emergency was part of the original plan for the day."
     },
-    "correctAnswer": "A",
+    "correctAnswer": "C",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -69,12 +69,12 @@
     "id": "w2w-c1-004",
     "text": "The father's sudden seizure changes the direction of the chapter because it forces the family to",
     "options": {
-      "A": "postpone the celebration and respond to an urgent health crisis.",
-      "B": "continue to the zoo while waiting for the symptoms to pass.",
+      "A": "continue to the zoo while waiting for the symptoms to pass.",
+      "B": "postpone the celebration and respond to an urgent health crisis.",
       "C": "ask Ade to take responsibility for the journey.",
       "D": "return home without seeking medical assistance."
     },
-    "correctAnswer": "A",
+    "correctAnswer": "B",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
