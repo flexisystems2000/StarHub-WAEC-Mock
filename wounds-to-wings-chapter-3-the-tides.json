@@ -1,12 +1,12 @@
 [
   {
     "id": "w2w-c3-001",
-    "text": "What greeting did Mrs Deji use when Ade arrived home?",
+    "text": "How does the chapter’s opening contrast with Ade’s emotional state?",
     "options": {
-      "A": "Ekabo, baba okomi",
-      "B": "E kaaro, omo mi",
-      "C": "Nno, nwa m",
-      "D": "Barka da zuwa"
+      "A": "The family’s welcome offers warmth, but it cannot remove his grief.",
+      "B": "Ade is relieved because he has forgotten his father’s death.",
+      "C": "The household treats him as a stranger and refuses him entry.",
+      "D": "Ade is excited because he has already resumed school."
     },
     "correctAnswer": "A",
     "examType": "jamb",
@@ -23,12 +23,12 @@
   },
   {
     "id": "w2w-c3-002",
-    "text": "Who welcomed Ade and collected his bag when he arrived?",
+    "text": "Why does Ade force a smile when Simi welcomes him?",
     "options": {
-      "A": "Amaka",
-      "B": "Simi",
-      "C": "Mrs Deji's secretary",
-      "D": "Margret"
+      "A": "He is angry that she collected his bag.",
+      "B": "He is still grieving and finds it difficult to respond naturally.",
+      "C": "He does not recognise Simi at all.",
+      "D": "He wants to hide that he has been accepted into university."
     },
     "correctAnswer": "B",
     "examType": "jamb",
@@ -45,12 +45,12 @@
   },
   {
     "id": "w2w-c3-003",
-    "text": "Where was David at the time Ade arrived?",
+    "text": "What does the contrast between Uncle Deji’s modest business and Mrs Deji’s greater earnings help explain?",
     "options": {
-      "A": "In secondary school",
-      "B": "Working in his father's shop",
-      "C": "At university after gaining admission",
-      "D": "Away for a graphics design course"
+      "A": "Why Ade is immediately given control of the household.",
+      "B": "Why David refuses to return from university.",
+      "C": "The financial tension that later shapes the couple’s disagreement about supporting Ade.",
+      "D": "Why Mrs Deji stops running her drinks business."
     },
     "correctAnswer": "C",
     "examType": "jamb",
@@ -67,12 +67,12 @@
   },
   {
     "id": "w2w-c3-004",
-    "text": "Why had Ade not seen Simi and David very often before moving in with them?",
+    "text": "Mrs Deji’s complaint that she carries most of the family’s expenses suggests that",
     "options": {
-      "A": "They lived outside Nigeria",
-      "B": "They attended different schools in another town",
-      "C": "They rarely visited his father",
-      "D": "His father mostly visited them when Ade was away"
+      "A": "the couple have no children of their own.",
+      "B": "Uncle Deji has refused to work at all.",
+      "C": "Ade is the only person receiving financial support.",
+      "D": "financial pressure and resentment already exist within the household."
     },
     "correctAnswer": "D",
     "examType": "jamb",
@@ -89,12 +89,12 @@
   },
   {
     "id": "w2w-c3-005",
-    "text": "What was Uncle Deji's business situation described as?",
+    "text": "What is most significant about Ade’s attempt to apply for an attendant’s job?",
     "options": {
-      "A": "He was a small-profile businessman who travelled for meetings",
-      "B": "He was a full-time university lecturer",
-      "C": "He owned a large chain of hospitals",
-      "D": "He worked as a legal officer"
+      "A": "He is seeking a productive way to use his time rather than remain idle.",
+      "B": "He has decided that education has no value.",
+      "C": "He intends to leave the household without informing anyone.",
+      "D": "He believes the job will automatically make him a professional designer."
     },
     "correctAnswer": "A",
     "examType": "jamb",
@@ -111,12 +111,12 @@
   },
   {
     "id": "w2w-c3-006",
-    "text": "What did Mrs Deji say about her contribution to the children's welfare?",
+    "text": "Uncle Deji’s refusal to let Ade take the attendant’s job is followed by a discussion of work or skill training. What does this reveal?",
     "options": {
-      "A": "She paid only a small part of their school fees",
-      "B": "She was responsible for the welfare and said Uncle Deji contributed about thirty percent",
-      "C": "Uncle Deji paid every expense",
-      "D": "The children paid their own fees"
+      "A": "He wants Ade to avoid all forms of responsibility.",
+      "B": "He is considering a longer-term route that may better support Ade’s future.",
+      "C": "He expects Ade to pay the household’s expenses immediately.",
+      "D": "He has decided Ade should abandon his education permanently."
     },
     "correctAnswer": "B",
     "examType": "jamb",
@@ -133,12 +133,12 @@
   },
   {
     "id": "w2w-c3-007",
-    "text": "Ade's willingness to do household chores during his stay suggests that he",
+    "text": "Why does Uncle Deji ask Ade to choose between working and learning a skill?",
     "options": {
-      "A": "believed domestic work would automatically secure university admission.",
-      "B": "had abandoned his interest in learning a practical skill.",
-      "C": "was trying to contribute rather than treat the family's support as something to take for granted.",
-      "D": "wanted to avoid developing relationships with the household."
+      "A": "He wants to test whether Ade can manage the drinks shop.",
+      "B": "He has no interest in Ade’s plans.",
+      "C": "He wants Ade to think actively about a practical path towards independence.",
+      "D": "He expects Ade to make the decision for the entire family."
     },
     "correctAnswer": "C",
     "examType": "jamb",
@@ -155,12 +155,12 @@
   },
   {
     "id": "w2w-c3-008",
-    "text": "Ade's consideration of an attendant's job is best interpreted as an attempt to",
+    "text": "Which argument best captures Ade’s reason for choosing skill acquisition?",
     "options": {
-      "A": "replace his long-term ambition with a position of authority.",
-      "B": "avoid the responsibility of learning a new skill.",
-      "C": "secure employment without having to contribute any effort.",
-      "D": "find a realistic starting point towards earning and becoming more independent."
+      "A": "A skill guarantees wealth without effort.",
+      "B": "Employment is always a waste of time.",
+      "C": "He wants to avoid depending on customers.",
+      "D": "A useful skill could help him offer distinctive work and become less easily replaceable."
     },
     "correctAnswer": "D",
     "examType": "jamb",
@@ -177,14 +177,14 @@
   },
   {
     "id": "w2w-c3-009",
-    "text": "Ade's decision to seek work rather than remain idle most strongly suggests that he",
+    "text": "What does Ade’s choice of graphic design reveal about his ability to connect personal interest with opportunity?",
     "options": {
-      "A": "preferred to wait passively for someone else to arrange his future.",
-      "B": "wanted to avoid every responsibility while staying with the family.",
-      "C": "felt uncomfortable remaining at home without doing anything productive.",
-      "D": "had decided that further education was no longer worthwhile."
+      "A": "He links his interest in colour and light with a service many businesses need.",
+      "B": "He chooses it only because his friends are learning it.",
+      "C": "He believes graphic design is identical to ophthalmology.",
+      "D": "He expects the training centre to provide him with a university scholarship."
     },
-    "correctAnswer": "C",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -199,12 +199,12 @@
   },
   {
     "id": "w2w-c3-010",
-    "text": "For how long did Uncle Deji say he would be away on the business trip?",
+    "text": "Why does Ade continue to value ophthalmology while learning graphic design?",
     "options": {
-      "A": "Three months",
-      "B": "About nine months",
-      "C": "One year",
-      "D": "Two weeks"
+      "A": "He regards the two fields as mutually exclusive and refuses to learn design.",
+      "B": "The practical skill is a temporary means of progress, not a replacement for his deeper ambition.",
+      "C": "He has discovered that medicine is no longer available to him.",
+      "D": "His trainer insists that he must study medicine instead."
     },
     "correctAnswer": "B",
     "examType": "jamb",
@@ -221,12 +221,12 @@
   },
   {
     "id": "w2w-c3-011",
-    "text": "By asking Ade to consider either working and saving for school or learning a skill, Uncle Deji is encouraging him to",
+    "text": "What quality of Mr Gideon makes him an effective trainer in Ade’s experience?",
     "options": {
-      "A": "give up education because financial support is unavailable.",
-      "B": "wait for the family to make every decision on his behalf.",
-      "C": "choose a practical route towards independence while keeping his future in view.",
-      "D": "pursue two unrelated careers without considering his circumstances."
+      "A": "He discourages learners from asking questions.",
+      "B": "He focuses only on the fastest learners.",
+      "C": "He is approachable and willing to address questions, even when they seem minor.",
+      "D": "He gives learners no opportunity to practise."
     },
     "correctAnswer": "C",
     "examType": "jamb",
@@ -243,14 +243,14 @@
   },
   {
     "id": "w2w-c3-012",
-    "text": "Ade's preference for learning a skill reflects his belief that practical competence can?",
+    "text": "Amaka’s interest in nursing has what effect on Ade?",
     "options": {
-      "A": "He believed a skill could help him become independent and harder to replace",
-      "B": "He wanted to avoid meeting people",
-      "C": "He thought working was against his values",
-      "D": "He did not want to earn money"
+      "A": "It persuades him to give up graphic design.",
+      "B": "It makes him compete with her for Mr Gideon’s attention.",
+      "C": "It convinces him that anatomy is irrelevant to medicine.",
+      "D": "Their shared reading renews his sense of purpose and reconnects him with his medical ambition."
     },
-    "correctAnswer": "A",
+    "correctAnswer": "D",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -265,12 +265,12 @@
   },
   {
     "id": "w2w-c3-013",
-    "text": "Which skill did Ade choose to learn?",
+    "text": "What is the main purpose of the basket illustration used by Mr Gideon?",
     "options": {
-      "A": "Graphic designing",
-      "B": "Fashion designing",
-      "C": "Carpentry",
-      "D": "Catering"
+      "A": "To show that learning without a chance to practise may fail to produce usable competence.",
+      "B": "To argue that learners should avoid taking notes.",
+      "C": "To suggest that practical equipment is unnecessary.",
+      "D": "To prove that theoretical knowledge is always harmful."
     },
     "correctAnswer": "A",
     "examType": "jamb",
@@ -287,14 +287,14 @@
   },
   {
     "id": "w2w-c3-014",
-    "text": "Which combination of interests and practical considerations influenced Ade's choice of graphic design?",
+    "text": "Why is a laptop important to Ade at this stage of his training?",
     "options": {
-      "A": "his interest in colour and light, together with the practical demand for design work.",
-      "B": "pressure from his friends to choose a career unrelated to his interests.",
-      "C": "a plan to abandon technology and work only in retail.",
-      "D": "the promise that graphic design would guarantee immediate admission to university."
+      "A": "He wants to use it mainly for entertainment.",
+      "B": "It is needed to participate effectively in the practical work of graphic design.",
+      "C": "Mr Gideon requires every trainee to own the same model.",
+      "D": "He plans to sell it to pay for university fees."
     },
-    "correctAnswer": "A",
+    "correctAnswer": "B",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -309,12 +309,12 @@
   },
   {
     "id": "w2w-c3-015",
-    "text": "Who was Ade's graphics design training boss?",
+    "text": "What does Ade’s decision to pause training and seek permission to work show?",
     "options": {
-      "A": "Mr Moses",
-      "B": "Mr Fredrick",
-      "C": "Mr Gideon",
-      "D": "Uncle Deji"
+      "A": "He has lost interest in learning.",
+      "B": "He expects Mr Gideon to buy the laptop for him.",
+      "C": "He recognises the practical obstacle and tries to raise the money himself.",
+      "D": "He wants to punish his uncle for travelling."
     },
     "correctAnswer": "C",
     "examType": "jamb",
@@ -331,12 +331,12 @@
   },
   {
     "id": "w2w-c3-016",
-    "text": "How many members were in Mr Gideon's training team, including Ade?",
+    "text": "What can be inferred from Mrs Deji repeatedly failing to help Ade obtain the laptop?",
     "options": {
-      "A": "Five",
-      "B": "Six",
-      "C": "Eight",
-      "D": "Seven"
+      "A": "She has already bought him a computer secretly.",
+      "B": "She is waiting for Ade to complete the training first.",
+      "C": "She has contacted Uncle Deji and secured his approval.",
+      "D": "Ade’s access to support is becoming uncertain, despite his efforts to communicate his need."
     },
     "correctAnswer": "D",
     "examType": "jamb",
@@ -353,14 +353,14 @@
   },
   {
     "id": "w2w-c3-017",
-    "text": "What does Mr Gideon's response to learners' questions suggest about his teaching style?",
+    "text": "Why does Ade accept the arrangement to work at Mrs Deji’s drinks shop for two months?",
     "options": {
-      "A": "learners should solve every problem without asking for guidance.",
-      "B": "questions were welcome and the trainer was approachable.",
-      "C": "only learners with prior experience deserved individual attention.",
-      "D": "practical work mattered less than memorising design terminology."
+      "A": "He sees it as a way to earn the money needed to continue training.",
+      "B": "He has decided to become a permanent shop manager.",
+      "C": "He wants to stop attending Mr Gideon’s centre.",
+      "D": "He believes the shop will teach him ophthalmology."
     },
-    "correctAnswer": "B",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -375,12 +375,12 @@
   },
   {
     "id": "w2w-c3-018",
-    "text": "Why had Amaka decided to learn graphic design?",
+    "text": "What does Ade’s small street-selling arrangement after the shop closes demonstrate?",
     "options": {
-      "A": "Her parents forced her to do it",
-      "B": "She loved it while waiting for admission to study Nursing",
-      "C": "She had abandoned her interest in healthcare",
-      "D": "She wanted to replace Mr Gideon"
+      "A": "He expects the manager to absorb any losses.",
+      "B": "He looks for an additional, self-directed way to increase his savings.",
+      "C": "He has abandoned the agreed two-month work arrangement.",
+      "D": "He is unwilling to take responsibility for his own target."
     },
     "correctAnswer": "B",
     "examType": "jamb",
@@ -397,12 +397,12 @@
   },
   {
     "id": "w2w-c3-019",
-    "text": "What profession did Amaka hope to pursue?",
+    "text": "Mr Gideon’s advice about not climbing a ladder from the top encourages Ade to",
     "options": {
-      "A": "Ophthalmology",
-      "B": "Law",
-      "C": "Nursing",
-      "D": "Accounting"
+      "A": "choose the most expensive equipment regardless of his means.",
+      "B": "delay every decision until he has enough money for the best option.",
+      "C": "make a realistic start while still aiming for a suitable standard.",
+      "D": "give up on the laptop he needs for training."
     },
     "correctAnswer": "C",
     "examType": "jamb",
@@ -419,12 +419,12 @@
   },
   {
     "id": "w2w-c3-020",
-    "text": "What did Ade and Amaka do together during their free time at work?",
+    "text": "Why does Ade reconsider buying a cheaper laptop after speaking with Mr Gideon?",
     "options": {
-      "A": "Practised football",
-      "B": "Sold drinks",
-      "C": "Prepared business adverts for Mrs Deji",
-      "D": "Read, including nursing materials"
+      "A": "He no longer needs the practical features.",
+      "B": "He wants to spend his savings on unrelated items.",
+      "C": "He believes used computers cannot be useful.",
+      "D": "He realises that the cheapest option may not meet the requirements of his work."
     },
     "correctAnswer": "D",
     "examType": "jamb",
@@ -441,12 +441,12 @@
   },
   {
     "id": "w2w-c3-021",
-    "text": "What did Ade need in order to participate properly in the practical side of his training?",
+    "text": "What does Mr Fredrick’s offer of financial support suggest about Ade’s conduct?",
     "options": {
-      "A": "A laptop",
-      "B": "A new phone",
-      "C": "A camera",
-      "D": "A printer"
+      "A": "His visible commitment and explanation of his goal encourage someone to help him.",
+      "B": "He has demanded money from every customer.",
+      "C": "He has hidden the purpose of his street business.",
+      "D": "He has promised to repay the support with a share of his future business."
     },
     "correctAnswer": "A",
     "examType": "jamb",
@@ -463,12 +463,12 @@
   },
   {
     "id": "w2w-c3-022",
-    "text": "What lesson does the basket illustration offer about the relationship between learning and practical application?",
+    "text": "The Yoruba saying about a child spreading his arms is used to emphasise that",
     "options": {
-      "A": "a learner should collect information without testing it.",
-      "B": "knowledge becomes useful only when it can be practised and applied.",
-      "C": "practical ability makes further learning unnecessary.",
-      "D": "equipment is more important than understanding the subject."
+      "A": "success depends entirely on luck.",
+      "B": "people are more likely to help someone who shows willingness and openness to progress.",
+      "C": "asking for assistance is a sign of weakness.",
+      "D": "support should be given only to people who are already successful."
     },
     "correctAnswer": "B",
     "examType": "jamb",
@@ -485,14 +485,14 @@
   },
   {
     "id": "w2w-c3-023",
-    "text": "Why did Ade temporarily pause his training at the design centre?",
+    "text": "What is the significance of Ade planning tasks for the laptop before he receives it?",
     "options": {
-      "A": "he wanted to abandon graphic design because he disliked the subject.",
-      "B": "he had been dismissed for asking too many questions.",
-      "C": "he planned to move away with Uncle Deji.",
-      "D": "he needed to earn and save towards the laptop required for practical training."
+      "A": "He assumes that planning can replace learning.",
+      "B": "He wants Simi to complete all his assignments.",
+      "C": "He is preparing to use the opportunity purposefully rather than waste it.",
+      "D": "He is certain that his plans will succeed without adjustment."
     },
-    "correctAnswer": "D",
+    "correctAnswer": "C",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -507,12 +507,12 @@
   },
   {
     "id": "w2w-c3-024",
-    "text": "Who managed the drinks shop where Ade worked?",
+    "text": "How does Simi differ from David in Ade’s experience of the household?",
     "options": {
-      "A": "Mr Gideon",
-      "B": "Mr Fredrick",
-      "C": "David",
-      "D": "Mr Moses"
+      "A": "Both are equally hostile towards him.",
+      "B": "Simi avoids speaking to him while David offers help.",
+      "C": "David encourages his education more consistently than Simi.",
+      "D": "Simi is supportive and thoughtful, while David is often hostile and unaccommodating."
     },
     "correctAnswer": "D",
     "examType": "jamb",
@@ -529,12 +529,12 @@
   },
   {
     "id": "w2w-c3-025",
-    "text": "How did Ade earn extra money after the shop closed in the evening?",
+    "text": "David’s response when Ade asks to use his phone mainly reveals",
     "options": {
-      "A": "He sold drinks in pieces on the street and paid the shop back after sales",
-      "B": "He borrowed money from Simi",
-      "C": "He designed posters for the shop",
-      "D": "He worked as a school tutor"
+      "A": "his resentment and unwillingness to treat Ade as part of the family.",
+      "B": "his concern that Ade may damage the phone.",
+      "C": "his confusion about which business deal Uncle Deji is pursuing.",
+      "D": "his belief that Ade should contact Mr Gideon instead."
     },
     "correctAnswer": "A",
     "examType": "jamb",
@@ -551,12 +551,12 @@
   },
   {
     "id": "w2w-c3-026",
-    "text": "How much had Ade made from his small drinks business when he spoke to his boss?",
+    "text": "Why does Mrs Deji ask Ade and Simi to retrieve items from her car boot before handing over the pay?",
     "options": {
-      "A": "N5,000",
-      "B": "N9,000",
-      "C": "N15,000",
-      "D": "N20,000"
+      "A": "She wants them to deliver the items to Mr Gideon.",
+      "B": "She uses the foodstuffs and receipt to present the cost of the items as part of Ade’s payment.",
+      "C": "She has mistaken Ade for a shop customer.",
+      "D": "She intends to give Simi the money instead."
     },
     "correctAnswer": "B",
     "examType": "jamb",
@@ -573,12 +573,12 @@
   },
   {
     "id": "w2w-c3-027",
-    "text": "How much did Mr Fredrick promise to contribute towards Ade's laptop?",
+    "text": "What makes the revelation about the foodstuffs especially painful for Ade?",
     "options": {
-      "A": "N2,000",
-      "B": "N3,000",
-      "C": "N5,000",
-      "D": "N10,000"
+      "A": "He had expected to receive a larger bonus.",
+      "B": "He dislikes the particular brand of food.",
+      "C": "The money he had worked for is effectively withheld, disrupting the plan he had carefully built.",
+      "D": "He has already spent the entire amount on a laptop."
     },
     "correctAnswer": "C",
     "examType": "jamb",
@@ -595,12 +595,12 @@
   },
   {
     "id": "w2w-c3-028",
-    "text": "What additional help did Mr Gideon offer Ade towards the laptop?",
+    "text": "Which conclusion is best supported by the conflict over Ade’s wages?",
     "options": {
-      "A": "He gave him a new phone",
-      "B": "He offered to pay all his training fees",
-      "C": "He promised him a job abroad",
-      "D": "He offered the remaining N6,000"
+      "A": "Mrs Deji has no financial responsibilities of her own.",
+      "B": "Ade refuses to acknowledge the support he has received.",
+      "C": "The disagreement is only about the price of food.",
+      "D": "The household’s financial strain and Mrs Deji’s resentment have begun to undermine Ade’s opportunity to progress."
     },
     "correctAnswer": "D",
     "examType": "jamb",
@@ -617,12 +617,12 @@
   },
   {
     "id": "w2w-c3-029",
-    "text": "What did Mrs Deji reveal the foodstuffs in her car boot represented?",
+    "text": "What does the order that Ade stop his training represent in the development of the chapter?",
     "options": {
-      "A": "She said she had added their N46,000 cost to Ade's N30,000 pay and bought them for him",
-      "B": "They were a gift from Mr Gideon",
-      "C": "They were meant for the training centre",
-      "D": "They were Simi's school supplies"
+      "A": "A major setback that forces him away from the path he had begun to build.",
+      "B": "A reward for completing his graphics course.",
+      "C": "A decision that immediately secures his university admission.",
+      "D": "A temporary change that has no effect on his daily life."
     },
     "correctAnswer": "A",
     "examType": "jamb",
@@ -639,12 +639,12 @@
   },
   {
     "id": "w2w-c3-030",
-    "text": "What was the consequence of the disagreement involving Ade's pay and the foodstuffs?",
+    "text": "Why does Ade eventually become a full-time street hawker?",
     "options": {
-      "A": "he completed the course and immediately opened his own studio.",
-      "B": "the dispute interrupted his training and brought his progress at the centre to an end.",
-      "C": "Mr Gideon transferred him to a different training team.",
-      "D": "he continued the course while working full-time at the shop."
+      "A": "He prefers street work to every form of education.",
+      "B": "He needs to contribute to his living expenses after his support and training are withdrawn.",
+      "C": "Mr Fredrick offers him a permanent position as a counsellor.",
+      "D": "Simi asks him to sell books for her school."
     },
     "correctAnswer": "B",
     "examType": "jamb",
@@ -661,14 +661,14 @@
   },
   {
     "id": "w2w-c3-031",
-    "text": "What does Simi's regular gift of medical books suggest about the way she supported Ade?",
+    "text": "What is the effect of Simi bringing Ade medical books every Friday?",
     "options": {
-      "A": "Simi was trying to keep Ade focused on his long-term interest in medicine.",
-      "B": "Simi wanted Ade to stop learning graphic design altogether.",
-      "C": "Simi expected Ade to repay her for every book.",
-      "D": "Simi was asking Ade to choose nursing as his own career."
+      "A": "It guarantees that he can study effectively despite his workload.",
+      "B": "It shows that she expects him to change his ambition to nursing.",
+      "C": "It keeps his dream visible, even though exhaustion makes it difficult for him to study.",
+      "D": "It persuades him to stop working immediately."
     },
-    "correctAnswer": "A",
+    "correctAnswer": "C",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -683,14 +683,36 @@
   },
   {
     "id": "w2w-c3-032",
-    "text": "Who sent Ade the invitation letter that Simi handed him?",
+    "text": "What does Ade’s inability to concentrate on the books after hawking reveal?",
     "options": {
-      "A": "Mr Gideon",
-      "B": "Uncle Deji",
-      "C": "Mr Moses",
-      "D": "Mr Fredrick Induibuisi"
+      "A": "He has lost all interest in medicine.",
+      "B": "The books are beyond his intellectual ability.",
+      "C": "Simi has chosen unsuitable subjects for him.",
+      "D": "His physical exhaustion has become a barrier to pursuing the dream he still values."
     },
     "correctAnswer": "D",
+    "examType": "jamb",
+    "subject": "english-language",
+    "year": 2027,
+    "educationLevel": "senior_secondary",
+    "topic": "Wounds to Wings - Chapter Three: The Tides",
+    "chapter": 3,
+    "source": "Wounds to Wings: A Journey of Reclamation and Rise - Chapter Three: The Tides",
+    "provenance": {
+      "reviewStatus": "reviewed",
+      "sourceType": "book"
+    }
+  },
+  {
+    "id": "w2w-c3-033",
+    "text": "Why is Mr Fredrick’s invitation to Ade significant at the chapter’s close?",
+    "options": {
+      "A": "It introduces a possible source of guidance and support at a moment when Ade feels overwhelmed.",
+      "B": "It confirms that Ade has been admitted to university.",
+      "C": "It proves that Mr Fredrick has purchased the laptop already.",
+      "D": "It signals that Ade will no longer need to work."
+    },
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
