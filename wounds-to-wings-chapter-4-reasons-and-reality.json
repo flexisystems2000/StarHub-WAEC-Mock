@@ -67,14 +67,14 @@
   },
   {
     "id": "w2w-c4-004",
-    "text": "What did Ade wear for the visit to Mr Fredrick?",
+    "text": "Ade's choice of blue jeans and a T-shirt for the meeting is significant mainly because it",
     "options": {
-      "A": "A suit and tie",
-      "B": "A school uniform",
-      "C": "Traditional attire",
-      "D": "Blue jeans and a T-shirt"
+      "A": "shows that he approached the visit in ordinary clothes rather than relying on formal appearance to make his case.",
+      "B": "suggests that he intended to attend the meeting as a schoolboy.",
+      "C": "indicates that he had mistaken the meeting for a social celebration.",
+      "D": "shows that he had no intention of taking the meeting seriously."
     },
-    "correctAnswer": "D",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -89,14 +89,14 @@
   },
   {
     "id": "w2w-c4-005",
-    "text": "What did Ade put in his bag instead of the money he usually carried while hawking?",
+    "text": "Ade's decision to carry a jotter and pen instead of his usual hawking money suggests that he expected the meeting to",
     "options": {
-      "A": "Food and drinks",
-      "B": "A small jotter and a pen",
-      "C": "His graphic design laptop",
-      "D": "His school textbooks"
+      "A": "provide advice or information worth recording for future use.",
+      "B": "require him to calculate the day's sales before speaking.",
+      "C": "involve a formal examination that he had to sit immediately.",
+      "D": "focus on buying supplies for his graphic-design work."
     },
-    "correctAnswer": "B",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -177,12 +177,12 @@
   },
   {
     "id": "w2w-c4-009",
-    "text": "How long did Margret say Mr Fredrick would take before coming out of the library?",
+    "text": "Margret's estimate that Mr Fredrick would take about thirty minutes before coming out of the library gives Ade an opportunity to",
     "options": {
-      "A": "30 minutes",
-      "B": "10 minutes",
-      "C": "One hour",
-      "D": "Two hours"
+      "A": "wait patiently and prepare himself rather than abandon the appointment.",
+      "B": "assume that Mr Fredrick has cancelled the meeting.",
+      "C": "leave the house and return without informing anyone.",
+      "D": "begin the meeting without the person he came to see."
     },
     "correctAnswer": "A",
     "examType": "jamb",
