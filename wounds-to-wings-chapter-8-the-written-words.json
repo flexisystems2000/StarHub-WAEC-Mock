@@ -177,14 +177,14 @@
   },
   {
     "id": "w2w-c8-009",
-    "text": "Who reported the murder allegation that led to Mrs Bunmi's detention?",
+    "text": "The fact that Dominic reported the allegation against Mrs Bunmi becomes significant in light of later revelations because it",
     "options": {
-      "A": "Miss Clara",
-      "B": "Ade",
-      "C": "Mr Nagoma",
-      "D": "Mr Dominic"
+      "A": "raises questions about whether the person who initiated the accusation was being truthful.",
+      "B": "establishes that the allegation was accurate from the beginning.",
+      "C": "shows that Mrs Bunmi had asked Dominic to report herself.",
+      "D": "proves that the hotel staff had agreed on a false account."
     },
-    "correctAnswer": "D",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -199,12 +199,12 @@
   },
   {
     "id": "w2w-c8-010",
-    "text": "Who was the alleged victim in the murder case?",
+    "text": "The identification of Miss Clara as the alleged victim is important because it",
     "options": {
-      "A": "Miss Clara",
-      "B": "Mrs Bunmi",
-      "C": "Zani",
-      "D": "Barrister Jide"
+      "A": "clarifies whose death formed the basis of the accusation against Mrs Bunmi.",
+      "B": "establishes that Miss Clara was the person who reported the incident.",
+      "C": "shows that Miss Clara was one of the lawyers in the trial.",
+      "D": "proves that the accusation concerned a business contract rather than a death."
     },
     "correctAnswer": "A",
     "examType": "jamb",
@@ -243,14 +243,14 @@
   },
   {
     "id": "w2w-c8-012",
-    "text": "What position did Mrs Bunmi hold in De-Classic Group?",
+    "text": "Mrs Bunmi's position as chairperson of De-Classic Group helps explain why",
     "options": {
-      "A": "Company secretary",
-      "B": "Chief accountant",
-      "C": "Chairperson",
-      "D": "Hotel manager"
+      "A": "the company's success and the relationships among its leaders are central to the events surrounding the case.",
+      "B": "she had no responsibility for decisions made within the organisation.",
+      "C": "the hotel was unrelated to the group and its business activities.",
+      "D": "the trial concerned only her private family life."
     },
-    "correctAnswer": "C",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
