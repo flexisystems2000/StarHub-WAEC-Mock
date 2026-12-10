@@ -111,12 +111,12 @@
   },
   {
     "id": "w2w-c11-006",
-    "text": "What financial circumstances contributed to the delay in arranging Mrs Deji's second surgery?",
+    "text": "Which circumstances best explain why the family struggled to arrange Mrs Deji's second surgery?",
     "options": {
-      "A": "They had moved abroad",
-      "B": "They were financially drained and burdened by debt",
-      "C": "They had lost their home",
-      "D": "They had refused medical care"
+      "A": "the family had chosen to spend the money on a new business.",
+      "B": "they were financially exhausted and already burdened by debt.",
+      "C": "the hospital had refused to provide any treatment.",
+      "D": "Mrs Deji had decided that surgery was no longer necessary."
     },
     "correctAnswer": "B",
     "examType": "jamb",
@@ -133,12 +133,12 @@
   },
   {
     "id": "w2w-c11-007",
-    "text": "How had Mrs Deji's drink business worsened the family's financial position?",
+    "text": "What does the account of Mrs Deji's drink business reveal about the family's financial difficulties?",
     "options": {
-      "A": "It had expanded internationally",
-      "B": "It had been sold to Ade",
-      "C": "Its management had duped her, leaving her bankrupt",
-      "D": "It had become a hospital supplier"
+      "A": "the business had grown too quickly for the family to manage.",
+      "B": "it had been closed because of a shortage of customers.",
+      "C": "poor management and deception had left the business in financial difficulty.",
+      "D": "the family had sold the business to fund Ade's education."
     },
     "correctAnswer": "C",
     "examType": "jamb",
@@ -243,12 +243,12 @@
   },
   {
     "id": "w2w-c11-012",
-    "text": "What did Ade's reassurance to Simi communicate about his response to her mother's condition?",
+    "text": "What does Ade's reassurance to Simi reveal about how he approached her mother's condition?",
     "options": {
-      "A": "Nothing could ever be attempted",
-      "B": "She should stop hoping",
-      "C": "The surgery had already failed",
-      "D": "He believed there was a possibility of helping her see again"
+      "A": "he wanted Simi to stop asking questions about her mother.",
+      "B": "he believed the operation had already guaranteed full recovery.",
+      "C": "he was certain that no medical intervention could help.",
+      "D": "he saw a possibility of helping her mother, while recognising that the outcome was not guaranteed."
     },
     "correctAnswer": "D",
     "examType": "jamb",
@@ -375,12 +375,12 @@
   },
   {
     "id": "w2w-c11-018",
-    "text": "What was the immediate outcome of the operation, according to the account?",
+    "text": "What does the account establish about the immediate outcome of the operation, before Mrs Deji's later recovery?",
     "options": {
-      "A": "The team completed it successfully and prevented complications",
-      "B": "It was cancelled before it began",
-      "C": "The patient was sent home immediately",
-      "D": "The team decided not to proceed"
+      "A": "the operation was carried out, although its eventual effect on vision was not yet known.",
+      "B": "the procedure was cancelled before the team began.",
+      "C": "Mrs Deji was discharged immediately without recovery monitoring.",
+      "D": "the team abandoned the operation because the family could not pay."
     },
     "correctAnswer": "A",
     "examType": "jamb",
@@ -397,12 +397,12 @@
   },
   {
     "id": "w2w-c11-019",
-    "text": "What did the recovery team report after Mrs Deji had been relieved from anaesthesia?",
+    "text": "What did the recovery team observe after Mrs Deji had been relieved from anaesthesia?",
     "options": {
-      "A": "She had immediately regained perfect vision",
-      "B": "Her vital signs were stable, but there was no evidence of light perception",
-      "C": "She refused to speak to anyone",
-      "D": "She left the hospital without observation"
+      "A": "she had immediately regained normal sight in both eyes.",
+      "B": "her vital signs were stable, but she did not yet show light perception.",
+      "C": "she had developed a new condition unrelated to the operation.",
+      "D": "she was awake and ready to leave the hospital."
     },
     "correctAnswer": "B",
     "examType": "jamb",
@@ -485,12 +485,12 @@
   },
   {
     "id": "w2w-c11-023",
-    "text": "What did Mrs Deji gradually begin to experience over the following month?",
+    "text": "What change did the family observe in Mrs Deji over the following month?",
     "options": {
-      "A": "Worsening discomfort",
-      "B": "No change at all",
-      "C": "Improving vision and clearer sight",
-      "D": "Loss of hearing"
+      "A": "her condition remained exactly the same throughout the month.",
+      "B": "she experienced a steady decline in her general health.",
+      "C": "her vision gradually improved and her sight became clearer.",
+      "D": "she regained perfect vision immediately after leaving the recovery room."
     },
     "correctAnswer": "C",
     "examType": "jamb",
@@ -507,12 +507,12 @@
   },
   {
     "id": "w2w-c11-024",
-    "text": "What does Mrs Deji's apology reveal about her attitude towards Ade?",
+    "text": "What does Mrs Deji's apology reveal about her recognition of the effect her actions had on Ade?",
     "options": {
-      "A": "She asked him to leave",
-      "B": "She blamed Simi",
-      "C": "She apologised for the pain she had caused him",
-      "D": "She demanded money"
+      "A": "she wanted Ade to stop visiting the family.",
+      "B": "she believed Ade was responsible for the family's financial problems.",
+      "C": "she recognised that she had hurt Ade and expressed regret for it.",
+      "D": "she expected Ade to repay the family for the operation."
     },
     "correctAnswer": "C",
     "examType": "jamb",
@@ -529,12 +529,12 @@
   },
   {
     "id": "w2w-c11-025",
-    "text": "What did the message Ade later receive from Jimmy report?",
+    "text": "What does Jimmy's message to Ade suggest about his progress after the prison visit?",
     "options": {
-      "A": "Jimmy had left the country",
-      "B": "Jimmy had abandoned his new routine",
-      "C": "Jimmy had become a prison officer",
-      "D": "Jimmy was maintaining new habits and living with renewed purpose"
+      "A": "Jimmy had returned to his former routine and abandoned his plans.",
+      "B": "Jimmy had been transferred to another prison without explanation.",
+      "C": "Jimmy had become a prison officer after his release.",
+      "D": "Jimmy was maintaining the new habits and sense of purpose he had worked towards."
     },
     "correctAnswer": "D",
     "examType": "jamb",
