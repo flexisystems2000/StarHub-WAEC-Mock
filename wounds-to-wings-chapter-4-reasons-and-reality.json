@@ -113,12 +113,12 @@
     "id": "w2w-c4-006",
     "text": "Taking a jotter and pen to the meeting suggests Ade intended to?",
     "options": {
-      "A": "To record his sales",
-      "B": "To write down useful ideas and advice",
+      "A": "To write down useful ideas and advice",
+      "B": "To record his sales",
       "C": "To draw pictures for Mr Fredrick",
       "D": "To complete a school examination"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
