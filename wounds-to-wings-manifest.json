@@ -132,10 +132,10 @@
     "uniqueQuestionStems": true,
     "allAnswerKeysValid": true,
     "globalAnswerDistribution": {
-      "A": 76,
+      "A": 81,
       "B": 71,
       "C": 64,
-      "D": 71
+      "D": 66
     },
     "sourceAudit": {
       "chapter": 11,
@@ -190,16 +190,39 @@
       "duplicateStems": 0,
       "chapterMetadataMismatches": 0,
       "answerDistribution": {
-        "A": 76,
+        "A": 81,
         "B": 71,
         "C": 64,
-        "D": 71
+        "D": 66
       },
       "qualityCaveats": [
-        "A sizeable portion of the bank still tests direct factual recall rather than inference or application.",
-        "Many distractors remain noticeably shorter or less detailed than the correct answer, creating answer-length cues.",
+        "Some questions still test direct factual recall; this pass targeted selected straightforward items rather than converting the entire bank.",
+        "Distractor length and plausibility still need a separate full-bank review.",
         "Chapters 1-10 have not been fully re-verified question-by-question against every original PDF page."
       ]
+    },
+    "latestEditorialPass": {
+      "date": "2026-12-10",
+      "questionsRevised": 33,
+      "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "focus": [
+        "convert_selected_factual_recall_into_interpretation_or_application",
+        "replace_implausible_distractors_with_contextual_parallel_options",
+        "redistribute_correct_answer_positions"
+      ],
+      "verification": "All 11 chapter files were fetched and parsed after the edits. The revised answer keys point to existing options. This pass does not verify every edited claim against every scanned source page."
     }
   }
 }
