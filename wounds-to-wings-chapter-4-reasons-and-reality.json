@@ -45,7 +45,7 @@
   },
   {
     "id": "w2w-c4-003",
-    "text": "Why had Ade woken up earlier than usual?",
+    "text": "Ade's early preparation for the meeting shows that he understood the importance of?",
     "options": {
       "A": "He wanted to prepare and arrive on time for the meeting",
       "B": "He had to hawk before sunrise",
@@ -111,14 +111,14 @@
   },
   {
     "id": "w2w-c4-006",
-    "text": "Why did Ade carry a jotter and pen to the meeting?",
+    "text": "Taking a jotter and pen to the meeting suggests Ade intended to?",
     "options": {
-      "A": "To write down useful ideas and advice",
-      "B": "To record his sales",
+      "A": "To record his sales",
+      "B": "To write down useful ideas and advice",
       "C": "To draw pictures for Mr Fredrick",
       "D": "To complete a school examination"
     },
-    "correctAnswer": "A",
+    "correctAnswer": "B",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -287,14 +287,14 @@
   },
   {
     "id": "w2w-c4-014",
-    "text": "How did Mr Fredrick respond to Ade's traditional greeting?",
+    "text": "Mr Fredrick's response to Ade's greeting shows respect for?",
     "options": {
       "A": "He rejected it as outdated",
-      "B": "He appreciated it and praised the value of Ade's culture",
-      "C": "He asked Ade to leave",
+      "B": "He asked Ade to leave",
+      "C": "He appreciated it and praised the value of Ade's culture",
       "D": "He did not notice it"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "C",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -309,14 +309,14 @@
   },
   {
     "id": "w2w-c4-015",
-    "text": "What concern did Ade express about modernisation?",
+    "text": "Ade's concern about modernisation points to a tension between progress and?",
     "options": {
       "A": "It had made books too expensive",
       "B": "It had stopped people from travelling",
-      "C": "People were losing their culture through modernisation",
-      "D": "It had made traditional greetings compulsory"
+      "C": "It had made traditional greetings compulsory",
+      "D": "People were losing their culture through modernisation"
     },
-    "correctAnswer": "C",
+    "correctAnswer": "D",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -353,7 +353,7 @@
   },
   {
     "id": "w2w-c4-017",
-    "text": "What caught Ade's attention on a sticky note in one of the books?",
+    "text": "The agenda on the sticky note provides evidence that Mr Fredrick?",
     "options": {
       "A": "Mr Fredrick's daily agenda with tasks and allocated times",
       "B": "A shopping list",
@@ -419,14 +419,14 @@
   },
   {
     "id": "w2w-c4-020",
-    "text": "Why did Mr Fredrick write down his daily plan instead of keeping it only in his mind?",
+    "text": "Mr Fredrick's reason for writing his plan down suggests that external reminders can?",
     "options": {
       "A": "He wanted to impress his visitors",
-      "B": "He needed to submit it to his employer",
-      "C": "He was preparing for an examination",
-      "D": "Written plans helped him avoid forgetting tasks and wasting time"
+      "B": "Written plans helped him avoid forgetting tasks and wasting time",
+      "C": "He needed to submit it to his employer",
+      "D": "He was preparing for an examination"
     },
-    "correctAnswer": "D",
+    "correctAnswer": "B",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
