@@ -223,12 +223,12 @@
     "id": "w2w-c7-011",
     "text": "The objection to close-ended questions reflects the concern that such questions may?",
     "options": {
-      "A": "He said they could manipulate answers and prevent his client from explaining herself",
-      "B": "He said the witness was absent",
+      "A": "He said the witness was absent",
+      "B": "He said they could manipulate answers and prevent his client from explaining herself",
       "C": "He wanted the judge to leave the courtroom",
       "D": "He said the questions were too difficult to hear"
     },
-    "correctAnswer": "A",
+    "correctAnswer": "B",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -311,12 +311,12 @@
     "id": "w2w-c7-015",
     "text": "Ade's recognition of Dominic is important because it connects?",
     "options": {
-      "A": "He was his former teacher",
-      "B": "He was the man he had seen leaving the hotel that night",
+      "A": "He was the man he had seen leaving the hotel that night",
+      "B": "He was his former teacher",
       "C": "He was the hotel gateman",
       "D": "He was Mr Gideon's business partner"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -334,11 +334,11 @@
     "text": "Ade's memory of hearing the word 'death' becomes significant when?",
     "options": {
       "A": "That he would resign from the hotel",
-      "B": "That Mrs Bunmi had apologised",
-      "C": "The word 'death'",
+      "B": "The word 'death'",
+      "C": "That Mrs Bunmi had apologised",
       "D": "That Zani had been promoted"
     },
-    "correctAnswer": "C",
+    "correctAnswer": "B",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -355,12 +355,12 @@
     "id": "w2w-c7-017",
     "text": "Ade's request to speak privately with Mr Nagoma suggests he wanted to?",
     "options": {
-      "A": "He wanted to speak privately about what he remembered",
-      "B": "He wanted to escape the trial",
-      "C": "He wanted to call the police",
-      "D": "He wanted to confront the judge"
+      "A": "He wanted to escape the trial",
+      "B": "He wanted to call the police",
+      "C": "He wanted to confront the judge",
+      "D": "He wanted to speak privately about what he remembered"
     },
-    "correctAnswer": "A",
+    "correctAnswer": "D",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -443,12 +443,12 @@
     "id": "w2w-c7-021",
     "text": "Mr Nagoma's concern about the recording shows that evidence must be considered alongside?",
     "options": {
-      "A": "He feared the phone would be confiscated",
-      "B": "He thought it was not clear and could expose them to a defamation claim",
+      "A": "He thought it was not clear and could expose them to a defamation claim",
+      "B": "He feared the phone would be confiscated",
       "C": "He did not know how to operate a phone",
       "D": "He believed the judge would refuse all audio evidence"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
@@ -510,11 +510,11 @@
     "text": "Ade's decision to offer testimony marks a shift from being an observer to?",
     "options": {
       "A": "He remained seated",
-      "B": "He asked Mr Nagoma to speak",
-      "C": "He stood up and offered to testify for Mrs Bunmi",
+      "B": "He stood up and offered to testify for Mrs Bunmi",
+      "C": "He asked Mr Nagoma to speak",
       "D": "He walked out of the courtroom"
     },
-    "correctAnswer": "C",
+    "correctAnswer": "B",
     "examType": "jamb",
     "subject": "english-language",
     "year": 2027,
