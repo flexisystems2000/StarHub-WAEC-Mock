@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "dataset": "wounds-to-wings",
+  "purpose": "novel_retrieval_index",
+  "book": {
+    "title": "Wounds to Wings: A Journey of Reclamation and Rise",
+    "author": "Samuel Adekoya"
+  },
+  "source": {
+    "fileName": "Wounds to Wings PDF.pdf",
+    "sourceType": "user_provided_scanned_pdf",
+    "pdfFrontMatterPages": 3,
+    "printedPageToPdfScanPageOffset": 1,
+    "pageMappingNote": "PDF scan page = printed page + 1."
+  },
+  "status": {
+    "chapterMap": "indexed_from_table_of_contents",
+    "ocrExtraction": "pending",
+    "passageChunking": "pending",
+    "semanticSearchIndex": "pending",
+    "questionEvidenceMapping": "pending",
+    "aiRetrievalReady": false
+  },
+  "retrievalInstructions": {
+    "useOnlyVerifiedExtractedText": true,
+    "citeChapterAndPrintedPage": true,
+    "doNotInferMissingPassageContent": true,
+    "ifEvidenceUnavailable": "Return an uncertainty flag and route the question for admin review.",
+    "preserveExistingQuestionBank": true,
+    "questionManifest": "wounds-to-wings-manifest.json"
+  },
+  "chapters": [
+    {
+      "chapter": 1,
+      "title": "Reality Check",
+      "printedPages": {
+        "start": 4,
+        "end": 11
+      },
+      "pdfScanPages": {
+        "start": 5,
+        "end": 12
+      },
+      "questionFile": "wounds-to-wings-chapter-1-reality-check.json"
+    },
+    {
+      "chapter": 2,
+      "title": "Fragility",
+      "printedPages": {
+        "start": 12,
+        "end": 15
+      },
+      "pdfScanPages": {
+        "start": 13,
+        "end": 16
+      },
+      "questionFile": "wounds-to-wings-chapter-2-fragility.json"
+    },
+    {
+      "chapter": 3,
+      "title": "Through the Tides",
+      "printedPages": {
+        "start": 16,
+        "end": 22
+      },
+      "pdfScanPages": {
+        "start": 17,
+        "end": 23
+      },
+      "questionFile": "wounds-to-wings-chapter-3-the-tides.json"
+    },
+    {
+      "chapter": 4,
+      "title": "Reasons and Reality",
+      "printedPages": {
+        "start": 23,
+        "end": 30
+      },
+      "pdfScanPages": {
+        "start": 24,
+        "end": 31
+      },
+      "questionFile": "wounds-to-wings-chapter-4-reasons-and-reality.json"
+    },
+    {
+      "chapter": 5,
+      "title": "Through the Milestone",
+      "printedPages": {
+        "start": 31,
+        "end": 36
+      },
+      "pdfScanPages": {
+        "start": 32,
+        "end": 37
+      },
+      "questionFile": "wounds-to-wings-chapter-5-through-the-milestone.json"
+    },
+    {
+      "chapter": 6,
+      "title": "Gratitude",
+      "printedPages": {
+        "start": 37,
+        "end": 40
+      },
+      "pdfScanPages": {
+        "start": 38,
+        "end": 41
+      },
+      "questionFile": "wounds-to-wings-chapter-6-gratitude.json"
+    },
+    {
+      "chapter": 7,
+      "title": "The Verdict",
+      "printedPages": {
+        "start": 41,
+        "end": 44
+      },
+      "pdfScanPages": {
+        "start": 42,
+        "end": 45
+      },
+      "questionFile": "wounds-to-wings-chapter-7-the-verdict.json"
+    },
+    {
+      "chapter": 8,
+      "title": "The Written Words",
+      "printedPages": {
+        "start": 45,
+        "end": 48
+      },
+      "pdfScanPages": {
+        "start": 46,
+        "end": 49
+      },
+      "questionFile": "wounds-to-wings-chapter-8-the-written-words.json"
+    },
+    {
+      "chapter": 9,
+      "title": "The Four Letters of 'Love'",
+      "printedPages": {
+        "start": 49,
+        "end": 54
+      },
+      "pdfScanPages": {
+        "start": 50,
+        "end": 55
+      },
+      "questionFile": "wounds-to-wings-chapter-9-the-four-letters-of-love.json"
+    },
+    {
+      "chapter": 10,
+      "title": "The Cost of Freedom",
+      "printedPages": {
+        "start": 55,
+        "end": 60
+      },
+      "pdfScanPages": {
+        "start": 56,
+        "end": 61
+      },
+      "questionFile": "wounds-to-wings-chapter-10-the-cost-of-freedom.json"
+    },
+    {
+      "chapter": 11,
+      "title": "Collision",
+      "printedPages": {
+        "start": 61,
+        "end": 65
+      },
+      "pdfScanPages": {
+        "start": 62,
+        "end": 66
+      },
+      "questionFile": "wounds-to-wings-chapter-11-collision.json"
+    }
+  ],
+  "chunks": [],
+  "questionEvidenceMap": [],
+  "note": "This is a provisional table-of-contents index only. It does not contain OCR text or verified passage chunks. Do not use it alone to generate factual answers."
+}
