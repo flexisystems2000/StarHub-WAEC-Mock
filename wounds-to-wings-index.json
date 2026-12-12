@@ -15,8 +15,8 @@
   },
   "status": {
     "chapterMap": "indexed_from_table_of_contents",
-    "ocrExtraction": "pending",
-    "passageChunking": "pending",
+    "ocrExtraction": "completed_locally_pending_repository_upload",
+    "passageChunking": "61_page_chunks_prepared_locally_pending_repository_upload",
     "semanticSearchIndex": "pending",
     "questionEvidenceMapping": "pending",
     "aiRetrievalReady": false
@@ -176,5 +176,16 @@
   ],
   "chunks": [],
   "questionEvidenceMap": [],
-  "note": "This is a provisional table-of-contents index only. It does not contain OCR text or verified passage chunks. Do not use it alone to generate factual answers."
+  "note": "This is a provisional table-of-contents index only. It does not contain OCR text or verified passage chunks. Do not use it alone to generate factual answers.",
+  "ocrPreparation": {
+    "artifact": "wounds-to-wings-ocr-chunks.json",
+    "pagesPrepared": 61,
+    "extractedWords": 29377,
+    "pagesNeedingManualReview": [
+      12,
+      16,
+      28
+    ],
+    "note": "OCR text has been extracted and split into page-level chunks locally. The OCR chunk artifact has not yet been committed to this repository. Do not enable AI retrieval until the artifact is uploaded, proofread, and integrated."
+  }
 }
