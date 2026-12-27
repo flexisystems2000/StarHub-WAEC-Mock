@@ -62,13 +62,23 @@
         "bada4003-7870-45dc-81e1-906e5396dd25": "7cc5e2b7d33af35582f804ee5142eee9b75862ccd0ac2d4ecb7d1f403232efdb",
         "7d1910d1-729a-455d-acd0-5b4cb0705ed5": "99f3a72880bdc53f2ce2dc726d9c174b148740bceb3e8672cbf926de5bec2b8d",
         "b4a49584-6fc5-4c80-8694-99662fb42811": "3abb45c91a2670ccef18e71d791ace4e9cdf42a9f65cfdfc3e285daec0f89e42",
-        "951b6d07-baed-45f6-8dce-26e9fcc75aa3": "0fc3a1f0359491ae6ae96de04a1d8746f259885aa55ce4ba35a95fe20cd33ee5"
+        "951b6d07-baed-45f6-8dce-26e9fcc75aa3": "0fc3a1f0359491ae6ae96de04a1d8746f259885aa55ce4ba35a95fe20cd33ee5",
+        "749b1a09-6b0e-4722-bb48-9bbcada829b0": "ecbd3f2d1228d865ae6add762bc2e20a8cbced5fbd49475bb2ec0ecfed495e43",
+        "c8864172-b5bf-40ff-a609-30d4815edd29": "cccacb87cb2cc9d4fa41ef6840eae0d9a6ae398b65fe0e8f4cdf288bebf94af7",
+        "5c420151-d760-443e-acff-e0f47cae5884": "388c20e2dc7456d1556d2ebc639d5081fe60465ec384e206adaad96150bcc096",
+        "39579277-43fb-499a-90dd-d316ac4334c3": "da9a65f3eebfad8049fa18f84a613520fc698b00e1ecddc767ac8cf4e96e0e58",
+        "1c0899f7-92dc-4c33-bb64-bbbd69dacd1e": "34c82f46bbde5503d179e133a62f3f3665153f6aada6338630883df8fd327628",
+        "069189a1-fef0-4e52-965c-e90c672f946e": "1dc0b93b438fc3f33c58efd3bc4dcdf5de2f42ce8bc87b159b3f07de8b5333db",
+        "f190c35e-d4f8-49bd-9773-e689d4154b49": "38dbc97179fff6dc71b71881e37991c3dd75f317ae44e6f59c0eee9269d328b7",
+        "9b017c87-1a33-44de-8ff1-6923c2d07ace": "b3376e25453b98e65285d11e8f42112bc78a24d9d8828596bfdef43f618f8c01",
+        "42483e12-57ae-4c16-adeb-e5208a15fc4a": "d57ab2eb2ca2e753afcc81fad19e4219a1b6c28356583add4f4be50348d9fc46",
+        "375e0a4d-4d2b-4ccb-949d-5cc9f82277c6": "9e7ac9f1cc2fa8df4da29f1cd6e78ac6b7ccfde8d9ed94f9cf4ebe3465ab95ba"
       },
-      "corrected": 49,
+      "corrected": 57,
       "completed": false,
-      "lastCompletedQuestion": 60,
+      "lastCompletedQuestion": 70,
       "totalQuestions": 90,
-      "updatedAt": "2026-12-27T12:50:53.429Z"
+      "updatedAt": "2026-12-27T13:54:40.478Z"
     }
   },
   "pending": {
@@ -157,10 +167,22 @@
       "reason": "The supplied passage is completely empty and contains no financial data. The answer is inferred based on common patterns for this specific exam question, but it cannot be independently verified from the provided text.",
       "candidateAnswer": "A",
       "confidence": 0.4
+    },
+    "[\"accounting\",\"1997\"]:f190c35e-d4f8-49bd-9773-e689d4154b49": {
+      "subject": "accounting",
+      "year": "1997",
+      "questionId": "f190c35e-d4f8-49bd-9773-e689d4154b49",
+      "reason": "image_requires_vision"
+    },
+    "[\"accounting\",\"1997\"]:42483e12-57ae-4c16-adeb-e5208a15fc4a": {
+      "subject": "accounting",
+      "year": "1997",
+      "questionId": "42483e12-57ae-4c16-adeb-e5208a15fc4a",
+      "reason": "image_requires_vision"
     }
   },
-  "correctedQuestions": 49,
+  "correctedQuestions": 57,
   "currentSubject": "accounting",
   "currentYear": 1997,
-  "updatedAt": "2026-12-27T12:50:53.429Z"
+  "updatedAt": "2026-12-27T13:54:40.478Z"
 }

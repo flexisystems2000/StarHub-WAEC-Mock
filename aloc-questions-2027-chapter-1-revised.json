@@ -1678,7 +1678,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The business loss before Faruk's salary is ₦1,500. After allowing Faruk his salary of ₦9,000, the net loss to be shared is ₦1,500 + ₦9,000 = ₦10,500. This is divided between Faruk and Osawe in the profit-and-loss-sharing ratio of 3:7. Faruk's share is ₦10,500 × 3/10 = ₦3,150, and Osawe's share is ₦10,500 × 7/10 = ₦7,350. Therefore, the appropriate distribution is Faruk (₦3,150) and Osawe (₦7,350)."
   },
   {
     "id": "5c420151-d760-443e-acff-e0f47cae5884",
@@ -1731,7 +1732,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Share premium represents the excess amount received over the face value of shares issued. It may be used to write off the discount on the issue of shares and to pay the company's formation expenses. It cannot be used to pay dividends or to make loans to directors. Therefore, only statements i and iv are correct."
   },
   {
     "id": "1c0899f7-92dc-4c33-bb64-bbbd69dacd1e",
@@ -1784,7 +1786,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Share premium is the excess of the issue price over the nominal (par) value per share, multiplied by the number of shares issued. Nominal value = ₦1. Issue price = ₦2.50. Premium per share = ₦2.50 − ₦1.00 = ₦1.50. Total share premium = 50,000 shares × ₦1.50 = ₦75,000."
   },
   {
     "id": "f190c35e-d4f8-49bd-9773-e689d4154b49",
@@ -4329,7 +4332,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "waec"
+    "exam": "waec",
+    "explanation": "A dividend is the portion of a company's profit distributed to its shareholders. The other terms refer to different concepts: a premium is an amount paid above a nominal value, interest is a return for lending money, and an allotment is an issue of shares to applicants."
   },
   {
     "id": "39579277-43fb-499a-90dd-d316ac4334c3",
@@ -4382,7 +4386,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "waec"
+    "exam": "waec",
+    "explanation": "In the accounting cycle, a transaction originates from source documents (such as invoices or receipts), is then recorded chronologically in the journal, and finally posted to the ledger where it is classified by account. This sequence ensures proper documentation and organization of financial data."
   },
   {
     "id": "069189a1-fef0-4e52-965c-e90c672f946e",
@@ -4435,7 +4440,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "waec"
+    "exam": "waec",
+    "explanation": "When proper books of account are incomplete or missing, the double-entry system cannot be used to derive financial statements directly. In such cases (often referred to as Single Entry System), the capital at the beginning and end of a period is determined by preparing a Statement of Affairs. This statement lists all assets and liabilities to calculate net worth (Capital = Assets - Liabilities). Options A, B, and D rely on complete records or specific reconciliations that do not establish opening capital in the absence of full bookkeeping."
   },
   {
     "id": "9b017c87-1a33-44de-8ff1-6923c2d07ace",
@@ -4446,7 +4452,7 @@
       "C": "contingent liability",
       "D": "fictitious asset"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "A",
     "examType": "waec",
     "subject": "accounting",
     "year": 1997,
@@ -4487,7 +4493,8 @@
       "classificationConfidence": 0.9,
       "needsReview": true
     },
-    "exam": "waec"
+    "exam": "waec",
+    "explanation": "Rent receivable (often called accrued rent receivable) represents rent that has been earned by the landlord but not yet collected from the tenant. Because rent is normally billed and payable on a short-term, month-to-month basis (due within one year or the operating cycle), this amount is reported as a **current asset** on the landlord's balance sheet, alongside other short-term receivables such as accounts receivable and notes receivable. It is therefore not a liability (it is an amount owed *to* the landlord, not by the landlord), not a contingent liability (no uncertainty about the collectibility exists in the normal course of accrual accounting), and certainly not a fictitious (non-existent) asset — it is supported by a genuine rental arrangement and the right to receive the rent."
   },
   {
     "id": "375e0a4d-4d2b-4ccb-949d-5cc9f82277c6",
@@ -4540,7 +4547,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "waec"
+    "exam": "waec",
+    "explanation": "Depreciation of factory equipment is a factory overhead because it is an indirect production cost incurred for operating the factory and cannot be directly attributed to a specific unit of output. The other options are generally direct costs of production."
   },
   {
     "id": "39d63489-4b28-4226-92f8-0458f1fdac40",
