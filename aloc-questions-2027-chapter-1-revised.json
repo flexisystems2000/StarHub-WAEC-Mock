@@ -320,7 +320,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "When a liability is paid (e.g., an account payable settled in cash), cash (an asset) decreases because cash leaves the business, and the liability decreases because the obligation is discharged (with a corresponding decrease in the related expense and increase in equity, which does not change the direction of the asset/liability effect here). Therefore both assets and liabilities decrease. Option D is correct."
   },
   {
     "id": "1e21c8a2-3001-41c1-a824-bed023de1d5a",
@@ -373,7 +374,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Books of original entry, also known as journals (e.g., sales journal, purchases journal, cash receipts journal), are specifically designed for the initial recording of business transactions in chronological order before they are posted to the general ledger. Option B refers to adjusting entries which occur at period-end after trial balance preparation. Option C describes a procedural step or control rather than the primary function of the books themselves; while journals facilitate posting, their core purpose is recording. Option D refers to financial statements, not books of original entry."
   },
   {
     "id": "30baee23-8dab-4c06-9129-a2953186dd31",
@@ -426,7 +428,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "In accounting, 'posting' is the specific process of transferring journal entries (debits and credits) from the book of original entry (the journal) to their respective accounts in the general ledger. This step updates the account balances based on the transactions recorded."
   },
   {
     "id": "0988d9a0-0a68-4c6e-8cfb-399e71909658",
@@ -479,7 +482,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "A transposition error occurs when digits in a number are reversed or rearranged, such as writing ₦624 as ₦264. The digits 6 and 2 have been swapped."
   },
   {
     "id": "c2184876-47e7-4e63-926f-baa79d7c8d90",
@@ -2977,7 +2981,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "waec"
+    "exam": "waec",
+    "explanation": "A Receipts and Payments Account is a summary of cash transactions (receipts and payments) recorded during a specific period, similar to a bank statement. It starts with the opening balance of cash/bank and ends with the closing balance, which represents the 'cash in hand' or cash at bank available at that point. It does not distinguish between capital and revenue items, nor does it use accrual concepts like outstanding expenses or prepaid income. Therefore, it cannot show Net Profit (which requires an Income Statement), Surplus (which implies a comparison of receipts vs expenditures often used in non-profits but still requires adjustment for non-cash items to be meaningful as a surplus figure, whereas R&P just shows cash flow), or Gross Profit (which requires sales and cost of goods sold data). The final balancing figure explicitly reveals the remaining cash position."
   },
   {
     "id": "97b4c7bf-7332-4262-8021-9435e9ee4b81",
@@ -3082,7 +3087,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "waec"
+    "exam": "waec",
+    "explanation": "In partnership accounting, goodwill is formally recognized in the books when there is a change in the partnership structure that requires revaluation of the business, such as the admission of a new partner. Upon admission, goodwill may be recorded to reflect the value of the existing partners' efforts and reputation built prior to the new partner joining, ensuring the new partner compensates for this intangible value or that capital accounts are adjusted appropriately."
   },
   {
     "id": "4161acd9-0204-4538-8691-fe80b7243d8a",

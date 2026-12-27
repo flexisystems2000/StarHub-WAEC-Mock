@@ -12,18 +12,59 @@
         "f9d07919-6df9-416b-aacc-86b8babc6a9f": "68dfa3472ca6a13abb7c4810ebc407638ae65c54e570dbc7f4740f47317be447",
         "63c9cb3b-cdeb-44f1-b3f1-71435c88e5a7": "1996b253db5b7da7dacbb894084454d09c10676ac60acff37902070c2710310c",
         "44c1b469-094a-4b7b-b54b-81edb53ceddf": "07ae8aec3ffedce52cb6e0b2b7f2a8afc60abd197185e9d2f3cd6a7f40782aa6",
-        "c291e258-f159-433e-9ae8-4ef14f3d4444": "cb57f731734890a2ecc1ecb4270f494dcc4b60e8cec64ed63caed40253a0bf30"
+        "c291e258-f159-433e-9ae8-4ef14f3d4444": "cb57f731734890a2ecc1ecb4270f494dcc4b60e8cec64ed63caed40253a0bf30",
+        "0f58eaee-0739-4bf7-95b9-42cbe9aac735": "60deb1c89d5457a7d913640e96c68ad3d247ad731ba7eecb76a1fd87bc73023e",
+        "5c1ac0f8-d68a-4465-894c-cb2cd0562dfd": "f9f038eb5305c17d6a630cbe8ef04d8562e010c1ec765c22b749774de618b5bb",
+        "1e21c8a2-3001-41c1-a824-bed023de1d5a": "259c425e49b8c88ac559b2a464d3cd410263a8e307dfedb4d27b0d7b0b53451c",
+        "97b4c7bf-7332-4262-8021-9435e9ee4b81": "785e863a569faba6d3cabeb0adf05a76ff9664a3fda349a480af5355ff58045e",
+        "30baee23-8dab-4c06-9129-a2953186dd31": "c98603044df8610676a1767e968ab8580b570e978defae3b7b7e826c732e487f",
+        "ddf05102-3682-4bff-865c-ddeecb2b1e7f": "e9c6f2305c34c2517aa5fc3aefe6c0699c516c17a7e96c60d664ffbf7153fa3a",
+        "0988d9a0-0a68-4c6e-8cfb-399e71909658": "aaaf04878abd6439b3508622ce935cd0d2e511d728a4f58adefb6151d78d9073",
+        "4161acd9-0204-4538-8691-fe80b7243d8a": "30a5aec5b1140bffc3e36bf2f8fe9e421b654045709cc08dd58a856eb2fab522",
+        "c2184876-47e7-4e63-926f-baa79d7c8d90": "560a06ebe7ad6a2a6986b09d2d56b7526fc1d69b2a50606156ca5b35fba2ce7c",
+        "85ff6527-48e9-47af-9e5e-1d171e77811b": "ca0524a84560c2642b756696d6c91594aa6142d41024f17b20930f81972943bd"
       },
-      "corrected": 10,
+      "corrected": 16,
       "completed": false,
-      "lastCompletedQuestion": 10,
+      "lastCompletedQuestion": 20,
       "totalQuestions": 90,
-      "updatedAt": "2026-12-27T12:21:37.108Z"
+      "updatedAt": "2026-12-27T12:26:15.337Z"
     }
   },
-  "pending": {},
-  "correctedQuestions": 10,
+  "pending": {
+    "[\"accounting\",\"1997\"]:97b4c7bf-7332-4262-8021-9435e9ee4b81": {
+      "subject": "accounting",
+      "year": "1997",
+      "questionId": "97b4c7bf-7332-4262-8021-9435e9ee4b81",
+      "reason": "Textbooks sometimes list debenture interest among appropriations of profit; however, in standard company accounts treatment debenture interest is generally recognised as a finance expense/interest charge, and the clearest single example of appropriation of profit (distribution to owners) is the dividend.",
+      "candidateAnswer": "D",
+      "confidence": 0.82
+    },
+    "[\"accounting\",\"1997\"]:4161acd9-0204-4538-8691-fe80b7243d8a": {
+      "subject": "accounting",
+      "year": "1997",
+      "questionId": "4161acd9-0204-4538-8691-fe80b7243d8a",
+      "reason": "The term 'normal account' is ambiguous without additional context from a specific textbook. It most likely refers to an account with a standard/expected balance type, for which Machinery (a real asset account with a normal debit balance) is the best fit among the options.",
+      "candidateAnswer": "A",
+      "confidence": 0.55
+    },
+    "[\"accounting\",\"1997\"]:c2184876-47e7-4e63-926f-baa79d7c8d90": {
+      "subject": "accounting",
+      "year": "1997",
+      "questionId": "c2184876-47e7-4e63-926f-baa79d7c8d90",
+      "reason": "image_requires_vision"
+    },
+    "[\"accounting\",\"1997\"]:85ff6527-48e9-47af-9e5e-1d171e77811b": {
+      "subject": "accounting",
+      "year": "1997",
+      "questionId": "85ff6527-48e9-47af-9e5e-1d171e77811b",
+      "reason": "The passage is completely empty, making it impossible to solve the question independently or verify any option.",
+      "candidateAnswer": "A",
+      "confidence": 0.1
+    }
+  },
+  "correctedQuestions": 16,
   "currentSubject": "accounting",
   "currentYear": 1997,
-  "updatedAt": "2026-12-27T12:21:37.108Z"
+  "updatedAt": "2026-12-27T12:26:15.337Z"
 }
