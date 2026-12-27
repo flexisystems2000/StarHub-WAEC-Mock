@@ -2207,7 +2207,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Debenture interest is calculated as 5% of the ₦500,000 debenture capital: ₦500,000 × 5% = ₦25,000. The ordinary share capital, preference shares, and company profit do not affect the debenture interest calculation."
   },
   {
     "id": "8c3f30db-9968-461e-8299-c17c98611c75",
@@ -2260,7 +2261,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "A 10% dividend on 500,000 ordinary shares of ₦1 nominal value equals 500,000 × ₦1 × 10% = ₦50,000 in total. The dividend per share is ₦50,000 ÷ 500,000 = ₦0.10. Therefore, a shareholder with 200 shares receives 200 × ₦0.10 = ₦20."
   },
   {
     "id": "dd1b05f1-8634-4be1-bd62-80890bed3ff1",
@@ -2313,7 +2315,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Share premium (the excess of the issue price of shares over their face value) may be applied only toward the purposes permitted by law: writing off the discount/expenses connected with the issue of shares (i) and writing off the company's formation/preliminary expenses (iv). It cannot be used to pay dividends (iii), since payment of dividends out of the share premium account is prohibited, nor to give loans to directors (ii), which is neither a permitted use of share premium nor proper in general. Hence, 'i and iv only' is correct."
   },
   {
     "id": "0a8f65c1-330c-4e8a-995e-626e3f046a1b",
@@ -2527,7 +2530,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The cash remitted is the invoice par value less the 5% discount: ₦2,000 − (5% × ₦2,000) = ₦2,000 − ₦100 = ₦1,900. Therefore, the cash remitted to the head office is ₦1,900."
   },
   {
     "id": "1933d4f5-4fbb-4de0-a1a2-4fa5f1233fd9",
@@ -2580,7 +2584,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Departmental accounts are used to determine the profitability of individual departments within a business. This allows management to identify which department is performing best (advantage i). Additionally, by comparing performance metrics across departments, it fosters competition and encourages efficiency among managers (advantage iv). Departmental accounts do not directly calculate total business capital (ii) nor do they primarily serve to show sources of funding (iii), as these relate to overall balance sheet items rather than operational profit centers."
   },
   {
     "id": "588f7f0b-6634-4f7e-aa81-af6eca369974",
@@ -2686,7 +2691,8 @@
       "classificationConfidence": 0.8,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Governmental accounting systems are designed primarily to ensure accountability and provide useful information for decision-making. The ultimate goal (end result) is the generation of financial reports that are both timely and accurate, serving the needs of legislators (for budgeting and oversight) and the public (for transparency). While keeping records (A) is a process step, and providing info to investors (B) or evaluating public enterprises (D) may be secondary or specific contexts, the comprehensive end result defined in standard governmental accounting theory is the production of reliable reports for key stakeholders like legislators and citizens."
   },
   {
     "id": "d79f8bbb-763b-4527-a7a8-2e616baa84c9",

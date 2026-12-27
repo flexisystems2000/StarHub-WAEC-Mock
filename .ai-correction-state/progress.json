@@ -82,13 +82,23 @@
         "ec840ab7-f42d-4410-b8d7-b18a9343f329": "5826ec0557477188b40dbfb995c45d71861ce7feab27881db08585e9146bd763",
         "7d0db7b1-90d0-41d2-8a36-1d1af13906f6": "0074e2b5ec5d1f1b01cdbaeae1b51c8c242b8e7bb4a567b7e51e4f56215d801e",
         "78993651-9e5d-456b-9a35-4b3ea62caceb": "01ef6af0baac7550cbc11dab2a425fac6dba63fb860c099a4e1e09ac39ff6547",
-        "4e2aeac7-d506-4887-9cd7-b2b286da27c5": "78e1618173b0f0e9ffd25b47113fb3a83f0d6e9a24cddcb1a8a6f5ef3bd9213a"
+        "4e2aeac7-d506-4887-9cd7-b2b286da27c5": "78e1618173b0f0e9ffd25b47113fb3a83f0d6e9a24cddcb1a8a6f5ef3bd9213a",
+        "77d70155-90c5-4fd6-8f29-113f53084e86": "188864c43e8049be793860493f56c0b982b82c75cbeb865559d90806f6c4c3ed",
+        "8c3f30db-9968-461e-8299-c17c98611c75": "bbfe79390de6bb01a845be2af55f9507b2e0cd162742ec20487cb9a5ea1458eb",
+        "dd1b05f1-8634-4be1-bd62-80890bed3ff1": "4e329a8397bd1b50db50eba4803a3f7cbe6a549f102cff1b29607ba06cdcc72f",
+        "0a8f65c1-330c-4e8a-995e-626e3f046a1b": "3cdd84b01dc4e88668bd7343056046fc14e2a64d3b18ede2d3c0787ad73eff44",
+        "0eb16650-18af-451c-bb14-dcde4128980e": "a385a87a323cb14c22649e51502f86517325eb5646882052c300d60b4b4d75c7",
+        "be023039-3c3b-4249-b45d-1befe0434673": "ddee94739863a0afc234a66c61f6e6d4525ac295bb99f0239133ccabd24528a7",
+        "98db61c4-42bb-45bf-97ae-d26416d2b746": "dd0e3014aca6ed97df419f4f2f2a926423201a085e3ebda54b6cf573df2b443c",
+        "1933d4f5-4fbb-4de0-a1a2-4fa5f1233fd9": "c75d60bc63704080247cc4995ed9bcc78ebc1f3a2dc95469ece386bc2c471684",
+        "588f7f0b-6634-4f7e-aa81-af6eca369974": "04807af800c1d791f490a4b3f2eb752e38dbe5e1c87d9250698f3940598bd0df",
+        "ad93323d-089e-47a4-a7b5-5c1f66bee4aa": "d5976b9b6696835aff0f3c12d6d75ab8f9ecf80a78e3c9c72ebee2fc7f3e6f3d"
       },
-      "corrected": 62,
-      "completed": false,
-      "lastCompletedQuestion": 80,
+      "corrected": 68,
+      "completed": true,
+      "lastCompletedQuestion": 90,
       "totalQuestions": 90,
-      "updatedAt": "2026-12-27T14:02:29.092Z"
+      "updatedAt": "2026-12-27T14:04:48.219Z"
     }
   },
   "pending": {
@@ -225,10 +235,38 @@
       "year": "1997",
       "questionId": "b4399f50-e817-4134-b0a6-77e258cbcf3f",
       "reason": "image_requires_vision"
+    },
+    "[\"accounting\",\"1997\"]:0a8f65c1-330c-4e8a-995e-626e3f046a1b": {
+      "subject": "accounting",
+      "year": "1997",
+      "questionId": "0a8f65c1-330c-4e8a-995e-626e3f046a1b",
+      "reason": "The supplied passage contains no substantive facts beyond the subject 'accounting'; the answer is based on the wording of the question and the listed audit procedures.",
+      "candidateAnswer": "C",
+      "confidence": 0.88
+    },
+    "[\"accounting\",\"1997\"]:0eb16650-18af-451c-bb14-dcde4128980e": {
+      "subject": "accounting",
+      "year": "1997",
+      "questionId": "0eb16650-18af-451c-bb14-dcde4128980e",
+      "reason": "image_requires_vision"
+    },
+    "[\"accounting\",\"1997\"]:be023039-3c3b-4249-b45d-1befe0434673": {
+      "subject": "accounting",
+      "year": "1997",
+      "questionId": "be023039-3c3b-4249-b45d-1befe0434673",
+      "reason": "image_requires_vision"
+    },
+    "[\"accounting\",\"1997\"]:588f7f0b-6634-4f7e-aa81-af6eca369974": {
+      "subject": "accounting",
+      "year": "1997",
+      "questionId": "588f7f0b-6634-4f7e-aa81-af6eca369974",
+      "reason": "low_confidence_or_invalid_answer",
+      "candidateAnswer": "A",
+      "confidence": 0.85
     }
   },
-  "correctedQuestions": 62,
+  "correctedQuestions": 68,
   "currentSubject": "accounting",
   "currentYear": 1997,
-  "updatedAt": "2026-12-27T14:02:29.092Z"
+  "updatedAt": "2026-12-27T14:04:48.219Z"
 }
