@@ -818,7 +818,7 @@
       "C": "₦600",
       "D": "₦600"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "accounting",
     "year": 1997,
@@ -862,7 +862,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The calculation proceeds in two steps. First, apply the trade discount to determine the net invoice price: ₦800 - (25% of ₦800) = ₦800 - ₦200 = ₦600. Second, since the payment is made within the discount period (10 days), apply the cash discount term '2/10' to the net invoice price: 2% of ₦600 = ₦12. The final receipt amount is ₦600 - ₦12 = ₦576."
   },
   {
     "id": "54b62eff-df0e-43e0-9353-5828bda8162f",
@@ -873,7 +874,7 @@
       "C": "₦136,000",
       "D": "₦144,000"
     },
-    "correctAnswer": "C",
+    "correctAnswer": "B",
     "examType": "jamb",
     "subject": "accounting",
     "year": 1997,
@@ -915,7 +916,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The reported profit of ₦120,000 must be adjusted for both misclassifications. Revenue of ₦12,000 recorded as an expense understated profit, so add ₦12,000. Expenses of ₦4,000 recorded as revenue overstated profit, so subtract ₦4,000. Therefore, correct profit = ₦120,000 + ₦12,000 − ₦4,000 = ₦128,000."
   },
   {
     "id": "abaecf96-1055-4cb3-a166-b8319f47cd03",
@@ -969,7 +971,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Total expenses are calculated as Sales minus Cost of sale minus Net profit: ₦85,000 − ₦25,000 − ₦25,000 = ₦35,000. Therefore, the correct option is B."
   },
   {
     "id": "134a69af-3809-4da8-9f43-622ed54fa152",
@@ -1023,7 +1026,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The balance sheet total equals Total Assets, which must equal Total Liabilities plus Capital. Assets: Office machinery (₦9,000) + Stock of goods (₦1,550) + Debtors (₦275) + Cash at bank (₦5,075) = ₦15,900. Liabilities and Capital: Creditors (₦900) + Loan from Jumbo (₦2,000) + Capital (₦13,000) = ₦15,900. Both sides agree, confirming the balance sheet total is ₦15,900."
   },
   {
     "id": "664c9af2-5a65-459d-8dbf-ad2958bc0325",
@@ -1076,7 +1080,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Wages that are due but have not yet been paid represent expenses incurred in the current period that still require payment. They are recorded by recognizing an accrued expense and the related wages payable liability."
   },
   {
     "id": "e463d950-57e8-4c24-afaf-5ff741e95920",
@@ -3516,7 +3521,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "waec"
+    "exam": "waec",
+    "explanation": "A budget is defined as a financial plan of action expressed in monetary terms. It outlines expected revenues and expenditures over a specific period."
   },
   {
     "id": "0d52d948-ff97-48c0-b6e1-98fd1c523a0a",
@@ -3569,7 +3575,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "waec"
+    "exam": "waec",
+    "explanation": "Source documents are original records containing details of business transactions that serve as evidence for accounting entries. Debit notes, credit notes, and receipts are all primary source documents used to record specific aspects of sales (such as returns, allowances, or cash collections). The Sales Journal is a subsidiary book (or special journal) used to summarize and classify these transactions before posting them to the ledger; it is not a source document itself."
   },
   {
     "id": "30f20367-591d-409a-9e99-3c2ea556112e",
@@ -3687,7 +3694,7 @@
       "C": "book of original entry",
       "D": "double entry posting"
     },
-    "correctAnswer": "D",
+    "correctAnswer": "A",
     "examType": "waec",
     "subject": "accounting",
     "year": 1997,
@@ -3729,7 +3736,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "waec"
+    "exam": "waec",
+    "explanation": "In accounting terminology, a ledger is defined as the principal book or computer file for recording and totaling economic transactions measured in monetary units by account with subsequent debits and credits included in subsidiary journals. It is commonly referred to as the 'book of accounts' because it contains all individual asset, liability, equity, revenue, and expense accounts. Option C refers to the journal (book of original entry), where transactions are first recorded chronologically before being posted to the ledger."
   },
   {
     "id": "ae85e146-ae05-45d2-9fdf-fd47322241be",

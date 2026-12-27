@@ -32,13 +32,23 @@
         "0e8bb584-7c1c-4662-b7f1-a1e6f4deee2e": "a3e376ea99e40659aeb4c59de66ca3abf9720452eb952f4dd8ee975bc81066d7",
         "473d859d-cae7-43a9-a6cd-c6ef8cc65bc8": "f243cd46666129f413fa7a794d5cf0e9f98b69ce8a76ebfb5db70ca4ab75faa9",
         "c5676197-a010-4ea8-a31e-6bf8932b3adf": "10db3b87c0040c8acb874f90ecfe21d824e603f760fd57cac053ae66cab184b4",
-        "fb026c27-4e36-4cc7-8de0-12967a57cae7": "1b442297ce8909c77e9b92a59bbe11462c23025fe06a5c537fbd73809512c79f"
+        "fb026c27-4e36-4cc7-8de0-12967a57cae7": "1b442297ce8909c77e9b92a59bbe11462c23025fe06a5c537fbd73809512c79f",
+        "b91e52bc-cdd2-4676-895c-4ed9b6857e75": "3dc2ba4cff6b415b6fe10b4c50303961eb7a523063efe16281ccf2d0ebadb266",
+        "9426adb7-b910-42b9-8d81-b6f705a8dd16": "5cc1564c28b3fa1a82662452489d921a554ff93a2eba668e07e37dd8e04125fd",
+        "54b62eff-df0e-43e0-9353-5828bda8162f": "4afdc3cbdbb00865b49818e91f296266490abe004e6e1d8cdcb1b9f2988e23d6",
+        "0d52d948-ff97-48c0-b6e1-98fd1c523a0a": "824aef13ff828e0013f112334ca6a820a6544040628f8703593149d7be45430a",
+        "abaecf96-1055-4cb3-a166-b8319f47cd03": "1d969ff6e57ef29adfbac4d14e342ebe54c4162507edbdd125826f1d2432a8b8",
+        "30f20367-591d-409a-9e99-3c2ea556112e": "4dd3c5ec56d6791b7e666cabdd70aa8d2ec70d69069c3a6fb30d8638dadd291c",
+        "134a69af-3809-4da8-9f43-622ed54fa152": "4413274e8fbd13f6db6a23297eb184a8ef82e26906be8c1cc012274dc51af054",
+        "0d238467-7a9a-4fb3-a284-63cda0d0bfc3": "4a0ee89732115d30b0dda9b941937846414e10fb31c264889e5862a7c2d6bce3",
+        "664c9af2-5a65-459d-8dbf-ad2958bc0325": "c5c40df11aed5ee544c2017ee610b3be62a1aff441e58aeea3a3504b6fd2b749",
+        "27ead60d-3e20-42ff-9ce9-ae5443bc96c9": "de135663ee638445e1348f3c579fbb5e1a7a5ff0d05fc02b95f219d1122eb71c"
       },
-      "corrected": 24,
+      "corrected": 32,
       "completed": false,
-      "lastCompletedQuestion": 30,
+      "lastCompletedQuestion": 40,
       "totalQuestions": 90,
-      "updatedAt": "2026-12-27T12:31:51.782Z"
+      "updatedAt": "2026-12-27T12:40:02.189Z"
     }
   },
   "pending": {
@@ -87,10 +97,26 @@
       "reason": "The passage containing the financial data needed to compute the profit on sale was not provided, making independent calculation impossible.",
       "candidateAnswer": "A",
       "confidence": 0.1
+    },
+    "[\"accounting\",\"1997\"]:30f20367-591d-409a-9e99-3c2ea556112e": {
+      "subject": "accounting",
+      "year": "1997",
+      "questionId": "30f20367-591d-409a-9e99-3c2ea556112e",
+      "reason": "The passage contains no numerical data or context to solve the question. The answer is a guess due to missing information.",
+      "candidateAnswer": "A",
+      "confidence": 0.05
+    },
+    "[\"accounting\",\"1997\"]:0d238467-7a9a-4fb3-a284-63cda0d0bfc3": {
+      "subject": "accounting",
+      "year": "1997",
+      "questionId": "0d238467-7a9a-4fb3-a284-63cda0d0bfc3",
+      "reason": "The supplied passage contains no detailed accounting information, so the answer is based on the standard double-entry treatment of a branch-stock mark-up.",
+      "candidateAnswer": "C",
+      "confidence": 0.88
     }
   },
-  "correctedQuestions": 24,
+  "correctedQuestions": 32,
   "currentSubject": "accounting",
   "currentYear": 1997,
-  "updatedAt": "2026-12-27T12:31:51.782Z"
+  "updatedAt": "2026-12-27T12:40:02.189Z"
 }
