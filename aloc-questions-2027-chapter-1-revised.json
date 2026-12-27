@@ -1134,7 +1134,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The process of allocating the cost of an intangible asset over its useful life is called amortization."
   },
   {
     "id": "6ed67188-f529-4313-b424-61bbbab9a5e3",
@@ -1188,7 +1189,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The principal use of control accounts is to reconcile the aggregate balances in control accounts with the individual balances in subsidiary ledgers. Differences revealed by this reconciliation help identify and localize errors within the ledger. Control accounts do not primarily prevent fraud, increase sales, or record assets and liabilities."
   },
   {
     "id": "7a454ea8-91ec-4904-b3ce-74f5886ed2a5",
@@ -1242,7 +1244,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Credit sales are recorded as increases in trade receivables (debtors). In the absence of a sales day book or sales account, credit sales can be computed by reconstructing the debtors control account. The balancing figure that makes the debits equal the credits in the debtors control account represents the credit sales for the period."
   },
   {
     "id": "68217614-9425-4940-92e0-cca85ffd7b13",
@@ -1297,7 +1300,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Discount allowed is an expense to the seller. When a customer pays early and takes a discount, the amount they pay into the bank (or cash) is less than the original invoice amount recorded in the Sales Ledger Control Account (SLCA). The SLCA tracks total amounts owed by debtors. Since the debtor's obligation is reduced by both the payment received AND the discount granted, but only the payment hits the bank/cash side of the double entry against the SLCA directly as a reduction via receipt, the discount itself also reduces the balance due from that specific debtor. Therefore, the net effect on the aggregate balance of the Sales Ledger Control Account is a decrease compared to if no discount had been given (where the full invoice amount would have remained outstanding until paid). Specifically, when recording the settlement: Dr Bank (amount paid), Dr Discount Allowed (expense), Cr Sales Ledger Control Account (total invoice value). This credits the SLCA with the full invoice amount, thereby decreasing its debit balance more significantly than just the cash receipt alone would imply if one were looking only at cash flow vs receivables. Wait, let's re-evaluate standard accounting logic. \n\nStandard Entry for payment with discount:\nDr Cash/Bank [Amount Received]\nDr Discount Allowed [Expense]\nCr Accounts Receivable / Sales Ledger Control Account [Total Invoice Amount]\n\nThe Credit to the Sales Ledger Control Account equals the Total Invoice Amount. Without discount, the Credit would equal the Amount Received (which equals Total Invoice Amount upon final payment). However, 'discount allowed' happens *before* or *at* the time of partial/full settlement. The key is comparing the state of the ledger.\nActually, the question asks for the \"net effect... on the accounts\". Let's look at the options again.\nOption A: Decrease in closing balance of sales ledger control account. If discounts are allowed, debtors pay off their debts faster or for less money? No, they pay the remaining balance. But crucially, the act of allowing a discount means we write off part of the receivable. We Debit Discount Expense and Credit the Receivable (SLCA). This action directly reduces the balance of the SLCA. If we didn't allow the discount, that portion of the receivable would stay on the books until collected (assuming it was collectible). By granting the discount, we reduce the asset (Receivables/SLCA) immediately without receiving cash for that portion. Thus, the SLCA balance decreases more rapidly/totally because some assets are converted to expenses rather than cash, effectively removing them from the receivable pool. So, relative to a scenario where no discount is given (and perhaps the full amount is eventually collected), the immediate recognition of discount allowed reduces the carrying value of the receivables (SLCA).\n\nLet's check other options.\nB: Increase in net profit. Discount allowed is an EXPENSE. Expenses reduce net profit. So B is incorrect.\nC: Increase in the value of sales. Discount allowed does not affect the gross sales figure recorded initially. It is a contra-revenue or expense depending on presentation, but usually treated as an operating expense (Selling & Distribution) in many jurisdictions or deducted from revenue in others. Regardless, it doesn't *increase* sales; if anything, net sales might be lower if presented as a deduction, but definitely not increased. So C is incorrect.\nD: Decrease in the value of purchases. Discount allowed relates to SALES (credit sales). Purchases relate to buying goods. Discount ALLOWED is what WE give to CUSTOMERS. Discount RECEIVED is what suppliers give US. So D refers to the wrong side of the transaction. Incorrect.\n\nTherefore, A is the only plausible answer. Granting a discount reduces the amount owed by the customer. In the double-entry system, this reduction is credited to the Sales Ledger Control Account (reducing the debit balance) and debited to Discount Allowed (an expense). Consequently, the balance of the Sales Ledger Control Account decreases."
   },
   {
     "id": "30e20f1c-3e17-4c4b-9770-5260a65316ff",
@@ -1350,7 +1354,8 @@
       "classificationConfidence": 0.6,
       "needsReview": true
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The creditors account reconciles as follows: opening creditors ₦4,600 + credit purchases − cash paid ₦26,500 − discounts received ₦130 = closing creditors ₦5,250. Therefore, purchases = ₦26,500 + ₦130 + (₦5,250 − ₦4,600) = ₦27,280."
   },
   {
     "id": "4b8d09d5-e3ab-4dd2-9b8e-3246c0f7e75c",
@@ -3789,7 +3794,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "waec"
+    "exam": "waec",
+    "explanation": "In accounting, accounts are classified into two main categories: real accounts and nominal accounts. Real accounts relate to assets (tangible or intangible physical items), liabilities, and equity. They appear on the Balance Sheet and their balances are carried forward to the next accounting period. Nominal accounts relate to expenses, losses, gains, and income; they appear on the Income Statement and are closed at the end of the period. Therefore, a real account is defined by its relationship to physical tangible items (assets) or other balance sheet elements, distinguishing it from nominal accounts."
   },
   {
     "id": "bed1e74c-7647-4ab5-80ba-7648f805ed77",
@@ -3841,7 +3847,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "waec"
+    "exam": "waec",
+    "explanation": "In accounting, a fictitious item (or fictitious asset) is one that has no real existence or tangible value. The term 'fictitious' literally means not real or existing only in imagination. Therefore, an item is fictitious because it does not exist as a real asset."
   },
   {
     "id": "b0a6544b-d1ac-4938-9f62-6bfa5531f0bc",
@@ -3852,7 +3859,7 @@
       "C": "P.Z. Plc Account",
       "D": "Cash Account"
     },
-    "correctAnswer": "C",
+    "correctAnswer": "D",
     "examType": "waec",
     "subject": "accounting",
     "year": 1997,
@@ -3893,7 +3900,8 @@
       "classificationConfidence": 0.9,
       "needsReview": true
     },
-    "exam": "waec"
+    "exam": "waec",
+    "explanation": "In accounting, personal accounts are those that record transactions with individuals, firms, or companies. 'Bolaji Account' (an individual) and 'P.Z. Plc Account' (a company) are clearly personal accounts. The 'Drawings Account' represents withdrawals by the owner and is treated as a personal account because it relates to the proprietor. The 'Cash Account' records cash receipts and payments and is classified as a real account, not a personal account."
   },
   {
     "id": "3a4b2af0-9c71-4408-8243-8bc658e5ba02",
@@ -3998,7 +4006,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "waec"
+    "exam": "waec",
+    "explanation": "A cash discount is a reduction in the price of goods granted to customers for prompt payment or received from suppliers for early settlement. In accounting, this transaction relates to financial management rather than the core trading activities (buying and selling of goods). Therefore, Cash Discount Allowed (expense) and Cash Discount Received (income) are recorded as items in the Profit and Loss Account."
   },
   {
     "id": "335aaac3-fa0e-47bf-8468-e5eba307f93f",

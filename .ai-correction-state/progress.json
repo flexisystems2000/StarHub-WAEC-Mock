@@ -42,13 +42,23 @@
         "134a69af-3809-4da8-9f43-622ed54fa152": "4413274e8fbd13f6db6a23297eb184a8ef82e26906be8c1cc012274dc51af054",
         "0d238467-7a9a-4fb3-a284-63cda0d0bfc3": "4a0ee89732115d30b0dda9b941937846414e10fb31c264889e5862a7c2d6bce3",
         "664c9af2-5a65-459d-8dbf-ad2958bc0325": "c5c40df11aed5ee544c2017ee610b3be62a1aff441e58aeea3a3504b6fd2b749",
-        "27ead60d-3e20-42ff-9ce9-ae5443bc96c9": "de135663ee638445e1348f3c579fbb5e1a7a5ff0d05fc02b95f219d1122eb71c"
+        "27ead60d-3e20-42ff-9ce9-ae5443bc96c9": "de135663ee638445e1348f3c579fbb5e1a7a5ff0d05fc02b95f219d1122eb71c",
+        "e463d950-57e8-4c24-afaf-5ff741e95920": "3b78df83965b999fd3a378427bd88b45be2158ca0de020cbacb6259a875120be",
+        "ae85e146-ae05-45d2-9fdf-fd47322241be": "bc6c76cd9c79c1c47b0333de95ff4fb65b4b336e8214b1a421baee1f87c20d61",
+        "6ed67188-f529-4313-b424-61bbbab9a5e3": "58e6d05e30a0f0be33df13e4637df4c3e437f2fb4bed2a10304c2c75014ca88e",
+        "bed1e74c-7647-4ab5-80ba-7648f805ed77": "e36baf83367ea4d1e29f54a33ac34bf98b11eecf7553d0a3495927928a3d0646",
+        "7a454ea8-91ec-4904-b3ce-74f5886ed2a5": "a6abfccd30a419b41473acdfc027f3d39c243e83cc1813916bdc37eb5536f641",
+        "b0a6544b-d1ac-4938-9f62-6bfa5531f0bc": "a08f923a0c67e0befff9ee9feebb3863e64b30ddb42db1249c9ec2c18a48149f",
+        "68217614-9425-4940-92e0-cca85ffd7b13": "8b0a363fe38c8f7e1b01119b562c0a8714e4ef0fe45ac292f7641ddee28f5bf6",
+        "3a4b2af0-9c71-4408-8243-8bc658e5ba02": "8bc2946c90b39bf4103da9046303eb6d3684761022f6c7b8c08a4e5d54f5a281",
+        "30e20f1c-3e17-4c4b-9770-5260a65316ff": "b277bc16c078ed4843fc1b50a6043821654dbf3a0c58851647fda86a1a1432f3",
+        "c65c3875-7eff-46ca-a7fc-d09b26a639a9": "04039c7938c72c6ab75e39cb7370921162a3a7ac95fd2261181e500ba47bfdf2"
       },
-      "corrected": 32,
+      "corrected": 41,
       "completed": false,
-      "lastCompletedQuestion": 40,
+      "lastCompletedQuestion": 50,
       "totalQuestions": 90,
-      "updatedAt": "2026-12-27T12:40:02.189Z"
+      "updatedAt": "2026-12-27T12:45:16.551Z"
     }
   },
   "pending": {
@@ -113,10 +123,18 @@
       "reason": "The supplied passage contains no detailed accounting information, so the answer is based on the standard double-entry treatment of a branch-stock mark-up.",
       "candidateAnswer": "C",
       "confidence": 0.88
+    },
+    "[\"accounting\",\"1997\"]:3a4b2af0-9c71-4408-8243-8bc658e5ba02": {
+      "subject": "accounting",
+      "year": "1997",
+      "questionId": "3a4b2af0-9c71-4408-8243-8bc658e5ba02",
+      "reason": "The supplied passage is empty, so the answer relies on standard accounting definitions of a provision (an expense of uncertain amount); D is the only option describing uncertainty of amount.",
+      "candidateAnswer": "D",
+      "confidence": 0.82
     }
   },
-  "correctedQuestions": 32,
+  "correctedQuestions": 41,
   "currentSubject": "accounting",
   "currentYear": 1997,
-  "updatedAt": "2026-12-27T12:40:02.189Z"
+  "updatedAt": "2026-12-27T12:45:16.551Z"
 }
