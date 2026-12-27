@@ -1,0 +1,29 @@
+{
+  "version": 2,
+  "groups": {
+    "[\"accounting\",\"1997\"]": {
+      "done": {
+        "e328a1cb-c77b-43d6-aae1-753de17a3a57": "b6ec23e836bbd8e240d389bf4ac10225247afe8ba2fa7fd456ad5be929ee1d72",
+        "d79f8bbb-763b-4527-a7a8-2e616baa84c9": "608c81e9a381a203f7f5a020589c1d09c47ab7378b7f2b225594598ab1ffe5e4",
+        "4c4fb947-ff17-4650-81fc-d6a81e0d8451": "8891417f08e932b626ea321ff2da99fbfdf5e42dc0e466b65fe122f3945fcf49",
+        "d0887516-dd86-4723-9a82-387ab58f7fda": "aa499dea227d2e1dd009e3d315fccca399f51f6fa214180cf4f01620796ea603",
+        "bda9b7ce-cabf-44de-9f71-51bbd79880e8": "80660ae52b110e03f5871ca6292ac729574d4e5252b93a187d5025bdad6b402e",
+        "d8415ff3-e4c2-40df-818f-49cab5b1e8d6": "ae5a148d4689d1b4964bc35b3df23ec1bac084e3292d344d431f9f669d2cdba6",
+        "f9d07919-6df9-416b-aacc-86b8babc6a9f": "68dfa3472ca6a13abb7c4810ebc407638ae65c54e570dbc7f4740f47317be447",
+        "63c9cb3b-cdeb-44f1-b3f1-71435c88e5a7": "1996b253db5b7da7dacbb894084454d09c10676ac60acff37902070c2710310c",
+        "44c1b469-094a-4b7b-b54b-81edb53ceddf": "07ae8aec3ffedce52cb6e0b2b7f2a8afc60abd197185e9d2f3cd6a7f40782aa6",
+        "c291e258-f159-433e-9ae8-4ef14f3d4444": "cb57f731734890a2ecc1ecb4270f494dcc4b60e8cec64ed63caed40253a0bf30"
+      },
+      "corrected": 10,
+      "completed": false,
+      "lastCompletedQuestion": 10,
+      "totalQuestions": 90,
+      "updatedAt": "2026-12-27T12:21:37.108Z"
+    }
+  },
+  "pending": {},
+  "correctedQuestions": 10,
+  "currentSubject": "accounting",
+  "currentYear": 1997,
+  "updatedAt": "2026-12-27T12:21:37.108Z"
+}

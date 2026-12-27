@@ -50,7 +50,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The primary objective of financial accounting is to provide relevant, reliable, and comparable information about a company's economic resources, obligations, and performance. This information is essential for existing and potential investors, lenders, and other creditors in making decisions about providing resources to the entity (e.g., buying/selling equity or debt). While accounting does play a societal role and offers career opportunities, these are secondary benefits or outcomes rather than the fundamental purpose of the discipline itself. Gross profit is just one specific metric among many, not the overarching reason for studying the field."
   },
   {
     "id": "4c4fb947-ff17-4650-81fc-d6a81e0d8451",
@@ -103,7 +104,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "In preparing accounting records, the owner and the business are treated as separate legal entities. This distinction ensures that the business's assets, liabilities, income, and expenses are recorded separately from the owner's personal transactions."
   },
   {
     "id": "bda9b7ce-cabf-44de-9f71-51bbd79880e8",
@@ -156,7 +158,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Creditors are primarily concerned with the ability of a company to repay its debts. This requires assessing whether the company has sufficient liquid assets (cash or near-cash) to meet short-term obligations as they fall due. Therefore, creditors use accounting information to assess a company's liquidity and solvency."
   },
   {
     "id": "f9d07919-6df9-416b-aacc-86b8babc6a9f",
@@ -209,7 +212,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "In accounting, source documents are the original records that provide evidence of transactions. They are generated when firms enter into business transactions with others (e.g., sales invoices, purchase orders, receipts). Journals are books used to record these transactions after analyzing the source documents. Invoices are a specific type of source document, but not all source documents are invoices. Purchase documents is not a standard term for the general category."
   },
   {
     "id": "44c1b469-094a-4b7b-b54b-81edb53ceddf",
@@ -262,7 +266,8 @@
       "classificationConfidence": 0.4,
       "needsReview": true
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "When a buyer returns goods to the seller (e.g., due to damage or defect), the seller's liability to the buyer decreases, or equivalently, the amount owed by the buyer to the seller decreases. To record this reduction in the accounts receivable balance for the buyer, the seller issues a credit note. This document acknowledges the return and adjusts the financial records accordingly."
   },
   {
     "id": "0f58eaee-0739-4bf7-95b9-42cbe9aac735",
@@ -2704,7 +2709,8 @@
       "classificationConfidence": 0.9,
       "needsReview": true
     },
-    "exam": "waec"
+    "exam": "waec",
+    "explanation": "In double-entry bookkeeping, every transaction must have equal debits and credits. When a discrepancy arises that prevents the trial balance from agreeing (i.e., total debits do not equal total credits), but the specific error has not yet been identified or corrected, the difference is temporarily posted to a suspense account. This action forces the trial balance to agree, allowing other financial statements to be prepared while the investigation into the original error continues."
   },
   {
     "id": "d0887516-dd86-4723-9a82-387ab58f7fda",
@@ -2756,7 +2762,8 @@
       "classificationConfidence": 0.9,
       "needsReview": true
     },
-    "exam": "waec"
+    "exam": "waec",
+    "explanation": "The correction entry 'Debit Purchases, Credit Suspense' implies that the original error resulted in an understatement of expenses (Purchases) and a corresponding imbalance where the debit side was less than the credit side (or vice versa depending on how suspense is used). Specifically, if purchases were undercast (totalled incorrectly as lower than actual), the debit to the Purchases account would be too small. To correct this, we need to increase the Purchases debit. Since the trial balance didn't match due to this one-sided error (undercasting affects only the total column, not individual entries usually, but in the context of exam questions about 'Suspense', it often refers to errors affecting the agreement of the Trial Balance). \n\nLet's analyze the mechanics:\n1. **Under casting of purchases**: This means the total figure written down for purchases is less than the sum of the individual items. When posting to the ledger, the Purchases Account is debited with this smaller amount. The Credit side (e.g., Accounts Payable or Cash/Bank) might have been posted correctly based on invoices, or the discrepancy creates an imbalance. If the Purchase Journal total is undercast, the Debit to Purchases is too low. The Trial Balance will show Credits > Debits. To fix the imbalance, a Suspense Account is credited (to make up the missing debit value temporarily? No, wait. If Debits < Credits, you Debit Suspense to balance. Then to correct the specific error, you Debit Purchases and Credit Suspense).\n   - Step 1: Error occurs. Purchases Dr is too low. TB doesn't agree. Cr > Dr.\n   - Step 2: Open Suspense. Dr Suspense, Cr ? No, to balance TB when Dr < Cr, you add to Dr side. So Dr Suspense.\n   - Wait, standard procedure: If TB does not agree, find difference. If Debits are less than Credits by X, you Debit Suspense by X.\n   - Correction: We know Purchases should be higher by X. So we Debit Purchases by X. And we remove the temporary plug from Suspense. Since Suspense was Debited, we now Credit Suspense by X.\n   - Resulting Correction Entry: Dr Purchases, Cr Suspense.\n   - This matches the question exactly.\n\n2. **Over casting of purchases**: Total is too high. Purchases Dr is too high. Dr > Cr. Suspense is Credited to balance. Correction requires reducing Purchases Dr (Cr Purchases) and removing Suspense Cr (Dr Suspense). Entry: Cr Purchases, Dr Suspense. Incorrect.\n\n3. **Original entry**: Vague. Usually refers to wrong account entirely or reversal. Doesn't specifically lead to this pattern without more info.\n\n4. **Transportation of returns outwards**: Returns Outwards is a Contra-Purchase account (Credit balance). Errors here affect Returns Outwards, not directly Purchases via simple casting unless specified. Under/over casting of *Returns* would affect Returns account. The question specifies correcting *Purchases Account*. Therefore, the error must relate to the recording/casting of the Purchases themselves.\n\nThus, Option A is the correct cause."
   },
   {
     "id": "d8415ff3-e4c2-40df-818f-49cab5b1e8d6",
@@ -2808,7 +2815,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "waec"
+    "exam": "waec",
+    "explanation": "Subscription received in advance represents money collected by a non-profit organization for services (membership benefits) that have not yet been provided. Under accrual accounting principles, this creates an obligation to provide future services or refund the amount if membership is terminated. Therefore, it is recognized as a liability on the Balance Sheet. Since subscriptions typically cover periods of one year or less, they are classified as Current Liabilities."
   },
   {
     "id": "63c9cb3b-cdeb-44f1-b3f1-71435c88e5a7",
@@ -2861,7 +2869,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "waec"
+    "exam": "waec",
+    "explanation": "In accounting, subsidiary books (or special journals) are used to classify transactions by type. The Sales Day Book (also known as the Sales Journal or Credit Sales Journal) is specifically designed to record all sales of goods on credit. Cash sales are recorded in the Cash Book, and sales of fixed assets are typically recorded directly in the journal proper or specific asset disposal accounts, not in the standard trading inventory sales book."
   },
   {
     "id": "c291e258-f159-433e-9ae8-4ef14f3d4444",
@@ -2914,7 +2923,8 @@
       "classificationConfidence": 0.8,
       "needsReview": false
     },
-    "exam": "waec"
+    "exam": "waec",
+    "explanation": "Capital expenditure refers to funds used by a government to acquire, upgrade, and maintain physical assets such as property, buildings, technology, or equipment. These items have a useful life extending beyond one year and are recorded on the balance sheet as fixed assets rather than being expensed immediately in the income statement. Beds (A), theatre equipment (B), and incubators (C) are durable medical devices and furniture with long-term utility, classifying them as capital expenditures. Drugs (D), however, are consumable supplies that are typically used up within a short period (often less than a year). Therefore, they are classified as revenue expenditure (operating expenses), not capital expenditure."
   },
   {
     "id": "5c1ac0f8-d68a-4465-894c-cb2cd0562dfd",
