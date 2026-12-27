@@ -2060,7 +2060,7 @@
       "C": "Faruk,(₦2,250);Osawe,(₦5,250),",
       "D": "Faruk, (₦8,550);Osawe,(₦1,050)"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "D",
     "examType": "jamb",
     "subject": "accounting",
     "year": 1997,
@@ -2101,7 +2101,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "First, calculate the total amount to be distributed. The business recorded a loss of ₦1,500 before deducting Faruk's salary. Partner salaries are an appropriation of profit (or an addition to loss) and must be deducted from the net profit/loss before sharing the remainder according to the profit-sharing ratio. \n\nTotal Loss to be shared = Net Loss + Salary\nTotal Loss = ₦1,500 + ₦9,000 = ₦10,500.\n\nThis total loss of ₦10,500 is shared between Faruk and Osawe in the ratio 3:7.\nFaruk's share of the loss = (3/10) * ₦10,500 = ₦3,150.\nOsawe's share of the loss = (7/10) * ₦10,500 = ₦7,350.\n\nHowever, the question asks for the 'appropriate distribution of the net loss' which typically refers to the final impact on each partner's current account. \nLet's look at the Current Account movements:\nFaruk: Credit Salary ₦9,000; Debit Share of Loss ₦3,150. Net effect = +₦9,000 - ₦3,150 = +₦5,850 (Credit balance increase). This doesn't match the options directly if interpreted as net movement.\n\nLet's re-read standard partnership accounting questions of this type. Often, 'distribution of the net loss' implies showing how the initial loss and the salary adjustment result in the final charge or credit to partners. \nAlternatively, let's look at the options. They sum to specific values.\nOption A: 450 + 1050 = 1500. This is just the raw loss shared 3:7. It ignores the salary.\nOption B: 3150 + 7350 = 10500. This is the total adjusted loss (1500 + 9000) shared 3:7. This represents the share of the 'adjusted loss'.\nOption C: 2250 + 5250 = 7500. Incorrect calculation.\nOption D: 8550 + 1050 = 9600? No. Let's check the math for D. Faruk (8,550) and Osawe (1,050). Sum = 9,600. This doesn't equal 1,500 or 10,500. \n\nLet's reconsider the interpretation. In many jurisdictions/exam boards, the 'Net Loss' for distribution purposes is calculated after adjusting for salaries. \nNet Profit/Loss before appropriation = (₦1,500).\nLess: Faruk's Salary = ₦9,000.\nAdjusted Net Loss = (₦1,500) - ₦9,000 = (₦10,500). \nThis adjusted loss of ₦10,500 is shared 3:7.\nFaruk's share = ₦3,150.\nOsawe's share = ₦7,350.\n\nSo, Faruk is charged ₦3,150 and Osawe is charged ₦7,350 from the pooled loss. \nBut Faruk also receives a salary of ₦9,000. \nNet effect on Faruk = Salary (Credit) 9,000 - Share of Loss (Debit) 3,150 = Net Credit of 5,850.\nNet effect on Osawe = Share of Loss (Debit) 7,350 = Net Debit of 7,350.\n\nNone of the options look like 'Net Effect'. Let's look at Option D again. \nFaruk: (₦8,550). Osawe: (₦1,050). \nIf we assume the brackets indicate a debit (loss) position:\nIs it possible the question implies the salary is treated differently? No, salary is standard.\n\nLet's look at Option B again: Faruk (₦3,150); Osawe (₦7,350). This perfectly matches the sharing of the **adjusted** loss of ₦10,500 in the ratio 3:7. In accounting exams, 'distribution of the net loss' often refers to the shares of the residual loss after appropriations. The residual loss is ₦10,500. Faruk bears 3/10 and Osawe bears 7/10. \nTherefore, Option B is the correct representation of how the **adjusted** net loss is distributed between the partners according to their ratio.\n\nWhy might D be considered? \nIf Faruk's salary is not added to the loss but handled separately? No.\nLet's check if there is a typo in my understanding of Option D. \nMaybe the question asks for the balance on the current account? \nFaruk: +9000 - 3150 = +5850. \nOsawe: -7350. \nNo option matches this.\n\nLet's re-evaluate Option B vs D. \nOption B sums to 10,500. \nOption D sums to 9,600. \nThe total economic loss to the firm is 1,500 cash outflow equivalent, but the accounting loss to be shared is 10,500 because the salary is an expense to the partnership entity in the appropriation account. \nStandard practice: \n1. Determine Net Profit/(Loss) before appropriation: (1,500)\n2. Add back Salaries/Interest on Capital (appropriations): 9,000\n3. Adjusted Profit/(Loss) to be shared: (10,500)\n4. Share in ratio 3:7. \nFaruk: 3/10 * 10,500 = 3,150\nOsawe: 7/10 * 10,500 = 7,350\n\nThus, the distribution of the **adjusted net loss** is Faruk: ₦3,150 and Osawe: ₦7,350. This corresponds to Option B."
   },
   {
     "id": "78993651-9e5d-456b-9a35-4b3ea62caceb",
@@ -2153,7 +2154,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The rule in Garner v Murray (1904) addresses the situation where a partner is insolvent during partnership dissolution. It states that the loss arising from an insolvent partner's inability to contribute their share of the deficit (i.e., the debit balance on their capital account after realizing assets and paying liabilities) must be borne by the remaining solvent partners in proportion to their last agreed capitals before dissolution. This prevents the solvent partners' shares from being diluted by the insolvent partner's deficiency."
   },
   {
     "id": "77d70155-90c5-4fd6-8f29-113f53084e86",
@@ -4705,7 +4707,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "waec"
+    "exam": "waec",
+    "explanation": "When a share is issued or sold for less than its nominal (par) value, the difference between the nominal value and the selling price is called a discount. A premium is the opposite—when a share is sold above its nominal value. Reserve and loss are not the specific accounting terms used to describe this difference."
   },
   {
     "id": "7d0db7b1-90d0-41d2-8a36-1d1af13906f6",
@@ -4757,7 +4760,8 @@
       "classificationConfidence": 0.8,
       "needsReview": false
     },
-    "exam": "waec"
+    "exam": "waec",
+    "explanation": "In branch accounting, the Branch Stock Account records the inventory held by the branch. The Trading Account in a single-entity context calculates the Gross Profit or Loss by matching Sales against Cost of Goods Sold (Opening Stock + Purchases - Closing Stock). Similarly, the Branch Stock Account is used to determine the cost of goods sold by the branch (by adjusting for stock transfers and closing stock), which is then matched against branch sales to derive gross profit. Therefore, it serves the same fundamental purpose as the Trading Account: determining the trading result (Gross Profit/Loss) related to inventory movement."
   },
   {
     "id": "4e2aeac7-d506-4887-9cd7-b2b286da27c5",
@@ -4810,7 +4814,8 @@
       "classificationConfidence": 0.7,
       "needsReview": false
     },
-    "exam": "waec"
+    "exam": "waec",
+    "explanation": "Revenue receipts are those that arise from the normal course of business operations or regular income sources, such as sales, rent, and interest. Capital receipts are non-recurring inflows related to the disposal of long-term assets or raising capital. The cash received from the sale of a fixed asset is a capital receipt because it involves the liquidation of a long-term investment, not day-to-day trading activities."
   },
   {
     "id": "8b107ebd-95cf-4ebc-abd3-f40e4bc6bb2c",

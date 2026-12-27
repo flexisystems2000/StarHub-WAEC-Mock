@@ -72,13 +72,23 @@
         "f190c35e-d4f8-49bd-9773-e689d4154b49": "38dbc97179fff6dc71b71881e37991c3dd75f317ae44e6f59c0eee9269d328b7",
         "9b017c87-1a33-44de-8ff1-6923c2d07ace": "b3376e25453b98e65285d11e8f42112bc78a24d9d8828596bfdef43f618f8c01",
         "42483e12-57ae-4c16-adeb-e5208a15fc4a": "d57ab2eb2ca2e753afcc81fad19e4219a1b6c28356583add4f4be50348d9fc46",
-        "375e0a4d-4d2b-4ccb-949d-5cc9f82277c6": "9e7ac9f1cc2fa8df4da29f1cd6e78ac6b7ccfde8d9ed94f9cf4ebe3465ab95ba"
+        "375e0a4d-4d2b-4ccb-949d-5cc9f82277c6": "9e7ac9f1cc2fa8df4da29f1cd6e78ac6b7ccfde8d9ed94f9cf4ebe3465ab95ba",
+        "64bd72cb-c081-4b43-8b57-fcacd96e606e": "4bdb3a6840f6e026b9d69ed9cadd5a36facf3315c1e0e91575aa29daaf1a9e79",
+        "39d63489-4b28-4226-92f8-0458f1fdac40": "2745ef603242484871367cf89b7db56e4a03245785224b04fee1468ecbc89a8f",
+        "52a0eedb-6f62-4b1f-a284-cbdba7c0b139": "2281925974e835c262e5ecbabcfc7df2f3235a3982b5552d40f797d7f6a34bdf",
+        "ee4f9842-ba52-4d54-9dd1-1e1decc4ed8a": "4e6bac8a5397ce70cd62db961bfd5e3661a9a425de6041c0e8046b57fdfd6332",
+        "b4399f50-e817-4134-b0a6-77e258cbcf3f": "bed665e904c466d601fb4cc31b87fbba5a86f355dd3fd53714c305225c5d518f",
+        "700153c9-3cbb-4606-b74a-d7d9baa0c4b5": "b10f269d3d4e088ed0c4a1b0e029ad8bf997e96b2a22f465dcdabc3e8fec4633",
+        "ec840ab7-f42d-4410-b8d7-b18a9343f329": "5826ec0557477188b40dbfb995c45d71861ce7feab27881db08585e9146bd763",
+        "7d0db7b1-90d0-41d2-8a36-1d1af13906f6": "0074e2b5ec5d1f1b01cdbaeae1b51c8c242b8e7bb4a567b7e51e4f56215d801e",
+        "78993651-9e5d-456b-9a35-4b3ea62caceb": "01ef6af0baac7550cbc11dab2a425fac6dba63fb860c099a4e1e09ac39ff6547",
+        "4e2aeac7-d506-4887-9cd7-b2b286da27c5": "78e1618173b0f0e9ffd25b47113fb3a83f0d6e9a24cddcb1a8a6f5ef3bd9213a"
       },
-      "corrected": 57,
+      "corrected": 62,
       "completed": false,
-      "lastCompletedQuestion": 70,
+      "lastCompletedQuestion": 80,
       "totalQuestions": 90,
-      "updatedAt": "2026-12-27T13:54:40.478Z"
+      "updatedAt": "2026-12-27T14:02:29.092Z"
     }
   },
   "pending": {
@@ -179,10 +189,46 @@
       "year": "1997",
       "questionId": "42483e12-57ae-4c16-adeb-e5208a15fc4a",
       "reason": "image_requires_vision"
+    },
+    "[\"accounting\",\"1997\"]:64bd72cb-c081-4b43-8b57-fcacd96e606e": {
+      "subject": "accounting",
+      "year": "1997",
+      "questionId": "64bd72cb-c081-4b43-8b57-fcacd96e606e",
+      "reason": "The options exclude Adamu’s ₦1,000 interest on capital. Including that interest, his total entitlement would be ₦2,750; option D reflects only his share of residual profit.",
+      "candidateAnswer": "D",
+      "confidence": 0.86
+    },
+    "[\"accounting\",\"1997\"]:39d63489-4b28-4226-92f8-0458f1fdac40": {
+      "subject": "accounting",
+      "year": "1997",
+      "questionId": "39d63489-4b28-4226-92f8-0458f1fdac40",
+      "reason": "The passage provided contains no data (it is blank), so the purchase consideration cannot be computed from the supplied material; the answer relies on the standard structure of this question and should be verified against the original working notes.",
+      "candidateAnswer": "A",
+      "confidence": 0.3
+    },
+    "[\"accounting\",\"1997\"]:52a0eedb-6f62-4b1f-a284-cbdba7c0b139": {
+      "subject": "accounting",
+      "year": "1997",
+      "questionId": "52a0eedb-6f62-4b1f-a284-cbdba7c0b139",
+      "reason": "image_requires_vision"
+    },
+    "[\"accounting\",\"1997\"]:ee4f9842-ba52-4d54-9dd1-1e1decc4ed8a": {
+      "subject": "accounting",
+      "year": "1997",
+      "questionId": "ee4f9842-ba52-4d54-9dd1-1e1decc4ed8a",
+      "reason": "Passage lacks all necessary financial data to solve for goodwill; question is unanswerable as presented.",
+      "candidateAnswer": "A",
+      "confidence": 0.1
+    },
+    "[\"accounting\",\"1997\"]:b4399f50-e817-4134-b0a6-77e258cbcf3f": {
+      "subject": "accounting",
+      "year": "1997",
+      "questionId": "b4399f50-e817-4134-b0a6-77e258cbcf3f",
+      "reason": "image_requires_vision"
     }
   },
-  "correctedQuestions": 57,
+  "correctedQuestions": 62,
   "currentSubject": "accounting",
   "currentYear": 1997,
-  "updatedAt": "2026-12-27T13:54:40.478Z"
+  "updatedAt": "2026-12-27T14:02:29.092Z"
 }
