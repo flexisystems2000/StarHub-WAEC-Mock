@@ -52,13 +52,23 @@
         "68217614-9425-4940-92e0-cca85ffd7b13": "8b0a363fe38c8f7e1b01119b562c0a8714e4ef0fe45ac292f7641ddee28f5bf6",
         "3a4b2af0-9c71-4408-8243-8bc658e5ba02": "8bc2946c90b39bf4103da9046303eb6d3684761022f6c7b8c08a4e5d54f5a281",
         "30e20f1c-3e17-4c4b-9770-5260a65316ff": "b277bc16c078ed4843fc1b50a6043821654dbf3a0c58851647fda86a1a1432f3",
-        "c65c3875-7eff-46ca-a7fc-d09b26a639a9": "04039c7938c72c6ab75e39cb7370921162a3a7ac95fd2261181e500ba47bfdf2"
+        "c65c3875-7eff-46ca-a7fc-d09b26a639a9": "04039c7938c72c6ab75e39cb7370921162a3a7ac95fd2261181e500ba47bfdf2",
+        "4b8d09d5-e3ab-4dd2-9b8e-3246c0f7e75c": "a9060817fbde1f1b8683f52e451d9b8f00f00f70996ae2c5ab3bfe937108647c",
+        "335aaac3-fa0e-47bf-8468-e5eba307f93f": "8e266f27d3cbaee84ab7350ee35073b555d4478baef2472ba834b96c12f0ff3c",
+        "f0c2a0ec-6df9-4614-9d53-07eb5c1c8646": "4e27519a65d3a55265f88757d35bf76f133564e6f84bd34c5f103de2fcd3bb14",
+        "a6742348-4e5d-40ab-a712-952b9e0218eb": "c971570c81e26f4f497472eeacff581c7c46998c57811c4793b450862fa4e0f6",
+        "2398dc36-2120-48f7-aa56-295e7a2b1a48": "680217a28215c546cf7bfa26259eb318966de603828d99114394df0ac5def01c",
+        "2064f0a1-9300-46a2-94e7-da06c832099c": "d08b6c10e24e3339f4c7c273fbb21ee340c63c9c9d8741bbdaa24cc95ae9ede1",
+        "bada4003-7870-45dc-81e1-906e5396dd25": "7cc5e2b7d33af35582f804ee5142eee9b75862ccd0ac2d4ecb7d1f403232efdb",
+        "7d1910d1-729a-455d-acd0-5b4cb0705ed5": "99f3a72880bdc53f2ce2dc726d9c174b148740bceb3e8672cbf926de5bec2b8d",
+        "b4a49584-6fc5-4c80-8694-99662fb42811": "3abb45c91a2670ccef18e71d791ace4e9cdf42a9f65cfdfc3e285daec0f89e42",
+        "951b6d07-baed-45f6-8dce-26e9fcc75aa3": "0fc3a1f0359491ae6ae96de04a1d8746f259885aa55ce4ba35a95fe20cd33ee5"
       },
-      "corrected": 41,
+      "corrected": 49,
       "completed": false,
-      "lastCompletedQuestion": 50,
+      "lastCompletedQuestion": 60,
       "totalQuestions": 90,
-      "updatedAt": "2026-12-27T12:45:16.551Z"
+      "updatedAt": "2026-12-27T12:50:53.429Z"
     }
   },
   "pending": {
@@ -131,10 +141,26 @@
       "reason": "The supplied passage is empty, so the answer relies on standard accounting definitions of a provision (an expense of uncertain amount); D is the only option describing uncertainty of amount.",
       "candidateAnswer": "D",
       "confidence": 0.82
+    },
+    "[\"accounting\",\"1997\"]:335aaac3-fa0e-47bf-8468-e5eba307f93f": {
+      "subject": "accounting",
+      "year": "1997",
+      "questionId": "335aaac3-fa0e-47bf-8468-e5eba307f93f",
+      "reason": "Passage is empty; calculation is impossible from provided text. Answer inferred from typical exam patterns but lacks evidentiary basis.",
+      "candidateAnswer": "A",
+      "confidence": 0.4
+    },
+    "[\"accounting\",\"1997\"]:a6742348-4e5d-40ab-a712-952b9e0218eb": {
+      "subject": "accounting",
+      "year": "1997",
+      "questionId": "a6742348-4e5d-40ab-a712-952b9e0218eb",
+      "reason": "The supplied passage is completely empty and contains no financial data. The answer is inferred based on common patterns for this specific exam question, but it cannot be independently verified from the provided text.",
+      "candidateAnswer": "A",
+      "confidence": 0.4
     }
   },
-  "correctedQuestions": 41,
+  "correctedQuestions": 49,
   "currentSubject": "accounting",
   "currentYear": 1997,
-  "updatedAt": "2026-12-27T12:45:16.551Z"
+  "updatedAt": "2026-12-27T12:50:53.429Z"
 }

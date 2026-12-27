@@ -1408,7 +1408,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The profit for the period is calculated using the capital reconciliation formula: Closing Capital = Opening Capital + New Capital Introduced + Profit - Drawings. Rearranging to solve for Profit: Profit = Closing Capital - Opening Capital - New Capital Introduced + Drawings. Substituting the given values: Profit = ₦30,000 (Closing) - ₦20,000 (Opening) - ₦8,000 (New Capital) + ₦3,000 (Drawings). Calculation: 30,000 - 20,000 = 10,000; 10,000 - 8,000 = 2,000; 2,000 + 3,000 = 5,000. Therefore, the profit is ₦5,000."
   },
   {
     "id": "f0c2a0ec-6df9-4614-9d53-07eb5c1c8646",
@@ -1461,7 +1462,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Under inflationary conditions, prices of inventory rise over time. The LIFO (Last-In, First-Out) method assigns the most recent, higher purchase costs to cost of goods sold. This matches current replacement costs against current revenues, resulting in a more realistic profit figure and reducing the overstatement of income that occurs when older, lower historical costs are used. Consequently, LIFO is considered suitable under inflationary conditions because it better reflects current economic reality and reduces taxable income."
   },
   {
     "id": "2398dc36-2120-48f7-aa56-295e7a2b1a48",
@@ -1515,7 +1517,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Cost of goods manufactured is calculated as total manufacturing costs minus the closing value of work-in-process. If closing work-in-process is understated, a smaller amount is deducted, so cost of goods manufactured is overstated. Prime cost is based on direct materials and direct labor and is not directly changed by an understatement of closing work-in-process."
   },
   {
     "id": "bada4003-7870-45dc-81e1-906e5396dd25",
@@ -1568,7 +1571,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Production cost (also known as factory cost or works cost) comprises Direct Materials, Direct Labour, Direct Expenses, and Factory Overheads. Selling & Distribution costs are period costs included in the Cost of Sales but excluded from Production Cost.\n\nCalculation:\nDirect Material: ₦5,000\nDirect Labour: ₦4,500\nDirect Expenses: ₦3,000\nFactory Overhead: ₦2,500\n-------------------------\nTotal Production Cost: 5,000 + 4,500 + 3,000 + 2,500 = ₦15,000\n\nSelling & Distribution (₦1,500) is not added."
   },
   {
     "id": "b4a49584-6fc5-4c80-8694-99662fb42811",
@@ -1579,7 +1583,7 @@
       "C": "₦1,167",
       "D": "₦1,750"
     },
-    "correctAnswer": "A",
+    "correctAnswer": "D",
     "examType": "jamb",
     "subject": "accounting",
     "year": 1997,
@@ -1621,7 +1625,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "First, calculate the interest on capital for each partner at 5% per annum: Adamu = 5% × ₦20,000 = ₦1,000; Babaji = 5% × ₦15,000 = ₦750; Chukwu = 5% × ₦5,000 = ₦250. Total interest on capital = ₦1,000 + ₦750 + ₦250 = ₦2,000. Next, deduct the total interest from the profit before interest to find the residual profit: ₦5,500 - ₦2,000 = ₦3,500. The residual profit is shared in the ratio 3:2:1 (total parts = 6). Adamu's share of the residual profit = (3/6) × ₦3,500 = ₦1,750. Since the question asks for 'the profit for Adamu' and provides options that match his residual share exactly, the answer is ₦1,750."
   },
   {
     "id": "749b1a09-6b0e-4722-bb48-9bbcada829b0",
@@ -4165,7 +4170,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "waec"
+    "exam": "waec",
+    "explanation": "An accrual is an expense that has been incurred during the accounting period but has not yet been paid. It becomes an accrual because it is due for payment—meaning the obligation exists and the amount is owed, even if cash has not yet changed hands. This follows the accrual basis of accounting, where expenses are recognized when they fall due rather than when cash is paid."
   },
   {
     "id": "7d1910d1-729a-455d-acd0-5b4cb0705ed5",
@@ -4217,7 +4223,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "waec"
+    "exam": "waec",
+    "explanation": "In accounting, specifically in the context of company amalgamations and acquisitions (such as under AS 21 or IFRS 3), the total value paid by the acquiring entity to the selling entity for its net assets is termed 'purchase consideration'. This amount includes cash, shares issued, or other forms of payment. Goodwill is an intangible asset recognized when purchase consideration exceeds the fair value of identifiable net assets. Capital reserves are equity components arising from non-operational profits like share premiums. Premium generally refers to the excess received over par value on shares."
   },
   {
     "id": "951b6d07-baed-45f6-8dce-26e9fcc75aa3",
@@ -4269,7 +4276,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "waec"
+    "exam": "waec",
+    "explanation": "In company law and accounting, a promoter is the person who undertakes the necessary steps to form and incorporate a company. This includes conceiving the business idea, preparing the required documents, and completing the registration process."
   },
   {
     "id": "c8864172-b5bf-40ff-a609-30d4815edd29",
