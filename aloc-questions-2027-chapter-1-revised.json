@@ -7365,7 +7365,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "In partnership accounting, when a partner contributes non-cash assets as part of their initial capital investment, the asset is recorded in the firm's books at its agreed-upon fair market value (or revaluation amount) at the time of contribution. The historical cost and accumulated depreciation from the individual partner's previous records are irrelevant to the new partnership entity. Therefore, the Office Equipment account should be debited for the agreed valuation of ₦9,000."
   },
   {
     "id": "b5d3cfc0-8402-4b7c-9daf-9c1abf748c22",
@@ -7418,7 +7419,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "In partnership accounting, drawings reduce the partner's equity. If a partner has a current account (which tracks capital contributions, profit shares, interest, and drawings), taking stock as a drawing is recorded by debiting the partner's Current Account and crediting Inventory/Stock. A debit entry to an asset or expense-like account increases its balance if it is already in debit, or reduces a credit balance. However, standard terminology for 'increasing' a specific side of an account usually refers to the magnitude on that side. More precisely, drawings are always debited to the Drawing Account or directly to the Capital/Current Account. Debiting the Current Account decreases the credit balance (equity) or increases the debit balance (if the account goes into overdraft/negative). Among the choices, 'increase the partner's current account debit balance' is the most accurate description of the mechanical effect of a debit entry on the liability/equity account structure when viewed from the perspective of reducing net equity via a debit side accumulation. Let's re-evaluate: Drawings decrease capital. In T-account terms, Capital/Current Accounts have Credit balances (liabilities to partners). To decrease them, we Debit them. Does this 'increase the debit balance'? It creates or increases the amount on the debit side relative to the credit side. Option B suggests increasing a credit balance, which would mean increasing equity—incorrect for a drawing. Option A (Goodwill) is unrelated to routine drawings unless there is a specific goodwill adjustment, which is not implied. Option D affects P&L only if expenses/revenues, but drawings are distributions of profit/capital, not expenses. Therefore, the action is a Debit to the Current Account. This effectively reduces the net credit position. The phrasing 'increase... debit balance' is often used in multiple-choice contexts to describe the entry direction affecting the account's ledger side. Since drawings are debits, they increase the total debits posted to that account."
   },
   {
     "id": "e8aa4817-d8dd-40e8-a1f2-3f0e58d9c884",
@@ -7470,7 +7472,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Converting a partnership into a limited liability company involves two distinct legal entities. The partnership is dissolved (formally ended), and its assets and liabilities are transferred to the newly formed company. Consequently, new accounting records (books) must be opened for the company because it has a separate legal personality from the partners."
   },
   {
     "id": "a08f756c-8abb-4422-9cd2-ae05b5eba7a9",
@@ -7523,7 +7526,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "In accounting, when a sole proprietorship is purchased for cash, the buyer (purchaser) records the transaction by debiting their 'Purchase Account' (or Business Purchase Account) with the total consideration paid. This account serves as a temporary holding account to record the cost of acquiring the business before allocating it to specific assets and liabilities."
   },
   {
     "id": "909955fe-7acb-40c4-9f89-b8ee54dfdab7",
@@ -7576,7 +7580,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The market price of a publicly traded ordinary share is primarily driven by investors' expectations of future profitability. Earnings Per Share (EPS) is the key metric used to assess this performance and determine valuation multiples (such as P/E ratios). While book value represents historical cost, redemption and call prices apply to debt or preferred instruments with fixed terms, not common equity which has no maturity."
   },
   {
     "id": "13f1a61f-8905-47ca-b701-e40c0fa827d6",
@@ -7629,7 +7634,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Shareholders' equity increases when assets increase without a corresponding liability, or when liabilities decrease without a corresponding asset reduction. A donation of land (an asset) to the corporation by an external party (a municipality) results in an increase in total assets and an equal increase in shareholders' equity (typically recorded as contributed capital or additional paid-in capital). Option B decreases equity because treasury stock is a contra-equity account. Option C involves no net change in total equity; it merely reclassifies amounts from 'Subscribed Stock Receivable' (or similar temporary accounts) to 'Common Stock' and 'Paid-in Capital'. Option A describes shares donated *to* the corporation, which creates Treasury Stock, thereby decreasing shareholders' equity."
   },
   {
     "id": "60690c28-6b99-410c-89ca-185d74dfc3ef",
@@ -7682,7 +7688,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Expenses incurred by a promoter for services related to the formation of a company, such as preparing a Memorandum of Incorporation (or Articles of Association), are classified as preliminary expenses. When paid in cash, the journal entry involves debiting the Preliminary Expenses account and crediting the Cash account."
   },
   {
     "id": "a3a67890-f5fe-4f32-a284-0fcf1bea559d",
@@ -7735,7 +7742,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The Appropriation Account shows how the net profit of a partnership is distributed among partners after all expenses have been paid. The items listed (Interest on Capital, Salaries, and Share of Profits) are appropriations of the Net Profit, not deductions to arrive at it from Gross Profit. Therefore, the total amount appropriated equals the Net Profit for the period. We sum the values for both years provided in the table to find the total net profit implied by the distribution structure, or more accurately, we look at the components that make up the appropriation. However, standard accounting questions asking for 'the net profit' based on an appropriation account usually refer to the total amount being distributed. Let's calculate the total distribution for one year first to see if it matches an option, or if the question implies the sum of specific columns. \n\nLooking at the data:\nYear 1 Total Appropriation = Interest (750) + Salary (800) + Share of Profit (3,300) = 4,850.\nYear 2 Total Appropriation = Interest (550) + Salary (600) + Share of Profit (3,300) = 4,450.\n\nWait, the options are A: 9,300, B: 6,600, C: 4,850, D: 4,450.\nIf the question asks for the net profit of the *partnership* generally without specifying a year, but provides two years, it might be asking for the combined net profit over the two periods shown? Or perhaps there is a misunderstanding of the table layout.\nLet's re-read carefully: \"Determine the net profit of the partnership.\" It does not specify which year. However, often in such multiple-choice questions with two columns of data, if no year is specified, it might ask for the total across both years presented, or the question is flawed/ambiguous. Let's check the sums:\nSum of Year 1: 750 + 800 + 3,300 = 4,850.\nSum of Year 2: 550 + 600 + 3,300 = 4,450.\nTotal of both years: 4,850 + 4,450 = 9,300.\n\nOption A is 9,300. Option C is 4,850. Option D is 4,450.\nSince the prompt presents two distinct sets of figures (likely representing two different years or scenarios) and asks for 'the net profit', and 9,300 is the sum of the two calculated net profits (appropriations), Option A is the most logical answer if the question implies the aggregate value derived from the entire table provided. Alternatively, if the table represents a single year with comparative data (e.g., budget vs actual), the question would need to specify which column to use. Given the lack of specification, the sum of all appropriations listed (which represent the total net profit generated and distributed in those instances) leads to 9,300. \n\nHowever, let's consider another interpretation. Is it possible the 'Share of profits' line already includes the interest and salaries? No, typically 'Appropriation Account' lists Interest, Salary, and then the Residual Profit shared as 'Share of profits'. So Net Profit = Interest + Salary + Share of Profits. \n\nIf the question meant 'What is the net profit for the current year?' and assumed the right-hand column was previous and left was current, or vice versa, it would be ambiguous. But since 9,300 is exactly the sum of the two totals (4850+4450), and this is a common pattern in exams where 'total' is asked when multiple periods are shown without specific labeling, A is the intended answer."
   },
   {
     "id": "152a7912-3e35-4ed0-a490-2fc7be45a570",

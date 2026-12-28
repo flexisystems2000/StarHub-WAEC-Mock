@@ -156,13 +156,23 @@
         "f6d2d65b-c7d6-4fc4-b577-4755872e639e": "8198897315ee0f6f60bf602e68686be7211b6cddde7914c4c09a630efeb80db9",
         "2c8fc69f-3d7e-4cf7-87e0-a77675021f27": "27ff98a42ebc9b13ca240d5f77b8aadb6069076921fd979d1c05c20d6304538a",
         "43af13fc-9d29-4ad7-855c-7241634ff3e8": "a80416ece856ae30600001d6af1240370ecc33b24dc05a6d571e924dc0165407",
-        "f94ea520-6e34-425d-8816-acc0a79ea276": "422c9391a3499cbac27d52362b5d7f03f6f53f1b4699894cb7223e2c9781c014"
+        "f94ea520-6e34-425d-8816-acc0a79ea276": "422c9391a3499cbac27d52362b5d7f03f6f53f1b4699894cb7223e2c9781c014",
+        "d3c2f664-e6b9-4b23-aafe-115ad3a04784": "805aa713af9a3126f55132111b80c791109121ef862d603741fdadd16af523f3",
+        "b5d3cfc0-8402-4b7c-9daf-9c1abf748c22": "f2a817df21e98e6bc3251cfc4218407df5c9bcc6cc5a34a29eb578dc283f7507",
+        "e8aa4817-d8dd-40e8-a1f2-3f0e58d9c884": "a436e22d6e0746eec7ab79c26bcc4e527f6a90c662fc16c83a2ec6845acb5207",
+        "a08f756c-8abb-4422-9cd2-ae05b5eba7a9": "f497e235a81f5431ab8ecfbe5d6b32f57de13d7c221802a332072a303aad9afb",
+        "909955fe-7acb-40c4-9f89-b8ee54dfdab7": "5cce01163942972b36aeec70db69a5f9797e5db53d21209a86694b40f817ea4e",
+        "13f1a61f-8905-47ca-b701-e40c0fa827d6": "6e94964b6bd1ee3105087dfe45920b9ccbd391c2840a7caa69bde4fd4741360a",
+        "60690c28-6b99-410c-89ca-185d74dfc3ef": "ee5942ed66c2ea2c763676df6958d02d5f9e2c06f51c6d76cd3a2c90559519ac",
+        "a3a67890-f5fe-4f32-a284-0fcf1bea559d": "d34a64dd3aa5cb311cacd7f2bf31deb0051609e54a42a96eae0364711093e86b",
+        "152a7912-3e35-4ed0-a490-2fc7be45a570": "22f4518b2647e3904789604725f05c563e0bc973d87d67727fb911e626b3465b",
+        "ce947d12-2a84-4dd6-89e3-fea986ef25b4": "a3bf028a89e3e34e85887540a1e7826d76d2dc8aed8b207764db27cccb6d5591"
       },
-      "corrected": 29,
+      "corrected": 37,
       "completed": false,
-      "lastCompletedQuestion": 30,
+      "lastCompletedQuestion": 40,
       "totalQuestions": 49,
-      "updatedAt": "2026-12-28T18:34:47.553Z"
+      "updatedAt": "2026-12-28T18:38:27.955Z"
     }
   },
   "pending": {
@@ -343,10 +353,22 @@
       "reason": "The interpretation of 'total for the purchases ledger control account' in this exam context likely refers to the credit side total before deductions, which is opening credit balances + purchases = 540,000. However, a full T-account balancing could yield different totals depending on closing balance treatment.",
       "candidateAnswer": "D",
       "confidence": 0.75
+    },
+    "[\"accounting\",\"1999\"]:152a7912-3e35-4ed0-a490-2fc7be45a570": {
+      "subject": "accounting",
+      "year": "1999",
+      "questionId": "152a7912-3e35-4ed0-a490-2fc7be45a570",
+      "reason": "image_requires_vision"
+    },
+    "[\"accounting\",\"1999\"]:ce947d12-2a84-4dd6-89e3-fea986ef25b4": {
+      "subject": "accounting",
+      "year": "1999",
+      "questionId": "ce947d12-2a84-4dd6-89e3-fea986ef25b4",
+      "reason": "image_requires_vision"
     }
   },
-  "correctedQuestions": 112,
+  "correctedQuestions": 120,
   "currentSubject": "accounting",
   "currentYear": 1999,
-  "updatedAt": "2026-12-28T18:34:47.553Z"
+  "updatedAt": "2026-12-28T18:38:27.955Z"
 }
