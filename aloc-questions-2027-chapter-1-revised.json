@@ -9473,7 +9473,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "In accounting for a manufacturing company, the 'total cost of goods produced' refers to the Cost of Goods Manufactured (COGM). When these finished goods are sold, their cost is transferred from inventory to expense as 'Cost of Goods Sold' (COGS). Among the provided options, COGS is the only term that directly represents the accumulated production costs associated with the output. Options A and D represent input costs (materials), and Option B represents revenue."
   },
   {
     "id": "718a5b39-cccb-4337-8ee8-bb9c365a6186",
@@ -9527,7 +9528,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The Sales Ledger Control Account records transactions with debtors. Debit entries include the opening balance (₦10,600) and total credit sales (₦59,193), giving total debits of ₦69,793. Credit entries include cash payments by debtors (₦32,275), discount allowed (₦2,890), sales returns (unknown), and the closing balance carried forward (₦20,751). Note that 'discount received' relates to creditors and is not posted to the sales ledger control account. Setting total debits equal to total credits: ₦69,793 = ₦32,275 + ₦2,890 + Sales Returns + ₦20,751. Therefore, Sales Returns = ₦69,793 - ₦55,916 = ₦13,877."
   },
   {
     "id": "1b4a7814-07f3-426d-8a77-cddb002f9cba",
@@ -9538,7 +9540,7 @@
       "C": "cash journal, sales journal and purchases journal",
       "D": "day book in which transactions are described in chronological order"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "D",
     "examType": "jamb",
     "subject": "accounting",
     "year": 2000,
@@ -9580,7 +9582,8 @@
       "classificationConfidence": 0.8,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The simplest form of single entry bookkeeping consists of maintaining a day book (or memorandum book) in which transactions are recorded in chronological order as they occur, without maintaining a full set of ledger accounts. This is the most basic and rudimentary form of record-keeping under the single entry system."
   },
   {
     "id": "32c53b30-0218-4f27-aa75-09fa0e583442",
@@ -9633,7 +9636,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "In cost accounting, a fixed cost remains constant in total only within a specific relevant range of activity and over a defined period of time. If the activity level moves outside the relevant range or the time period changes, the fixed cost may change (e.g., step costs or long-term capacity adjustments)."
   },
   {
     "id": "a163d496-abaf-4074-b304-971132ea12d3",
@@ -9686,7 +9690,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Single entry bookkeeping is an incomplete system of accounting where the double-entry principle is not fully applied. Because transactions are not recorded with equal debits and credits for every entry, it is impossible to extract a trial balance to test the arithmetical accuracy of the books. This is a fundamental shortcoming of single entry procedures."
   },
   {
     "id": "848337c4-b3d7-4b96-90c1-0b113bb37778",
@@ -9739,7 +9744,8 @@
       "classificationConfidence": 0.8,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "When a cheque is returned unpaid (bounced), the bank has effectively reversed the deposit. In accounting terms, this means the cash/bank balance decreases, so the Bank account is credited. The amount owed by the customer increases again because the payment was not honored, so the Customer's individual ledger account is debited. To maintain the integrity of the Sales Ledger Control Account (which summarizes all trade receivables), the control account must also reflect this increase in debtors' balances; therefore, the Control Account is debited. Option C correctly identifies that both the specific customer and the control account are debited, while the bank is credited."
   },
   {
     "id": "01954816-9a8e-4747-b790-793f67cccda6",
@@ -9750,7 +9756,7 @@
       "C": "the company incurs a loss to the tune of 2% of the offer",
       "D": "each of the subscribers loses 2% of investment"
     },
-    "correctAnswer": "C",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "accounting",
     "year": 2000,
@@ -9792,7 +9798,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Under standard corporate law principles (such as the Companies and Allied Matters Act in Nigeria, indicated by the currency ₦), ordinary shares cannot be issued at a discount to their nominal (par) value. The issue price must be equal to or greater than the par value. Therefore, an offer of shares at a discount is legally invalid."
   },
   {
     "id": "2a8da0c8-ad0e-405a-b482-ba3fa243f1ce",
