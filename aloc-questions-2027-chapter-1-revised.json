@@ -8932,7 +8932,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "A general journal is a chronological record of all business transactions. Its standard columns include Date, Particulars (Narration), Folio Reference, Debit Amount, and Credit Amount. Option D correctly lists the essential components: debit, credit, narration, and date. Options A, B, and C are incorrect because they either omit necessary columns (like credit in A/B or narration/date combination issues) or include specific ledger accounts (purchases/sales) that belong in subsidiary books or ledgers, not as fixed column headers in the general journal."
   },
   {
     "id": "c0ba3a53-7fb8-42f4-a4a3-458aeae7403e",
@@ -8943,7 +8944,7 @@
       "C": "failure to post sales of ₦2,000 and purchases of ₦2,000 from the subsidiiary ledger",
       "D": "omission of sales of ₦3,000 and purchases of ₦2,000"
     },
-    "correctAnswer": "D",
+    "correctAnswer": "B",
     "examType": "jamb",
     "subject": "accounting",
     "year": 2000,
@@ -8985,7 +8986,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "A trial balance checks that total debits equal total credits. An error affects the trial balance totals (i.e., causes them to disagree) if it results in an imbalance between the sum of debit balances and the sum of credit balances. Omitting one account from the list when extracting from the ledger means its balance is missing from either the debit or credit column, causing the two columns to differ. The other options represent errors that do not affect the equality of debits and credits: Option A describes posting to the correct side for Discount Allowed (a debit expense), so no error exists regarding the trial balance equilibrium; even if interpreted as a wrong-side error, standard accounting questions usually distinguish between 'errors affecting TB' and 'errors not affecting TB'. However, looking closely at C and D: Failure to post entries entirely (C) removes both sides equally if they were double-entry postings, but here it says failure to post sales AND purchases. If neither is posted, Debits and Credits are reduced by equal amounts? No, Sales is Credit, Purchases is Debit. If both are omitted, Total Debits decrease by 2000 and Total Credits decrease by 2000. They remain equal. So C does not affect the difference. Option D: Omission of Sales (Credit 3000) and Purchases (Debit 2000). Total Debits reduce by 2000, Total Credits reduce by 3000. This creates a difference of 1000. Wait. Let's re-evaluate B vs D.\n\nLet's look at B again: \"omision of one account\". If I omit an asset account (Debit balance), my Total Debits drop, Total Credits stay same. Imbalance. Correct.\n\nLet's look at D again: \"omission of sales of ₦3,000 and purchases of ₦2,000\". These are transactions. In double entry, a sale involves Dr Cash/AR and Cr Sales. A purchase involves Dr Purchases and Cr Payables/Cash. \nThe option phrasing is tricky. Usually, \"Omission of a transaction\" means the whole journal entry was missed. If the entire sales transaction (Dr Asset, Cr Sales) is omitted, both sides miss 3000. If the entire purchase transaction (Dr Purchase, Cr Liability) is omitted, both sides miss 2000. Since both sides miss amounts, the *difference* remains zero. Thus, omission of complete transactions does NOT affect the trial balance agreement.\n\nHowever, Option D might imply only the nominal accounts were omitted from the extraction? No, it says \"omission of sales... and purchases\". Standard interpretation: Complete non-posting of transactions. This keeps TB balanced.\n\nOption C: \"failure to post ... from the subsidiary ledger\". Similar logic. If the control accounts aren't updated, but the individual items are ignored? Or simply the transactions weren't recorded in the general ledger at all? If not recorded in GL, both Dr and Cr sides of those specific transactions are missing. TB still balances.\n\nOption A: \"posting discount allowed to the debit side\". Discount Allowed is an expense, normal balance is Debit. Posting it to the Debit side is CORRECT. It does not create an error. Even if it meant \"Discount Received\" (Income, Credit) posted to Debit, that would be a single-sided error? No, if you post Discount Received to Debit instead of Credit, you have Dr Discount Rec (wrong) and Cr Bank (right). The Debit side has an extra amount, Credit side doesn't match? Actually, if you post Income to Expense side, you Dr Discount Received, Cr Bank. The TB will show Dr Discount Received (which should be Cr) and Cr Bank. The totals won't necessarily mismatch unless the offsetting entry is also messed up. But typically, \"Error of Principle\" (posting to wrong type of account but correct side logic?) No. \n\nLet's stick to the clearest case. Option B: Extracting the trial balance involves listing account balances. If you forget to list ONE account (e.g., Capital Account with a Credit balance), your Total Credits will be lower than they should be, while Total Debits are unchanged. The TB will not agree. This definitely affects the trial balance total (equality).\n\nTherefore, B is the correct answer."
   },
   {
     "id": "91565ef1-a4db-4056-997a-0693505548aa",
@@ -9039,7 +9041,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "In double-entry bookkeeping, expense accounts have a normal debit balance. To close an expense account (reduce its balance to zero) at the end of an accounting period, one must credit the expense account. The corresponding debit is made to the Profit and Loss Account (or Income Summary), which aggregates revenues and expenses to determine net income or loss."
   },
   {
     "id": "b5139029-17ef-4e52-a767-32213f5dd184",
@@ -9092,7 +9095,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The entity convention (also known as the business entity concept) states that the business and its owner are separate legal entities. Consequently, any money or goods taken by the owner for personal use (drawings) are not expenses of the business but rather reductions in the owner's equity (capital). Therefore, they must be treated as deductions from capital."
   },
   {
     "id": "7bd541b1-bc7b-47b5-aa10-ad6b7b91bd18",
@@ -9145,7 +9149,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "To find the cost of opening raw materials, we use the formula for Raw Materials Consumed: \nRaw Materials Consumed = Opening Stock + Purchases - Closing Stock - Returns Outwards.\n\nGiven:\n- Cost of raw materials consumed = ₦300,600\n- Carriage inwards = ₦6,700 (This is added to purchases)\n- Returns of raw materials (Returns outwards) = ₦10,800\n- Closing stock of raw materials = ₦100,250\n- Raw materials purchased during the year = ₦350,000\n\nFirst, calculate Net Purchases including carriage inwards:\nNet Purchases = Purchases + Carriage Inwards - Returns Outwards\nNet Purchases = 350,000 + 6,700 - 10,800 = 345,900\n\nNow, substitute into the consumption formula:\n300,600 = Opening Stock + 345,900 - 100,250\n300,600 = Opening Stock + 245,650\nOpening Stock = 300,600 - 245,650\nOpening Stock = 54,950\n\nTherefore, the cost of the opening raw materials is ₦54,950."
   },
   {
     "id": "126e1c2b-1093-4854-a365-7159af7439e7",
@@ -9199,7 +9204,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Production cost of finished goods = Cost of raw materials consumed + Manufacturing wages + Factory overheads. Factory overheads are calculated by apportioning the given totals: Lighting (1/3 × ₦30,000) = ₦10,000; Power (2/5 × ₦75,000) = ₦30,000; Insurance (1/6 × ₦36,000) = ₦6,000; Rent (1/7 × ₦56,000) = ₦8,000. Total factory overheads = ₦10,000 + ₦30,000 + ₦6,000 + ₦8,000 = ₦54,000. Production cost = ₦300,600 + ₦27,000 + ₦54,000 = ₦381,600."
   },
   {
     "id": "8ed0068a-4fce-4ac4-a77c-9fd6b47a69ba",
@@ -9251,7 +9257,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The Creditor Ledger Control Account (Creditors/Payables) is a liability account with a normal credit balance. Opening balances: Debit ₦32,000 and Credit ₦61,000, giving a net opening credit balance of ₦29,000 (₦61,000 - ₦32,000). Additions to creditors (credit side): Credit purchases = ₦60,000. Deductions from creditors (debit side): Cash payments = ₦13,000; Cheque payments = ₦29,000; Contra with debtors = ₦6,000. Total deductions = ₦48,000. Closing balance = Net opening credit balance + Credit purchases - Total deductions = ₦29,000 + ₦60,000 - ₦48,000 = ₦41,000 (Credit). The cash purchases of ₦30,000 do not affect the creditor ledger control account because they were paid immediately and did not create a payable."
   },
   {
     "id": "7a623ff9-e405-472b-9239-bc778a95ee31",
@@ -9262,7 +9269,7 @@
       "C": "₦6,085",
       "D": "₦6,556"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "C",
     "examType": "jamb",
     "subject": "accounting",
     "year": 2000,
@@ -9304,7 +9311,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Factory overhead cost includes all indirect costs incurred in the factory. From the given list, the factory overhead items are: Depreciation of plant and machinery (₦1,600) + Factory rent (₦650) + Indirect wages (₦695) + General indirect expenses (₦726) + Lubricants (₦1,235) + Carriage inwards (₦829) + Factory power (₦350) = ₦6,085. Bank charges (₦612) are administrative/financial expenses, and carriage outwards (₦2,900) is a selling and distribution expense; both are excluded from factory overhead."
   },
   {
     "id": "404c2d2d-bbf5-4caf-bd3c-bc95d792e767",
@@ -9315,7 +9323,7 @@
       "C": "₦60,000",
       "D": "₦69,000"
     },
-    "correctAnswer": "C",
+    "correctAnswer": "B",
     "examType": "jamb",
     "subject": "accounting",
     "year": 2000,
@@ -9356,7 +9364,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "To determine the subscription transferable to the Income and Expenditure account for 1999, we must calculate the income earned during the 1999 financial year. This is done by adjusting the total cash received in 1999 for opening and closing accruals (arrears) and prepayments (advances).\n\nTotal receipts during 1999 = ₦21,000 (1998 arrears) + ₦48,000 (1999 dues) + ₦11,000 (2000 advance) = ₦80,000.\n\nAdjustments:\n- Deduct 1998 arrears received in 1999 (₦21,000): This relates to 1998 income, not 1999.\n- Add 1998 advance brought forward (₦12,000): This was received in 1998 but relates to 1999 income.\n- Deduct 2000 advance received in 1999 (₦11,000): This was received in 1999 but relates to 2000 income.\n\nSubscription for 1999 = ₦80,000 - ₦21,000 + ₦12,000 - ₦11,000 = ₦60,000 - ₦1,000 = ₦59,000."
   },
   {
     "id": "42ad1ec0-b242-41e0-9f9b-5c52d227b2e6",
@@ -9409,7 +9418,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "In Single Entry System (incomplete records), the Statement of Affairs is prepared to determine capital at the beginning and end of a period. It lists assets and liabilities, similar to a Balance Sheet. 'Fixtures and fittings' are non-current assets and therefore appear in the Statement of Affairs. Sales income, receipts from debtors, and rent paid are transactions recorded in cash books or other primary entries; they affect profit/loss calculations but do not directly appear as line items in the Statement of Affairs itself."
   },
   {
     "id": "7a554b65-f603-408c-a36b-34816164d7c4",
