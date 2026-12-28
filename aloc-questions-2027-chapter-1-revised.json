@@ -6826,7 +6826,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The balance carried down (c/d) in the Purchases Ledger Control Account represents the net amount owed to suppliers at the end of the period. To calculate this, we start with the opening credit balance and add all transactions that increase liabilities (purchases), then subtract all transactions that decrease liabilities (returns, payments, discounts, notes issued, and set-offs).\n\nCalculation:\n1. Opening Credit Balance: ₦40,000\n2. Add: Purchases Journal Total: +₦500,000\n3. Less: Returns Outwards: -₦50,000\n4. Less: Cheques Paid: -₦400,000\n5. Less: Promissory Notes Sent: -₦30,000\n6. Less: Discount Received: -₦8,000\n7. Less: Set-off against Sales Ledger Debit Balances: -₦2,000\n   *(Note: The opening debit balance of ₦1,000 is typically handled separately or netted within the control account logic depending on specific textbook conventions, but standard PLCA calculation focuses on the liability side. However, looking at the options, let's re-evaluate the treatment of the opening debit balance. In a combined ledger, debits are assets/receivables from suppliers (e.g., prepayments). They reduce the total credit liability if netted, or appear as a separate line item. Let's look at the net effect.*\n\nLet's sum the changes to the credit balance:\nTotal Credits (Increases): 40,000 (opening) + 500,000 (purchases) = 540,000.\nTotal Debits (Decreases): 50,000 (returns) + 400,000 (cheques) + 30,000 (notes) + 8,000 (discount) + 2,000 (set-off) = 490,000.\nNet Balance c/d = 540,000 - 490,000 = 50,000.\n\nWait, there is an opening *debit* balance of ₦1,000. This represents money owed *to* us by suppliers (or prepayments). In a Purchases Ledger Control Account, this would be on the debit side initially. \nSo, Debit Side entries: 1,000 (opening bal) + 50,000 (returns) + 400,000 (cheques) + 30,000 (notes) + 8,000 (discount) + 2,000 (set-off) = 491,000.\nCredit Side entries: 40,000 (opening bal) + 500,000 (purchases) = 540,000.\nBalance c/d (on the Debit side to make it balance? No, usually balance c/d is written on the smaller side to bring totals equal. Here Credit > Debit. So the closing balance is a Credit balance (liability).\nThe difference is 540,000 - 491,000 = 49,000.\nThis 49,000 is placed on the Debit side as 'Balance c/d' to equate the two sides, meaning the actual closing position is a Credit balance of 49,000 owed to suppliers."
   },
   {
     "id": "e3aca7d6-188c-431b-872c-fd7195cde94b",
@@ -6931,7 +6932,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "In cost accounting, manufacturing costs are classified based on three primary criteria: ease of traceability (direct vs. indirect costs), timing of charges (product costs vs. period costs), and degree of averaging (total costs vs. unit costs). Option B correctly lists these three standard classifications."
   },
   {
     "id": "d7652494-d729-4f4b-984a-88ec748ad9d6",
@@ -6984,7 +6986,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "In accounting, when goods are manufactured and their cost is determined in the Manufacturing Account, this cost represents an expense to the Trading Account (as it becomes Cost of Goods Sold). To record this transfer: 1. The Trading Account is debited because expenses/costs increase on the debit side. 2. The Manufacturing Account is credited to close out the accumulated costs of production shown on its debit side during the manufacturing process."
   },
   {
     "id": "2d86ec9b-fc3a-4938-b426-395d13889b27",
@@ -7038,7 +7041,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Prime cost is defined as the sum of direct materials, direct labour, and direct expenses. In this scenario, Lawal & Co manufactures blocks. Cement and sand are raw materials directly used in production (Direct Materials). Water is also a direct material or direct expense if essential to the mixing process. Carriage inwards refers to the transportation costs incurred to bring these raw materials into the factory; under standard accounting principles for manufacturing, carriage inwards on raw materials is treated as part of the cost of those materials, thus falling within prime cost. Carriage outwards is a selling/distribution expense (period cost), not a production cost. Sales boys' wages are selling overheads, not direct labour involved in making the product."
   },
   {
     "id": "362183b7-2db0-4fb5-aa58-8fe217b4cefe",
@@ -7092,7 +7096,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "In cost accounting, Prime Cost is defined as the sum of Direct Materials, Direct Labour, and Direct Expenses. Factory Cost (also known as Works Cost) is calculated by adding Factory Overheads to the Prime Cost. Therefore, the difference between Factory Cost and Prime Cost is Factory Overheads."
   },
   {
     "id": "f6d2d65b-c7d6-4fc4-b577-4755872e639e",
@@ -7145,7 +7150,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The Receipts and Payments Account is a summary of all cash transactions (both receipts and payments) recorded in the Cash Book during a specific period. It includes both capital and revenue items but does not distinguish between them, nor does it include accruals or prepayments. Therefore, it is principally derived from the entries made in the Cash Book."
   },
   {
     "id": "2c8fc69f-3d7e-4cf7-87e0-a77675021f27",
@@ -7198,7 +7204,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "To calculate the total club sales (credit sales), we use the control account formula for Club Debtors: Opening Balance + Credit Sales - Cash Received = Closing Balance. Rearranging to solve for Credit Sales: Credit Sales = Closing Balance + Cash Received - Opening Balance. Substituting the given values: Credit Sales = ₦900 + ₦550 - ₦150 = ₦1,300. Wait, let me re-read the question carefully. The question asks 'What is the amount of club sales?'. In many accounting contexts involving a club, 'Club Sales' might refer to the revenue generated from members via credit transactions. However, looking at the options: A) 6150, B) 4850, C) 4650, D) 1300.\n\nLet's re-evaluate the standard interpretation. Usually, 'Sales' in a trading context refers to goods sold. Here we have 'Cash sales' and implied 'Credit sales' (tracked by debtors). \nIf the question implies Total Revenue from Club activities, it would be Cash Sales + Credit Sales.\nCredit Sales calculation:\nOpening Debtors (₦150) + Credit Sales (?) - Receipts (₦550) = Closing Debtors (₦900).\nCredit Sales = 900 + 550 - 150 = 1,300.\nTotal Sales (Revenue) = Cash Sales (₦4,850) + Credit Sales (₦1,300) = ₦6,150.\n\nOption A is ₦6,150. Option D is ₦1,300. \nThe term 'club sales' is ambiguous. Does it mean just the credit portion or the total turnover? Given that 'Cash sales' are explicitly listed as ₦4,850, if the answer were just the credit part, it would be D. If it means total sales activity recorded in the period related to the club, it is A. In examination questions of this type, 'Sales' often refers to the total income/turnover unless specified as 'Credit Sales'. Let's look at the other options. B is just cash sales. C is 4850 - something? No obvious link. \n\nComparing A and D: If the question wanted credit sales, it would likely ask 'What are the credit sales?' or 'What was the invoiced amount?'. Asking for 'amount of club sales' typically implies the total value of sales made by the club during the period. Therefore, Total Sales = Cash Sales + Credit Sales.\n\nCalculation:\n1. Determine Credit Sales using the Debtor Account:\n   Debit side: Opening Balance (150) + Credit Sales (X)\n   Credit side: Cash Received (550)\n   Ending Balance (Debit): 900\n   Equation: 150 + X - 550 = 900\n   X - 400 = 900\n   X = 1,300 (Credit Sales)\n\n2. Calculate Total Club Sales:\n   Total Sales = Cash Sales + Credit Sales\n   Total Sales = 4,850 + 1,300\n   Total Sales = 6,150\n\nTherefore, Option A is the correct answer representing total sales."
   },
   {
     "id": "43af13fc-9d29-4ad7-855c-7241634ff3e8",
@@ -7251,7 +7258,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "A Receipts and Payments Account is essentially a summary of cash transactions (cash inflows and outflows) for a specific period, similar to a bank statement but including all cash receipts and payments regardless of whether they relate to revenue or capital items. Therefore, a credit balance (or surplus/favourable balance depending on presentation convention, though 'credit' in T-account logic usually implies the side with less total if debits are increases, but in standard R&P accounts, a closing balance represents the net cash position). However, strictly speaking, in accounting terminology for NPOs: The Receipts side records money coming in, and the Payments side records money going out. If there is a 'surplus' or positive balance carried down, it means Cash Received > Cash Paid. The term 'Credit Balance' can be ambiguous without context of ledger vs trial balance, but in the context of multiple-choice questions regarding R&P accounts, it typically refers to the net result of cash flows. Let's re-evaluate standard conventions. In a T-account, Debits increase assets/expenses, Credits decrease them/increase liabilities/equity/revenue. For an R&P account: Receipts are debited (increase cash), Payments are credited (decrease cash). If the total debits (receipts) exceed total credits (payments), the account has a debit balance (which represents the actual cash held/bank balance). If the question says 'Credit Balance', it technically implies Payments > Receipts, resulting in a deficit/negative cash flow relative to opening balance? Wait. Let's look at Option D: 'made more cash payments than it received'. This would result in a Credit balance in the T-account sense (Credits > Debits). BUT, most exam questions use 'Surplus' for Revenue > Expenses and distinguish it from R&P. Let's look at the options again. A is about accrual basis (Income & Expenditure). B is irrelevant. C says 'received more cash than it paid out'. D says 'paid more than received'. \n\nStandard Accounting Logic for R&P:\n- It is a real account.\n- Opening Balance is brought down.\n- All Receipts are entered on the Debit side.\n- All Payments are entered on the Credit side.\n- Closing Balance = Total Debits - Total Credits.\n- If Closing Balance is positive (Debit balance), it means Receipts + Opening Bal > Payments. i.e., Net Cash Inflow.\n- If the question states 'A credit balance', it literally means the Credit side exceeds the Debit side. This implies Payments > Receipts (assuming zero opening balance or small one). This corresponds to Option D.\n\nHOWEVER, there is a common confusion/terminology issue in some older texts or specific jurisdictions where 'Balance' might refer to the final figure presented. Let's check typical exam patterns. Often, 'Surplus' in I&E is profit-like. 'Excess of Receipts over Payments' is the cash equivalent. If the question asks what a *credit* balance indicates, we must stick to the mechanical definition. \nDebit Side: Receipts. Credit Side: Payments. \nIf Balance is Credit -> Credits > Debits -> Payments > Receipts. \nThis matches Option D.\n\nLet's double check if 'Receipts and Payments Account' follows the rule that Receipts are Debits. Yes, because it tracks the asset 'Cash/Bank'. Increases in Assets are Debits. So Receipts = Debits. Payments = Credits. \nTherefore, a Credit Balance means the sum of Payments (Credits) plus any balancing adjustment exceeds the sum of Receipts (Debits). Essentially, the organization spent more cash than it took in during the period (resulting in a reduction of cash reserves or overdraft).\n\nWait, let me reconsider the phrasing 'indicates that...'. Is it possible the question implies a 'Favorable Balance'? No, 'Credit Balance' is specific. \nLet's look at Option C: 'received more cash than it paid out'. This results in a DEBIT balance. \nLet's look at Option D: 'made more cash payments than it received'. This results in a CREDIT balance. \n\nTherefore, the correct answer should be D based on strict T-account mechanics. \n\nHowever, sometimes questions are poorly phrased and mean 'What does a surplus indicate?' but say 'credit balance' incorrectly? Or do they treat the R&P account like an Income Statement where Revenue is Credit and Expense is Debit? NO, R&P is a Real Account (Asset tracking). It is NOT nominal. \nSo, Debit = Inflow. Credit = Outflow. \nNet Position = Debits - Credits. \nIf Result is Negative, it's a Credit Balance. \nNegative Result = Outflows > Inflows. \nOption D fits this description perfectly. \n\nWhy might someone choose C? Only if they confuse R&P with I&E (where Revenue is Credit, Expense is Debit, so Credit Balance = Profit/Surplus). But the subject is explicitly 'Receipts and Payments'. \n\nConclusion: Answer is D."
   },
   {
     "id": "f94ea520-6e34-425d-8816-acc0a79ea276",
@@ -7303,7 +7311,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "In partnership accounting, goodwill is typically valued and adjusted in the books of accounts during specific events that alter the profit-sharing ratio or involve a change in partners. These key events include the admission of a new partner, the retirement of an existing partner, or the death of a partner. Valuing goodwill ensures that the incoming partner compensates the old partners for their share of accumulated goodwill (in case of admission) or the retiring/deceased partner receives compensation for their share of goodwill built up by the firm (in case of retirement/death). Routine operations like making profits, suffering losses, or opening branches do not trigger the valuation of goodwill."
   },
   {
     "id": "d3c2f664-e6b9-4b23-aafe-115ad3a04784",
