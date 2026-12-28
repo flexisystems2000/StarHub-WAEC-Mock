@@ -5745,7 +5745,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The accrual concept (or accrual basis of accounting) requires that financial transactions be recorded in the periods in which they occur, regardless of when cash is exchanged. Specifically, revenue is recognized when it is earned (i.e., when the performance obligation is satisfied), and expenses are recognized when they are incurred (matched with revenues). Option A correctly states the recognition principle for revenue under this concept. Option B describes cash-basis thinking regarding payments. Option C incorrectly links revenue recognition to cash payment. While Option D ('costs should be recognized when they are incurred') is also a correct statement of the expense side of the accrual concept, standard examination questions often prioritize the definition related to revenue recognition or consider 'earned' as the primary distinguishing feature against cash receipts. However, looking closely at typical multiple-choice structures where only one answer is selected, Option A is the most direct and commonly cited definition component for revenue. Let's re-evaluate if both A and D are present. Usually, the accrual concept stipulates BOTH revenue when earned AND costs when incurred. If forced to choose the single best description of what the concept *stipulates* generally, it applies to both. However, in many contexts, 'Revenue recognized when earned' is the key differentiator from cash basis income. Let's look at the options again. A: Revenue when earned. D: Costs when incurred. Both are true statements about accrual accounting. Is there a flaw in D? The text says 'when the are incurred', likely a typo for 'they'. Assuming standard definitions, the accrual concept dictates recording events when they happen. Often, questions frame the 'concept' around the matching principle or revenue recognition. Without further context, A is the standard positive definition of revenue timing. Wait, let's check if D is considered less complete or if A is preferred. In many introductory texts, the definition starts with 'revenues are recognized when earned...'. Let's assume A is the intended answer as it represents the core shift from cash-in/cash-out logic for inflows."
   },
   {
     "id": "517d98c1-bdef-4023-b82a-416bf6343ba3",
@@ -5798,7 +5799,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The fundamental purpose of accounting is to identify, record, and communicate economic information. This process allows stakeholders to assess the financial health and operational results of an entity, effectively measuring its performance. While fraud detection (A) may be a byproduct of internal controls within an accounting system, it is not the primary definition of the field's role. Attesting to financial statements (B) is the specific function of auditing, which is distinct from the preparation and recording functions of accounting itself. Protecting shareholders (D) is a broader goal of corporate governance and legal frameworks, supported by but not defined as the basic mechanical role of accounting."
   },
   {
     "id": "7b094ff2-953b-4c43-90e2-3fbc1056ef80",
@@ -5852,7 +5854,8 @@
       "classificationConfidence": 0.8,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The Structural Adjustment Programme (SAP), introduced in Nigeria in 1986, marked a significant shift from state-controlled economics to market-oriented policies. This economic liberalization necessitated changes in accounting theory and practice to align with international standards, particularly regarding foreign investment, profit repatriation, and fair value reporting, which were not adequately addressed by the previous systems."
   },
   {
     "id": "4fd9e766-b57d-46bf-a109-6ddc5382282d",
@@ -5905,7 +5908,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "In accounting, a distinction is made between errors and fraud. An error is defined as an unintentional mistake in the recording or processing of financial data. Fraud involves deliberate manipulation or intentional misrepresentation. Therefore, option D correctly identifies errors as incorrect records resulting from oversights that were not intended."
   },
   {
     "id": "14df27de-7974-4069-81ec-44cc9abd219f",
@@ -5958,7 +5962,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "When a proprietor withdraws cash for personal use, the business's asset (Cash) decreases, and the owner's equity account (Drawings) increases. In double-entry bookkeeping, a decrease in an asset is recorded as a credit, so Cash Account is credited. An increase in the Drawings account (which reduces capital/equity) is recorded as a debit. Therefore, the correct entry is to debit the Drawings Account and credit the Cash Account."
   },
   {
     "id": "6f8bdb86-b44e-470d-8539-183fdf2d9d02",
@@ -6012,7 +6017,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The fundamental accounting equation is Assets = Liabilities + Owner's Equity. If creditors' accounts (Liabilities) are zero, the equation simplifies to Assets = Owner's Equity. This reflects the basic unifying concept that all assets of a business are financed either by debt (liabilities) or by the owner's investment and retained earnings (equity)."
   },
   {
     "id": "66bb47f8-7ed0-4a0a-a54b-5d4b37b54ba5",
@@ -6065,7 +6071,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The sales day book (also known as the sales journal) is a subsidiary ledger used to record all credit sales made by a business. The primary source document that evidences a credit sale transaction is the invoice issued by the seller to the buyer. Therefore, an invoice serves as the source document for entries in the sales day book."
   },
   {
     "id": "289c3c1c-b46b-4424-a57b-46c092e67188",
@@ -6118,7 +6125,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The cash book follows the equation: Opening Balance + Cash Received - Cash Paid = Closing Balance. Substituting the given values: ₦7,600 + ₦18,000 - Cash Paid = ₦9,200. Therefore, Cash Paid = ₦7,600 + ₦18,000 - ₦9,200 = ₦16,400."
   },
   {
     "id": "6d2bbbb4-38f7-4d2c-aa20-d62d559a88c9",
@@ -6171,7 +6179,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "In a three-column cash book, discount allowed (₦230) is recorded as a total on the debit side and discount received (₦255) is recorded as a total on the credit side. These two columns are memorandum totals; they are not balanced against each other within the cash book. Instead, each total is posted separately to its respective ledger account (Discount Allowed Account and Discount Received Account), and those individual balances are then taken to the trial balance. Therefore, they should not be balanced in the cash book before being taken to the trial balance."
   },
   {
     "id": "c82e4d1d-2dc6-4b91-96c0-27731f4ec868",
@@ -6225,7 +6234,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "To determine the adjusted cash balance, items are reconciled starting from either the bank statement balance or the book (company) balance. Outstanding cheques (A), deposits in transit such as deposits in the mail not yet received by the bank (C), and bank errors (D) are all adjustments made to the bank statement balance. Bank service charges (B) are already deducted by the bank and reflected in the bank statement balance; they must be subtracted from the book balance, not added or subtracted from the bank statement balance."
   },
   {
     "id": "496a5a6f-1b5b-4d46-a6ae-ee0a8cbef9cd",

@@ -124,6 +124,25 @@
       "lastCompletedQuestion": 16,
       "totalQuestions": 16,
       "updatedAt": "2026-12-28T18:00:09.974Z"
+    },
+    "[\"accounting\",\"1999\"]": {
+      "done": {
+        "0bb6251e-aaf9-4143-8b45-df234dea7f8b": "196dc73b199b9bbba0f2a89369a769e1f61dab247196fb4d7b0ff50497fad23f",
+        "517d98c1-bdef-4023-b82a-416bf6343ba3": "eeeadbe5faeeb8fb2881ebebba5774051b85996dc40421ca26c5ba987ad678dc",
+        "7b094ff2-953b-4c43-90e2-3fbc1056ef80": "0ca400edf1c35731e4ffc7a313d585b7bbe9904cf0395c6d272bc40433b17a7e",
+        "4fd9e766-b57d-46bf-a109-6ddc5382282d": "f0122d2b63288f9f000afb7c8983f9a19a6bb1f97f23c2162be66d40f65e6707",
+        "14df27de-7974-4069-81ec-44cc9abd219f": "7efbfd009da3832c8ac7e5e86a6182a3f967ee4559c7c11df9000c400cf7400c",
+        "6f8bdb86-b44e-470d-8539-183fdf2d9d02": "4f8a1ceb0a9993219d81402e1c0c738f34acad8efd0bd63e37b409c5f5918f3f",
+        "66bb47f8-7ed0-4a0a-a54b-5d4b37b54ba5": "3dd596445564b121f0b596359eed00ff29faaac7fcdf1d8e8253c8b1396c0879",
+        "289c3c1c-b46b-4424-a57b-46c092e67188": "602a70232e842966d9203fccb805f5a9c41baea30701740a908ba1ff32c971ec",
+        "6d2bbbb4-38f7-4d2c-aa20-d62d559a88c9": "70121dc6182865333cb3d8acac88cec82e7195a64f0f89c00d5f4dd349e75a50",
+        "c82e4d1d-2dc6-4b91-96c0-27731f4ec868": "157bce4ed9aece9ccde576fe46887500429b6f9bb494fb54855732bb02d0bddd"
+      },
+      "corrected": 10,
+      "completed": false,
+      "lastCompletedQuestion": 10,
+      "totalQuestions": 49,
+      "updatedAt": "2026-12-28T18:05:17.475Z"
     }
   },
   "pending": {
@@ -298,8 +317,8 @@
       "confidence": 0.75
     }
   },
-  "correctedQuestions": 83,
+  "correctedQuestions": 93,
   "currentSubject": "accounting",
-  "currentYear": 1998,
-  "updatedAt": "2026-12-28T18:00:09.974Z"
+  "currentYear": 1999,
+  "updatedAt": "2026-12-28T18:05:17.475Z"
 }
