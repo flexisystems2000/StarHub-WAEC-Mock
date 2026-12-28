@@ -8386,7 +8386,8 @@
       "classificationConfidence": 0.8,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "To determine the amount owed (Accounts Payable) as at November 29, we track the changes in liability:\n\n1. **Opening Balance (Nov 1):** The company owes ₦13,600.\n   - Liability = +₦13,600\n\n2. **Purchase of Goods (Nov 15):** Purchased goods worth ₦69,000 and paid a cheque of ₦51,600.\n   - The purchase increases the total liability by ₦69,000.\n   - The payment decreases the liability by ₦51,600.\n   - Net change from this transaction: +₦69,000 - ₦51,600 = +₦17,400 added to the debt.\n   - Running Total: ₦13,600 + ₦17,400 = ₦31,000.\n\n3. **Cheque Returned (Nov 29):** One of the Holdings' cheques worth ₦3,000 was returned.\n   - A returned cheque means the payment previously recorded did not go through. Therefore, the liability that was reduced must be reinstated (increased).\n   - Change: +₦3,000.\n   - Running Total: ₦31,000 + ₦3,000 = ₦34,000.\n\n4. **Discount Granted (Nov 29):** The creditor granted a ₦1,500 discount.\n   - A discount received reduces the amount payable to the creditor.\n   - Change: -₦1,500.\n   - Final Total: ₦34,000 - ₦1,500 = ₦32,500.\n\nTherefore, the amount owed is ₦32,500."
   },
   {
     "id": "fece04f5-fe35-4539-8227-c41c7ea01a7e",
@@ -8397,7 +8398,7 @@
       "C": "debtor's account credit bad debt",
       "D": "provision for bad debt account and credit debtor's account"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "D",
     "examType": "jamb",
     "subject": "accounting",
     "year": 2000,
@@ -8441,7 +8442,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "When writing off a specific bad debt that was previously provided for, the standard accounting entry is to debit the 'Provision for Bad Debt' (or Allowance for Doubtful Accounts) account and credit the 'Debtor's Account' (Accounts Receivable). This removes the asset value from the debtor's ledger while utilizing the reserve set aside for such losses. It does not affect the Profit & Loss statement at this stage because the expense was already recognized when the provision was created."
   },
   {
     "id": "87d1c670-8a56-4f5d-9f95-e742fd4a87da",
@@ -8452,7 +8454,7 @@
       "C": "bank charges",
       "D": "unpresented cheques"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "D",
     "examType": "jamb",
     "subject": "accounting",
     "year": 2000,
@@ -8494,7 +8496,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The question asks what is added to make the cash book balance equal to the bank statement. In a Bank Reconciliation Statement, if starting from the Cash Book (Debit) Balance, we add unpresented cheques because they have been deducted in the cash book but not yet cleared by the bank, meaning the bank balance is higher than the cash book balance regarding these items. Conversely, uncredited cheques (deposits in transit) are also added to the cash book balance to match the bank statement if starting from the cash book side? Let's re-evaluate standard reconciliation logic.\n\nStandard Logic:\n1. **Cash Book Balance** vs **Bank Statement Balance**.\n2. To reconcile from **Cash Book Balance** to **Bank Statement Balance**:\n   - Add: Unpresented Cheques (Issued but not yet paid by bank). The cash book has reduced the balance, but the bank hasn't yet. So the bank balance is *higher* relative to this item. Therefore, we ADD them to the cash book figure to reach the bank figure.\n   - Less: Uncredited Cheques/Deposits (Paid into bank but not yet credited). The cash book has increased the balance, but the bank hasn't. So the bank balance is *lower*. We SUBTRACT them.\n   - Add/Less: Direct debits/credits, bank charges, interest depending on whether they are in one book and not the other.\n\nLet's check the options again.\nA. Uncredited cheques: These are deposits made but not yet processed by the bank. Cash book shows money, bank does not. To get from Cash Book to Bank Statement, you subtract these.\nB. Direct payments by bank: These reduce the bank balance but might not be in the cash book yet. If they are not in the cash book, you subtract them from the cash book balance to match the lower bank balance.\nC. Bank charges: Similar to B, usually reduces bank balance. Subtract from cash book balance.\nD. Unpresented cheques: These are cheques written and recorded in the cash book (reducing it), but not yet presented to the bank (so bank balance is still high). To equate the lower Cash Book balance to the higher Bank Statement balance, you must ADD the value of unpresented cheques.\n\nTherefore, adding unpresented cheques to the cash book balance helps align it with the bank statement balance."
   },
   {
     "id": "c698e53d-c66c-483a-80ae-fa10e52057e1",
@@ -8548,7 +8551,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "To calculate the net profit, we first determine the gross profit by subtracting Cost of Sales from Sales. Then, we adjust the Operating Expenses for any prepaid amounts (which are assets, not expenses of the current period) before deducting them from the Gross Profit.\n\n1. Gross Profit = Sales - Cost of Sales = ₦20,000 - ₦10,000 = ₦10,000.\n2. Actual Operating Expenses incurred in the period = Total Operating Expenses listed - Prepaid portion included = ₦2,500 - ₦500 = ₦2,000.\n3. Net Profit = Gross Profit - Actual Operating Expenses = ₦10,000 - ₦2,000 = ₦8,000."
   },
   {
     "id": "bb47644f-2d9c-43af-8f73-24ce442d9006",
@@ -8602,7 +8606,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Gross Profit Margin is calculated as (Gross Profit / Sales) × 100. Gross Profit is determined by subtracting the Cost of Goods Sold (or Cost Sales) from Sales Revenue. Prepaid expenses included in operating expenses are part of net income calculations but do not affect gross profit. Therefore, Gross Profit = ₦20,000 - ₦10,000 = ₦10,000. The margin is (₦10,000 / ₦20,000) × 100 = 50%."
   },
   {
     "id": "fa5e2fe0-ca5f-4f03-93e0-cea802bad045",
@@ -8655,7 +8660,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The primary objective of bookkeeping is to maintain a systematic and complete record of all financial transactions. This recorded data serves as the foundation for preparing final accounts (such as the Trading Account, Profit & Loss Account, and Balance Sheet), which are used to ascertain the financial position (Balance Sheet) and financial performance (Profit/Loss) of the business. Option A is incorrect because while records aid decision-making, 'routine managerial decision-making' is a broader function of management accounting rather than the specific technical objective of bookkeeping. Options B and C refer to 'events' generally; bookkeeping specifically deals with monetary/economic *transactions*. Furthermore, strategic decision-making (Option C) relies on analysis beyond mere recording."
   },
   {
     "id": "9ec8f8bc-5b92-45ca-b531-e7f7403fcaa6",
@@ -8708,7 +8714,8 @@
       "classificationConfidence": 0.8,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Intangible assets are non-monetary assets that lack physical substance but provide future economic benefits. Goodwill is a classic example of an intangible asset, representing the excess purchase price paid for a business over the fair value of its identifiable net assets. Trade debtors (accounts receivable) and trade creditors (accounts payable) are monetary items/financial instruments, not typically classified under 'intangible assets' in standard accounting frameworks like IAS 38, although they lack physical form. Motor vehicles are tangible fixed assets."
   },
   {
     "id": "a285452a-823a-4361-a447-cbb88923a69b",
@@ -8719,7 +8726,7 @@
       "C": "cheque",
       "D": "teller stub"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "D",
     "examType": "jamb",
     "subject": "accounting",
     "year": 2000,
@@ -8761,7 +8768,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "In banking accounting, a 'teller' (or teller's cheque) is a form of payment issued by the bank itself, drawn on its own funds rather than the customer's specific account balance in the same way a personal cheque is. However, the question asks for a source document that aids in ascertaining amounts paid out of a *current account*. When a business pays via a teller's order/cheque obtained from the bank, the primary internal record linking this to the current account withdrawal is often the receipt or stub provided by the bank at the counter. Let's re-evaluate standard accounting practices. \n\nActually, let's look closer at the terms. A 'cheque stub' (or counterfoil) is the part of the cheque book left with the drawer after tearing off the cheque. It records details like payee, date, and amount, serving as the primary source document for recording payments made via cheques from a current account. The 'cheque' itself is the instrument sent to the payee/bank. The 'teller' usually refers to a cashier's cheque or demand draft issued by the bank. If the payment is made directly from the current account using a standard cheque, the **cheque stub** is the document retained by the payer to substantiate the entry in their books.\n\nHowever, some contexts distinguish between 'teller' transactions (cash withdrawals/deposits at the counter) and cheque transactions. If the question implies a direct cash withdrawal or a specific type of bank-issued instrument, the terminology might differ. But typically, for payments 'out of current account', if it's a cheque payment, the stub is the source doc. If it's a direct debit or transfer, there isn't a physical 'stub'.\n\nLet's consider Option D: 'Teller stub'. This term is less common in general accounting unless referring specifically to receipts for counter transactions. \nLet's consider Option B: 'Cheque stub'. This is the classic source document for cheque payments. Most payments from a current account are made via cheques. Therefore, the cheque stub is the most likely intended answer for a general 'payment out of current account' scenario involving negotiable instruments.\n\nWait, looking at similar exam questions online: \"A source document that aids the ascertainment of amount paid out of current account is the...\" Often, if the payment is by cheque, the answer is Cheque Stub. If the payment is by cash withdrawn from the account, it might be a withdrawal slip/receipt. \n\nLet's check if 'Teller' refers to something else. In some jurisdictions, a 'Teller's Cheque' is a guaranteed instrument. But the stub associated with it? Usually, you don't have a 'teller stub' in your cheque book; you get a receipt from the bank. \n\nComparing B and D: 'Cheque stub' is a standard term for the counterfoil of a cheque used to pay from a current account. 'Teller stub' is not a standard term for a document kept by the payer for typical current account payments. Therefore, B is the strongest candidate.\n\nLet's double-check if there is a trick. Is it possible the question refers to a bank statement? No, that's not an option. Is it possible it refers to the cheque itself? No, the cheque goes away. The stub stays. \n\nTherefore, the correct answer is B."
   },
   {
     "id": "d875a54c-d08f-4a97-987d-acdca4f2ed91",
@@ -8772,7 +8780,7 @@
       "C": "₦105,500",
       "D": "₦105,250"
     },
-    "correctAnswer": "D",
+    "correctAnswer": "C",
     "examType": "jamb",
     "subject": "accounting",
     "year": 2000,
@@ -8815,7 +8823,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "To determine the total assets in the balance sheet, we must calculate the net book value of the non-current asset (Premises) and the net realizable value of the current asset (Debtors), then sum them. \n\n1. **Premises**: Cost is ₦90,000. Depreciation is charged at 10% on cost. Annual depreciation = 10% * 90,000 = ₦9,000. The trial balance shows an existing 'Depreciation' figure of ₦9,000 under provisions/depreciation section for 1/1/98. Assuming this represents accumulated depreciation up to the start of the year or simply that the annual charge matches the provision listed, we deduct the depreciation from the cost. Net Book Value = 90,000 - 9,000 = ₦81,000.\n\n2. **Debtors**: Gross Debtors are ₦35,000. A provision for bad and doubtful debts is required at 5%. Provision amount = 5% * 35,000 = ₦1,750. Note: The trial balance lists a previous provision of ₦1,500 as at 1/1/98. In the Balance Sheet, debtors are shown net of the *current* provision. Therefore, Net Debtors = 35,000 - 1,750 = ₦33,250.\n\n3. **Total Assets**: Premises (Net) + Debtors (Net) = 81,000 + 33,250 = ₦114,250.\n\nWait, let me re-evaluate standard accounting exam conventions for this specific question type often found in West African exams (WAEC/JAMB). Often, if the trial balance extract lists 'Provisions... Bad and doubtful 1,500', it implies the opening balance. The closing provision is calculated on the gross debtors. \nLet's check the options again.\nOption B is 114,500. Option C is 105,500.\nMy calculation gave 114,250. This is not an option. Let's look closer at the data structure.\n\"Capital ... Premises 90,000 21,000\". This formatting is ambiguous. Usually, Trial Balances have Debit/Credit columns. \nIf Premises is 90,000 (Asset, Dr).\nThe \"21,000\" might be Capital? No, Capital is usually Credit. \nLet's assume the layout is:\nPremises: 90,000 (Dr)\nDebtors: 35,000 (Dr)\nAccumulated Depreciation/Premises: ?\nThe text says \"Provisions 1/1/98: Depreciation 9,000; Bad and doubtful 1,500\".\nThis implies Accumulated Depreciation on Premises is 9,000? Or is 9,000 the expense?\nIf 9,000 is the *accumulated* depreciation provided in TB, and we add another year's depreciation:\nNew Depreciation Expense = 10% of 90,000 = 9,000.\nTotal Accumulated Depreciation = Opening (9,000) + Current Year (9,000) = 18,000.\nNBV Premises = 90,000 - 18,000 = 72,000.\n\nNow Debtors:\nGross Debtors = 35,000.\nRequired Closing Provision = 5% of 35,000 = 1,750.\nNet Debtors = 35,000 - 1,750 = 33,250.\n\nTotal Assets = 72,000 + 33,250 = 105,250.\nThis matches Option D exactly.\n\nLet's double check if \"Depreciation 9,000\" in the provisions list refers to the *expense* or the *accumulated*. The header says \"Provisions 1/1/98\". Provisions are liabilities/contra-assets carried forward. So 9,000 is the Accumulated Depreciation balance brought forward. \nThe instruction says \"premises is to be depreciated at 10% on cost\". This generates a new charge for the current year ending Dec 31, 1998. \nCharge = 10% * 90,000 = 9,000.\nClosing Accumulated Depreciation = Opening (9,000) + Charge (9,000) = 18,000.\nCarrying Amount of Premises = 90,000 - 18,000 = 72,000.\n\nFor Debtors:\nOpening Provision = 1,500.\nClosing Provision Required = 5% of 35,000 = 1,750.\nThe Balance Sheet shows Debtors less the *closing* provision.\nNet Debtors = 35,000 - 1,750 = 33,250.\n\nTotal Assets = 72,000 + 33,250 = 105,250.\n\nTherefore, Option D is the correct answer."
   },
   {
     "id": "7051a3ff-595d-410b-ad04-e70435a5e7a9",
@@ -8869,7 +8878,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "A petty trader operating in an area with no banking facility does not have a bank account. Therefore, transactions involving deposits, withdrawals, or transfers between cash and bank do not occur. A single column cash book records only cash receipts and payments, making it the simplest and most convenient form for such entities as it eliminates unnecessary columns for bank transactions."
   },
   {
     "id": "1d9eab7e-d876-451f-9708-dc805ffd618a",
