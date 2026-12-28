@@ -166,13 +166,22 @@
         "60690c28-6b99-410c-89ca-185d74dfc3ef": "ee5942ed66c2ea2c763676df6958d02d5f9e2c06f51c6d76cd3a2c90559519ac",
         "a3a67890-f5fe-4f32-a284-0fcf1bea559d": "d34a64dd3aa5cb311cacd7f2bf31deb0051609e54a42a96eae0364711093e86b",
         "152a7912-3e35-4ed0-a490-2fc7be45a570": "22f4518b2647e3904789604725f05c563e0bc973d87d67727fb911e626b3465b",
-        "ce947d12-2a84-4dd6-89e3-fea986ef25b4": "a3bf028a89e3e34e85887540a1e7826d76d2dc8aed8b207764db27cccb6d5591"
+        "ce947d12-2a84-4dd6-89e3-fea986ef25b4": "a3bf028a89e3e34e85887540a1e7826d76d2dc8aed8b207764db27cccb6d5591",
+        "b64d18d8-449a-4875-afe7-c769b3efd763": "5c0c7d4a9cf35c37ea42104136a8c8933ea65fd97f2a1f23ba313c417e484100",
+        "5991f884-04ba-4ad8-87cc-e0271364d49f": "8b4672a9367f4cbf348600202800b6770c3cb2ae0c8698254cb66fd95c6cf2b8",
+        "d847f4b6-96f9-4e6c-b37f-bbefdb57db54": "514c9cdb31edb773e849c8f74f1f65bf1fa4302dda62af2b288d8599591097ed",
+        "c2efecd3-5692-407e-bc83-338d4c593a0f": "9323be74120c0c7999ffa68b2bb55e9c7dd4bfb32c8dafee6b88cc56b0511169",
+        "ee9adbe4-303e-43c6-97f4-0782bfabcdb5": "ae3a91ea05a0d8f418dc1524422dda22d4fd83bedea895a1d25778fe0001bb47",
+        "feea0a4f-8c48-4494-b160-c52ba7df1386": "c847df46b7bfd5680e14e19f275d4f83ce474314f0a807fb8f52c83db9b6cb2a",
+        "dff3bc17-b721-4dda-b6a7-4d03ee4294bb": "ae801e9da944180457342f3b635cf447b5032bba5cc461e3dfd0c778af661338",
+        "06831a57-79f3-4792-901b-66c10d0d3703": "499f8dbc7f1eb3bc0a6beda17147f7b3353c13d551ad42adeb29904777341fa3",
+        "f5b67582-6f26-47d9-ac68-a9fe918eaf1d": "e69aa1ea6655a445a70806f19c0d699e57c5a8b2c7d6bc58e6a8fe9127232aa9"
       },
-      "corrected": 37,
-      "completed": false,
-      "lastCompletedQuestion": 40,
+      "corrected": 43,
+      "completed": true,
+      "lastCompletedQuestion": 49,
       "totalQuestions": 49,
-      "updatedAt": "2026-12-28T18:38:27.955Z"
+      "updatedAt": "2026-12-28T22:34:56.269Z"
     }
   },
   "pending": {
@@ -365,10 +374,34 @@
       "year": "1999",
       "questionId": "ce947d12-2a84-4dd6-89e3-fea986ef25b4",
       "reason": "image_requires_vision"
+    },
+    "[\"accounting\",\"1999\"]:feea0a4f-8c48-4494-b160-c52ba7df1386": {
+      "subject": "accounting",
+      "year": "1999",
+      "questionId": "feea0a4f-8c48-4494-b160-c52ba7df1386",
+      "reason": "low_confidence_or_invalid_answer",
+      "candidateAnswer": "D",
+      "confidence": 0.82
+    },
+    "[\"accounting\",\"1999\"]:06831a57-79f3-4792-901b-66c10d0d3703": {
+      "subject": "accounting",
+      "year": "1999",
+      "questionId": "06831a57-79f3-4792-901b-66c10d0d3703",
+      "reason": "The passage was empty, so the answer relies on general knowledge of government accounting fund classifications. Option A contains the most accurate set of recognized government fund types despite appearing truncated.",
+      "candidateAnswer": "A",
+      "confidence": 0.75
+    },
+    "[\"accounting\",\"1999\"]:f5b67582-6f26-47d9-ac68-a9fe918eaf1d": {
+      "subject": "accounting",
+      "year": "1999",
+      "questionId": "f5b67582-6f26-47d9-ac68-a9fe918eaf1d",
+      "reason": "low_confidence_or_invalid_answer",
+      "candidateAnswer": "B",
+      "confidence": 0.85
     }
   },
-  "correctedQuestions": 120,
+  "correctedQuestions": 126,
   "currentSubject": "accounting",
   "currentYear": 1999,
-  "updatedAt": "2026-12-28T18:38:27.955Z"
+  "updatedAt": "2026-12-28T22:34:56.269Z"
 }
