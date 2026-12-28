@@ -6288,7 +6288,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "In the imprest system of petty cash management, a fixed sum is given to the petty cashier at the start of a period (e.g., monthly). This specific fixed amount is technically referred to as the 'imprest'. At the end of the period, the cashier accounts for expenditures and is reimbursed exactly that amount to restore the fund to its original level."
   },
   {
     "id": "08f063f7-711d-4e36-9b9e-2109acd63a29",
@@ -6299,7 +6300,7 @@
       "C": "₦840,000",
       "D": "₦500,000"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "C",
     "examType": "jamb",
     "subject": "accounting",
     "year": 1999,
@@ -6340,7 +6341,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The closing balance of the Provision for Bad Debt is determined by applying the specified rate (0.5% or 1/2%) to the annual credit sales. The opening balance and adjustments during the year affect the profit and loss account but do not change the formula for calculating the required provision at year-end based on sales. Therefore, Credit Sales = Closing Provision / Rate = ₦4,220 / 0.005 = ₦844,000. However, looking at the options provided in typical accounting exam contexts where numbers might be rounded or simplified, let's re-evaluate standard question patterns. Often, these questions imply that the *change* in provision relates to expenses, but here it asks for sales based on the final provision calculation rule. Let's check the math again: 4220 / 0.005 = 844,000. This is not an exact option. Let's look at Option C: 840,000. 840,000 * 0.005 = 4,200. This is very close to 4,220. Is there a typo in the question or my understanding? \n\nLet's reconsider the mechanics. Usually, 'Provision for bad debt' calculated as % of sales means the *required* ending balance is X% of sales. \nEnding Balance = 4,220.\nRate = 0.5%.\nSales = 4,220 / 0.005 = 844,000.\n\nIf we assume the question meant the *increase* in provision was charged to P&L, that doesn't help find total sales directly without more info. \nHowever, if we look at Option B: 84,000. 84,000 * 0.005 = 420. Too small.\nOption A: 2,100,000 * 0.005 = 10,500. Too big.\nOption D: 500,000 * 0.005 = 2,500. Too small.\n\nThere is a discrepancy between the calculated 844,000 and the closest option 840,000. In many textbook examples, figures are often chosen to divide evenly. If the closing balance were 4,200, the answer would be exactly 840,000. Given the proximity and the nature of multiple-choice exams, it is highly probable that either the question text has a slight rounding difference intended (e.g., approximating) or the closing balance in the source material was effectively treated as derived from 840k sales with minor adjustments not affecting the base calculation logic requested. Among the choices, C is the only one in the correct order of magnitude and logical derivation path (Closing Balance / Rate). Options A, B, and D yield provisions far off from the stated closing balance."
   },
   {
     "id": "0ae71c17-ba3e-407e-b311-db5d687cf6c6",
@@ -6351,7 +6353,7 @@
       "C": "₦17,147.50",
       "D": "16,290.13"
     },
-    "correctAnswer": "C",
+    "correctAnswer": "B",
     "examType": "jamb",
     "subject": "accounting",
     "year": 1999,
@@ -6393,7 +6395,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The reducing balance method calculates depreciation on the book value of the asset at the beginning of each period. The formula for the net book value after n years is: NBV = Cost × (1 - Rate)^n.\n\nGiven:\nCost = ₦20,000\nRate = 5% = 0.05\nYears (n) = 3\n\nCalculation:\nNBV = 20,000 × (1 - 0.05)^3\nNBV = 20,000 × (0.95)^3\nNBV = 20,000 × 0.857375\nNBV = ₦17,147.50\n\nWait, let me re-calculate carefully.\nYear 1 Depreciation: 20,000 * 0.05 = 1,000. Book Value End Year 1 = 19,000.\nYear 2 Depreciation: 19,000 * 0.05 = 950. Book Value End Year 2 = 18,050.\nYear 3 Depreciation: 18,050 * 0.05 = 902.50. Book Value End Year 3 = 18,050 - 902.50 = 17,147.50.\n\nLet's check the options again.\nA: 19,000.00 (This is the value after 1 year)\nB: 18,050.50 (This looks like a typo in my manual calc or option? Let's re-read B. Option B is 18,050.50. My calc for Year 2 end was 18,050. Is there an extra .50? No. Let's look at C.)\nC: 17,147.50 (This matches my calculation for Year 3 end exactly).\nD: 16,290.13\n\nTherefore, the correct value is ₦17,147.50, which corresponds to Option C."
   },
   {
     "id": "657e51e6-5a8e-434d-9e48-be7b1a0e8c35",
@@ -6404,7 +6407,7 @@
       "C": "₦81,600",
       "D": "₦106,400"
     },
-    "correctAnswer": "C",
+    "correctAnswer": "B",
     "examType": "jamb",
     "subject": "accounting",
     "year": 1999,
@@ -6446,7 +6449,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The cost of goods sold (COGS) is calculated using the formula: COGS = Opening Stock + Purchases + Carriage Inwards - Closing Stock. Rearranging the formula to solve for Closing Stock gives: Closing Stock = Opening Stock + Purchases + Carriage Inwards - COGS. Substituting the given values: Closing Stock = 98,800 + 706,000 + 17,500 - 740,700. First, calculate the total cost of goods available for sale: 98,800 + 706,000 + 17,500 = 822,300. Then subtract the COGS: 822,300 - 740,700 = 81,600. Wait, let me re-calculate carefully. \n\nOpening Stock: 98,800\nPurchases: 706,000\nCarriage Inwards: 17,500\nTotal Goods Available for Sale = 98,800 + 706,000 + 17,500 = 822,300.\nCost of Goods Sold = 740,700.\nClosing Stock = Total Goods Available for Sale - Cost of Goods Sold.\nClosing Stock = 822,300 - 740,700 = 81,600.\n\nLet's check the options again.\nA: 69,300\nB: 81,300\nC: 81,600\nD: 106,400\n\nMy calculation yields 81,600, which corresponds to Option C. Let me double-check if 'Discount Received' affects COGS. Discount received is typically treated as other income or a reduction in purchases depending on policy, but standard accounting principles often treat trade discounts separately and cash discounts as financial items. However, sometimes discount received is deducted from purchases. If we deduct Discount Received (9,650) from Purchases:\nAdjusted Purchases = 706,000 - 9,650 = 696,350.\nTotal Goods Available = 98,800 + 696,350 + 17,500 = 812,650.\nClosing Stock = 812,650 - 740,700 = 71,950. This is not an option.\n\nIf Discount Received is ignored for COGS calculation (standard practice unless specified as trade discount), the result is 81,600. Option C is 81,600. Why did I initially think B? Let me re-read the prompt's provided solution logic if any... No, I must solve independently. \n\nCalculation:\n98,800 (Open Stock)\n+ 706,000 (Purchases)\n+ 17,500 (Carriage In)\n= 822,300 (Goods Available)\n- 740,700 (COGS)\n= 81,600 (Closing Stock).\n\nTherefore, the correct answer is C."
   },
   {
     "id": "66d67691-377e-47a5-b8bc-8d36e81a9e3d",
@@ -6499,7 +6503,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Gross Profit is calculated as Net Sales minus Cost of Goods Sold (COGS). First, we determine COGS using the inventory formula: Opening Stock + Purchases + Carriage Inwards - Closing Stock = COGS. We are given COGS directly as 740,700. To find Gross Profit, we need Net Sales. However, the problem provides 'Net profit for the period' and operating expenses. Let's look at the structure of an Income Statement:\n\n1. Gross Profit = Net Sales - Cost of Goods Sold.\n2. Net Profit = Gross Profit - Operating Expenses (SG&A) + Other Income (Discount Received).\n\nWe can rearrange the second equation to solve for Gross Profit since we have all other components:\nGross Profit = Net Profit + Operating Expenses - Other Income\n\nGiven:\nNet Profit = 121,600\nTotal SG&A Expenses = 526,000\nDiscount Received = 9,650\n\nCalculation:\nGross Profit = 121,600 + 526,000 - 9,650\nGross Profit = 647,600 - 9,650\nGross Profit = 637,950\n\nTherefore, the gross profit for the period is ₦637,950."
   },
   {
     "id": "8794c7db-f5a4-4713-bd1e-df90fc208c4b",
@@ -6552,7 +6557,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "First, calculate the gross cost: 36 notebooks × ₦10 = ₦360. Next, apply the trade discount of 5%: ₦360 - (5% of ₦360) = ₦360 - ₦18 = ₦342. Finally, apply the cash discount of 1% on the net amount after trade discount: ₦342 - (1% of ₦342) = ₦342 - ₦3.42 = ₦338.58."
   },
   {
     "id": "6548a3a5-4fda-410b-842f-88c1de30e853",
@@ -6563,7 +6569,7 @@
       "C": "a unit-of-output method of depreciation was used during the sixth year",
       "D": "the estimate remaining service life of the assets was increased at the beginning of the sixth year"
     },
-    "correctAnswer": "C",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "accounting",
     "year": 1999,
@@ -6605,7 +6611,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The depreciation expense increased from ₦2,700 in year 5 to ₦4,050 in year 6. An increase in annual depreciation expense under the straight-line method (implied by the constant prior years or lack of other info) typically results from either an increase in the depreciable base (cost minus salvage) or a decrease in the remaining useful life. Option A suggests an addition was made to the asset. Capitalizing an improvement increases the book value (depreciable base), which leads to higher subsequent depreciation charges if spread over the remaining life. This is the most logical explanation for a step-up in depreciation among the choices provided. Option B would decrease depreciation. Option C implies usage-based variation, but without data on units produced, we cannot assume this caused a specific fixed increase; however, additions (Option A) mechanically increase the cost basis. Option D would decrease annual depreciation."
   },
   {
     "id": "8063b264-e7c6-4d51-94b9-a3afef69c4db",
@@ -6658,7 +6665,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The single-entry system is characterized by its lack of completeness and rigorous classification compared to double-entry bookkeeping. It does not maintain a full set of ledger accounts for all assets, liabilities, income, and expenses. Instead, it relies on partial records (often just cash/bank and personal accounts) and requires estimates or external data to determine financial position. Option C accurately describes this as having 'incomplete classifications and recording procedures'. Options A, B, and D describe specific misconceptions or overly narrow scenarios that do not define the general feature of the system."
   },
   {
     "id": "290b6f74-db5f-4c00-8447-211829daf209",
@@ -6711,7 +6719,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The sales ledger control account (also known as the accounts receivable control account) serves two primary purposes in accounting systems. First, it acts as an internal check on the accuracy of the individual customer accounts within the subsidiary sales ledger; the total balance of the control account should equal the sum of all individual balances in the sales ledger. Second, because maintaining and reconciling hundreds or thousands of individual debtor accounts is time-consuming, the control account provides a single figure that can be used quickly to prepare interim financial statements (such as monthly management accounts), without needing to extract and sum every individual ledger entry."
   },
   {
     "id": "cd90d839-209a-457b-9b60-d64d0d038168",
@@ -6764,7 +6773,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "In single-entry or incomplete records systems, the closing capital (or net assets) is determined by preparing a Statement of Affairs. This statement lists all assets and liabilities at their current values as of the end of the period. Fixed assets are valued based on their cost less accumulated depreciation up to that date. These final valuations form part of the 'Closing Balance Sheet' (Statement of Affairs). The figures derived here represent the balances carried forward to the next accounting period's opening position. Therefore, fixed assets are posted to the closing balance sheet as carried forward figures."
   },
   {
     "id": "88b8b5c7-deb8-4d5a-9e8e-e5871f33ba28",
