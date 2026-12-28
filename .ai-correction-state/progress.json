@@ -99,6 +99,25 @@
       "lastCompletedQuestion": 90,
       "totalQuestions": 90,
       "updatedAt": "2026-12-27T14:04:48.219Z"
+    },
+    "[\"accounting\",\"1998\"]": {
+      "done": {
+        "8b107ebd-95cf-4ebc-abd3-f40e4bc6bb2c": "f99e39dc785dad8da8f2732b4de6b6719f85dd2d2872d7f4cd372285e1ba4387",
+        "304b198c-c07d-4c1f-8d3d-369ff135a56f": "6e8246fb186ca2106c82da9d1a48aff0075c1028746ed69a7ceef15cc0652017",
+        "acfec091-088b-437f-adc3-e5c68f2125d8": "9eda8fe0dd9889bce6509c05e4cc9381b8b5d3aec514103a210c80b6b9960662",
+        "ed911f1c-670e-4ed8-9694-73469d86c1c5": "eade9a12a72bd28360d39365f8de94661bf11379868ac213829e91a79636d25c",
+        "3550b51f-b610-4f13-be27-ed9a180c0167": "63b4aa9e683292375f7258ec252f69a3dba049f435a1a71bbc8699f69eb2097f",
+        "d796170f-6d8a-4cc3-816c-1a5945c91c5e": "b17da46b6ed68dc37cdb3eb6c077c2461fedd9fcbac48831ce71793e94450374",
+        "21d1cb37-d797-4346-9acf-3769dbd21b1a": "7b3bfae5dde4e29dd4510c215ddd1a24010c4aa69ca07a30f8448527d41ec5d1",
+        "a1f582d8-7cf1-47d8-8ab6-46b22603893c": "0a878bc4309fba30399f34c4d770062d076d9b265e151c1ff99acf009a502cfc",
+        "d0eb10d8-c126-4de0-ba68-647e403d2ad5": "52a4a798043cb4e9187bcca3dadac9cd565972e0974772b7a6895d52dc44b419",
+        "a94516c2-2573-417f-ac9b-a0394f2bd9ca": "4cdecef0d0de0fcd9ea7c6120326e3e4160a704fee35561c1a484580629d6a43"
+      },
+      "corrected": 9,
+      "completed": false,
+      "lastCompletedQuestion": 10,
+      "totalQuestions": 16,
+      "updatedAt": "2026-12-28T17:55:59.773Z"
     }
   },
   "pending": {
@@ -263,10 +282,18 @@
       "reason": "low_confidence_or_invalid_answer",
       "candidateAnswer": "A",
       "confidence": 0.85
+    },
+    "[\"accounting\",\"1998\"]:8b107ebd-95cf-4ebc-abd3-f40e4bc6bb2c": {
+      "subject": "accounting",
+      "year": "1998",
+      "questionId": "8b107ebd-95cf-4ebc-abd3-f40e4bc6bb2c",
+      "reason": "low_confidence_or_invalid_answer",
+      "candidateAnswer": "C",
+      "confidence": 0.75
     }
   },
-  "correctedQuestions": 68,
+  "correctedQuestions": 77,
   "currentSubject": "accounting",
-  "currentYear": 1997,
-  "updatedAt": "2026-12-27T14:04:48.219Z"
+  "currentYear": 1998,
+  "updatedAt": "2026-12-28T17:55:59.773Z"
 }
