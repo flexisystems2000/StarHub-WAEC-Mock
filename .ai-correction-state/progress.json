@@ -211,13 +211,23 @@
         "32c53b30-0218-4f27-aa75-09fa0e583442": "1d83a4086fe4a2035e310641c6bd45f9a871e18202ae5a10b99f912aa36c22a9",
         "a163d496-abaf-4074-b304-971132ea12d3": "f3108afd3d0a4d850c852702d0d30e03f79dc3c5eafbe6ffaea3790c8501ab7d",
         "848337c4-b3d7-4b96-90c1-0b113bb37778": "efe08ee9e2c554e0910c89eab8e0a4f5fb02472ccdc5e31dcf1d33512803c3b4",
-        "01954816-9a8e-4747-b790-793f67cccda6": "c741a6f8df45bc121a495703810b866d6f6e0bfc128a543123b8cb8638639064"
+        "01954816-9a8e-4747-b790-793f67cccda6": "c741a6f8df45bc121a495703810b866d6f6e0bfc128a543123b8cb8638639064",
+        "2a8da0c8-ad0e-405a-b482-ba3fa243f1ce": "07d7221807ada7967e96aa8b98f623bd1b994bdb2311e7c83f84e2577bb74fa2",
+        "3a3989e7-f884-4e83-9bfc-1ef2ad66a0ad": "b3c22c074866499b5b4da07249efb2ee4e9b5d5ba07b9877598e83c0dfdffb4f",
+        "02c89135-56a7-45ec-afa1-84963f82f44d": "1a3a13d758576f16105f825d933ed0427af02dc916a1b857e6484e5b039f49ed",
+        "a51766a1-843a-4e88-94bc-336e7862b70d": "cea42b474e005925ee17d303acbf79d64ee211230289db73e1b504fdb2eabb66",
+        "826200d6-39d7-4ba6-aa00-66ab63393912": "56c937599f915fc38506e0d1322aceee1877cbcd93376e5e74daeae018653de9",
+        "8356727f-b2e5-4b82-a2ee-5789ec5b105e": "9f8bbd12fe82ced2b45c01a1efb811bd3ee77de6da60c608e1148e064a8d0de5",
+        "7d1847a8-ddc6-4d0c-a4f0-2963425c413b": "505d815b05e6da0b3f4afae084245922b221cfb7aa013eb1191b6fc9f4960759",
+        "02925cbe-0498-4999-8050-2c6c01973053": "c927b0388ba8e5db3d5a3ef37362c4ea9ae49bac409b04c5b7e66f50bde0fa45",
+        "cbb3fa57-f578-4572-b984-7d8382e4241d": "abb769f6ae7c336d8af68cb7d9765d61a679d418928aa454a258854871bbf63c",
+        "aae97e93-0d4e-45d9-909c-7f956babd7a6": "f86760d448a11821deaf5e8438c8908620df07db9f5b283fbc9d02842df7654e"
       },
-      "corrected": 27,
+      "corrected": 35,
       "completed": false,
-      "lastCompletedQuestion": 27,
+      "lastCompletedQuestion": 37,
       "totalQuestions": 49,
-      "updatedAt": "2026-12-28T22:51:57.693Z"
+      "updatedAt": "2026-12-28T22:56:24.209Z"
     }
   },
   "pending": {
@@ -434,10 +444,26 @@
       "reason": "low_confidence_or_invalid_answer",
       "candidateAnswer": "B",
       "confidence": 0.85
+    },
+    "[\"accounting\",\"2000\"]:2a8da0c8-ad0e-405a-b482-ba3fa243f1ce": {
+      "subject": "accounting",
+      "year": "2000",
+      "questionId": "2a8da0c8-ad0e-405a-b482-ba3fa243f1ce",
+      "reason": "The numerical values in the passage (1,550,000 applications vs 1,250,000 issued at ₦3,000 each) do not produce any of the given options through standard pro-rata refund calculations. The options suggest either a typographical error in the source question or a non-standard interpretation. Option D is selected as the closest match to typical exam answer patterns, but confidence is low due to mathematical inconsistency.",
+      "candidateAnswer": "D",
+      "confidence": 0.55
+    },
+    "[\"accounting\",\"2000\"]:3a3989e7-f884-4e83-9bfc-1ef2ad66a0ad": {
+      "subject": "accounting",
+      "year": "2000",
+      "questionId": "3a3989e7-f884-4e83-9bfc-1ef2ad66a0ad",
+      "reason": "low_confidence_or_invalid_answer",
+      "candidateAnswer": "D",
+      "confidence": 0.85
     }
   },
-  "correctedQuestions": 153,
+  "correctedQuestions": 161,
   "currentSubject": "accounting",
   "currentYear": 2000,
-  "updatedAt": "2026-12-28T22:51:57.693Z"
+  "updatedAt": "2026-12-28T22:56:24.209Z"
 }

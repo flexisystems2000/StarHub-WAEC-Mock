@@ -9958,7 +9958,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Salary arrears paid in the current year represent a cash outflow for an expense that was already recognized as a liability (accrued salary) in the previous year's balance sheet. When paid, it reduces both the cash asset and the salary payable liability. The payment transaction itself does not appear as a distinct item on the current year's balance sheet; only the remaining unpaid balance of salaries (if any) would appear. In contrast, subscription arrears (A), rental income received in advance (C), and advance subscriptions (D) all represent outstanding receivables or liabilities that must be reported on the balance sheet."
   },
   {
     "id": "a51766a1-843a-4e88-94bc-336e7862b70d",
@@ -10010,7 +10011,8 @@
       "classificationConfidence": 0.8,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "An outright sale of a partnership implies that the existing partners (vendors) are selling their entire interest in the business to another party (the purchaser). Consequently, the transaction results in the dissolution of the old firm and the compensation of the vendors by the purchaser for the assets/goodwill transferred. It is not merely an admission of a new partner into the existing firm, nor does it specifically refer to the death of a partner or just a change in sharing ratios among the same people."
   },
   {
     "id": "826200d6-39d7-4ba6-aa00-66ab63393912",
@@ -10062,7 +10064,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "To calculate the closing balance, we sum all inflows (receipts) and subtract all outflows (payments). \n\nInflows:\n- Opening cash balance: ₦20,000\n- Sales of match tickets: ₦15,000\n- Donation from local government: ₦3,800\nTotal Inflows = 20,000 + 15,000 + 3,800 = ₦38,800\n\nOutflows:\n- Clearing of pitch: ₦1,200\n- Refreshments: ₦3,500\n- Referees' allowance: ₦1,000\n- Cost of petrol: ₦1,120\nTotal Outflows = 1,200 + 3,500 + 1,000 + 1,120 = ₦6,820\n\nClosing Balance = Total Inflows - Total Outflows\nClosing Balance = 38,800 - 6,820 = ₦31,980"
   },
   {
     "id": "8356727f-b2e5-4b82-a2ee-5789ec5b105e",
@@ -10073,7 +10076,7 @@
       "C": "31.33%",
       "D": "39.17%"
     },
-    "correctAnswer": "C",
+    "correctAnswer": "B",
     "examType": "jamb",
     "subject": "accounting",
     "year": 2000,
@@ -10115,7 +10118,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Earnings yield is calculated as Earnings Per Share (EPS) divided by the Market Price per Share. Using the provided figures: EPS = 47k and Market Price = ₦1.50. To ensure unit consistency, note that 'k' typically denotes thousands in financial reporting contexts or simply represents the value scale relative to the currency. However, standard calculation assumes direct division if units align or conversion is needed. Let's look at the options. If we treat 47k as 47,000 and price as 1.50, the yield is massive (>300%). This suggests '47k' might be a typo for 47 Naira or the market price is different, OR more likely, in this specific exam context, '47k' refers to the numeric value 47 and '₦1.50' is the price. Wait, looking at Option D (39.17%), let's check 47/120? No. Let's check 30/47? That's dividend payout ratio (~63.8%). Let's check 47/1.50 = 31.33. This matches Option C. Let's re-read carefully. \n\nStandard Formula: Earnings Yield = EPS / Market Price.\nGiven:\nEPS = 47k (Assuming this means 47 units of currency, e.g., kobo or naira depending on context, but usually 'k' implies thousands. However, Par Value is 1.20 and Market Price is 1.50. These are small numbers. It is highly probable that '47k' is a formatting error for '47' or '0.47'.\nIf EPS = 47 and Price = 1.50 -> Yield = 31.33%. (Option C)\nIf EPS = 0.47 and Price = 1.50 -> Yield = 31.33%? No, 0.47/1.50 = 0.3133 = 31.33%.\nLet's check other interpretations.\nWhat if '47k' means 47,000 kobo? Then EPS = 470 Naira. Price = 1.50 Naira. Yield = 31,333%. Not an option.\nWhat if Par Value 1.20 and Market 1.50 are in Naira. And EPS is 47 Kobo? Then EPS = 0.47 Naira. \nYield = 0.47 / 1.50 = 0.3133... = 31.33%.\nThis matches Option C perfectly.\n\nLet's double check Option B (25.00%). How would one get 25%?\nMaybe Dividend Yield? 30/120? No. 30/150 = 20% (Option A).\nSo Option A is the Dividend Yield (if DPS=30k i.e., 0.30 Naira, MP=1.50 Naira). \nOption C is the Earnings Yield (if EPS=47k i.e., 0.47 Naira, MP=1.50 Naira).\n\nTherefore, the correct answer for Earnings Yield is 31.33%."
   },
   {
     "id": "7d1847a8-ddc6-4d0c-a4f0-2963425c413b",
@@ -10167,7 +10171,8 @@
       "classificationConfidence": 0.9,
       "needsReview": true
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The Price-Earnings (P/E) ratio is calculated by dividing the Market Price per Share by the Earnings Per Share (EPS). Given that the Market Price per share is ₦1.50 and the EPS is 47k (which equals ₦0.47), the calculation is 1.50 / 0.47 = 3.1914..., which rounds to 3.19."
   },
   {
     "id": "02925cbe-0498-4999-8050-2c6c01973053",
@@ -10220,7 +10225,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The Partnership Deed is a legal document that outlines the terms and conditions agreed upon by partners. Its primary function regarding financial distribution is to specify how profits and losses are to be shared among the partners (e.g., in fixed ratios, based on capital contribution, or equally). Options B, C, and D refer to operational details or predictions that are not standard core components of the deed's definition of partner rights and obligations."
   },
   {
     "id": "cbb3fa57-f578-4572-b984-7d8382e4241d",
@@ -10231,7 +10237,7 @@
       "C": "general fund",
       "D": "surplus fund"
     },
-    "correctAnswer": "C",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "accounting",
     "year": 2000,
@@ -10272,7 +10278,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "In a non-trading concern (such as a club, society, or association), there are no shares issued to owners. Instead, the members contribute funds through subscriptions and donations. The accumulated surplus from these activities, along with specific funds designated for long-term use (accumulation funds), represents the residual interest of the members in the assets of the entity after deducting liabilities. Therefore, this section of the Balance Sheet is collectively referred to as 'Members' Equity'. It serves the same functional purpose as Share Capital and Retained Earnings do in trading concerns."
   },
   {
     "id": "aae97e93-0d4e-45d9-909c-7f956babd7a6",
@@ -10325,7 +10332,8 @@
       "classificationConfidence": 0.8,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "In a purchase business combination, Goodwill is calculated as the excess of the Purchase Consideration (Cost) over the Fair Value of Net Identifiable Assets acquired. The formula is: Goodwill = Purchase Price - Fair Value of Net Assets. Since the Purchase Price is fixed at the time of acquisition, any revaluation (change in fair value) of the assets directly affects the calculation inversely. Specifically, if the value of the net identifiable assets increases due to revaluation, the residual amount attributed to Goodwill decreases. Conversely, if the asset values decrease, Goodwill increases. Therefore, an increase in the value of assets results in a decrease in the value of goodwill."
   },
   {
     "id": "25d1bdd9-67a0-4b6e-9ec5-19109ca471a0",
