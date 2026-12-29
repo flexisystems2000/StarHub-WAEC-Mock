@@ -10386,7 +10386,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "In a partnership, 'appropriation of profit' refers to the distribution of net profits among partners after all expenses (including interest on loans) have been deducted. The Appropriation Account specifically records items that determine how much profit goes to each partner's capital account. These items include Interest on Capital and Salary/Commission for Partners. Interest on partners' loan is an expense charged to the Profit and Loss Account before arriving at the net profit available for appropriation. Employees' salaries are also operating expenses in the Profit and Loss Account. Partners' drawings are debited directly to the Partner's Current/Capital Account and do not appear in the P&L or Appropriation accounts as income/expenses."
   },
   {
     "id": "ff383836-da65-4d1a-8249-3a4d54d273c8",
@@ -10439,7 +10440,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Interest is calculated at 5% per annum on the amount outstanding for the relevant period. Joy’s ₦100 drawing on April 1 was outstanding for 9 months (April–December), giving ₦100 × 5% × 9/12 = ₦3.75. Joy’s ₦240 drawing on July 1 was outstanding for 6 months (July–December), giving ₦240 × 5% × 6/12 = ₦6.00. Total interest on Joy’s drawings is ₦3.75 + ₦6.00 = ₦9.75."
   },
   {
     "id": "81d5306f-533d-43b2-b81b-1d4d9e707f94",
@@ -10492,7 +10494,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Rakiya's drawings are ₦200,000 on March 31 and ₦300,000 on September 30. Assuming a December 31 year-end, interest on capital is calculated as follows: ₦200,000 × 5% × 9/12 = ₦7,500; ₦300,000 × 5% × 3/12 = ₦3,750. Total interest is ₦11,250. Since Rakiya was not credited with any income, her closing current account is debited by the drawings of ₦500,000 plus interest of ₦11,250, giving ₦511,250 debit. Option D evidently intends ₦511,250 debit, although the supplied text shows “₦511.25 debit,” which appears to be a typographical omission of a zero and decimal placement."
   },
   {
     "id": "a7d98c8a-a057-49e6-96e1-8954418ce680",
@@ -10545,7 +10548,8 @@
       "classificationConfidence": 0.8,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "In the context of business valuation and accounting, acquiring a business 'at par' means paying exactly the fair market value or book value of its net assets (total assets minus total liabilities). If the purchase consideration exceeds the net asset value, goodwill is recognized (paid at a premium). If it is less, capital reserve is created (paid at a discount). Therefore, no goodwill arises when the purchase price equals the net value."
   },
   {
     "id": "6c78ee0a-4699-423b-aeb9-5641e7ed6dab",
@@ -10598,7 +10602,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Inventory holding costs (such as storage, insurance, and opportunity cost of capital) are incurred over time based on the amount of inventory held. Therefore, the most appropriate basis for apportioning these costs among departments is the average stock value held by each department during the period. Using purchases reflects acquisition volume rather than holding duration; opening or closing stock alone does not represent the typical level of inventory held throughout the period."
   },
   {
     "id": "634342b7-7a42-453a-a510-1b4cbf7ceda0",
@@ -10651,7 +10656,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The Public Accounts Committee is the constitutional body responsible for examining the audited accounts of the Federation and such other reports as may be referred to it by the National Assembly. It is a parliamentary oversight committee, whereas an external auditor independently audits government accounts. Therefore, the correct option is A."
   },
   {
     "id": "14ddbdfc-f42b-4780-b564-799b25fa4e19",
@@ -10704,7 +10710,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Companies establish branches primarily to meet growth and diversification needs (i), reach specific customer segments or markets (ii), and comply with regulatory directives that may require local presence (iii). Increasing employees' income (iv) is not a strategic business reason for establishing physical branches; it is typically a result of operational activities or HR policy, not a driver for geographic expansion."
   },
   {
     "id": "1decec00-a220-458b-8bfe-f96c9f4b0591",
@@ -10757,7 +10764,8 @@
       "classificationConfidence": 0.8,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The national loan fund is the fund through which government borrowing and domestic lending transactions are channeled. The other options describe different categories of funds."
   },
   {
     "id": "9e3e0cf5-d092-4d70-80de-8628101fc19e",
@@ -10810,7 +10818,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The apportionment follows labour hours. Total labour hours are 1,000 + 1,400 = 2,400. Department A's share is 1,000/2,400 = 5/12, and Department B's share is 1,400/2,400 = 7/12. Applying these ratios to the ₦72 million joint cost gives ₦30 million for A and ₦42 million for B, exactly matching the stated allocations."
   },
   {
     "id": "371b1d32-e9c6-40c2-8ef0-c1ff01599bb2",
@@ -10863,7 +10872,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Recurrent expenditure, also known as revenue expenditure or operating expense, refers to costs incurred for the day-to-day running of a business or entity. These expenses are consumed within the current accounting period and do not provide benefits beyond that period. Therefore, they are expenses for a period not exceeding one year (or one operating cycle). Capital expenditures, by contrast, benefit multiple periods."
   },
   {
     "id": "2693d6bb-4298-4436-93f7-b913b8e1022e",
