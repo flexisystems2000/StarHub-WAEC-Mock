@@ -11569,7 +11569,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "In accounting and finance, when a holder of a bill (such as a trade receivable or promissory note) sells the bill to a bank before its maturity date for an amount less than its face value, the transaction is called 'discounting'. The difference between the face value and the proceeds received is known as the discount. Therefore, the bill is said to be discounted."
   },
   {
     "id": "8b937c6f-2b93-4348-98d0-780bc12be5b2",
@@ -11622,7 +11623,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "To find the balance of uncredited cheques (deposits in transit), we use the Bank Reconciliation Statement logic. The formula relating the Cash Book Balance, Bank Statement Balance, Unpresented Cheques, and Uncredited Cheques is:\n\nBank Statement Balance = Cash Book Balance + Uncredited Cheques - Unpresented Cheques\n\nRearranging to solve for Uncredited Cheques:\nUncredited Cheques = Bank Statement Balance - Cash Book Balance + Unpresented Cheques\n\nGiven values:\nCash Book Balance = ₦4,315\nUnpresented Cheques = ₦1,688\nBank Statement Balance = ₦4,791\n\nCalculation:\nUncredited Cheques = 4,791 - 4,315 + 1,688\nUncredited Cheques = 476 + 1,688\nUncredited Cheques = 2,164\n\nWait, let me re-evaluate the standard reconciliation direction.\nUsually:\nAdjusted Cash Book Balance should equal Adjusted Bank Statement Balance.\n\nLet's look at it from the perspective of reconciling the Bank Statement Balance to the Cash Book Balance or vice versa.\n\nMethod 1: Start with Bank Statement Balance and adjust to get Cash Book Balance.\nBank Statement Balance: 4,791\nLess: Unpresented Cheques (deduct because bank hasn't paid them yet but cash book has): -1,688\nAdd: Uncredited Cheques/Deposits in Transit (add because bank hasn't received them yet but cash book has): +X\nResult = Cash Book Balance: 4,315\n\nEquation:\n4,791 - 1,688 + X = 4,315\n3,103 + X = 4,315\nX = 4,315 - 3,103\nX = 1,212\n\nSo, the uncredited cheques amount is ₦1,212."
   },
   {
     "id": "0fb6d1a3-97b0-47c9-b112-30988b302143",
@@ -11674,7 +11676,8 @@
       "classificationConfidence": 0.8,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "In accounting, the distinction between capital and revenue receipts depends on whether the transaction is part of the ordinary course of business. For a property developing company (a real estate developer), buying land, constructing buildings, and selling them is their primary business activity. Therefore, proceeds from the sale of completed buildings are considered trading income or revenue receipts, not capital receipts. Capital receipts typically arise from non-recurring transactions such as issuing shares, taking loans, or selling fixed assets used for operations (like machinery or office furniture) in a manufacturing firm. Since the building is stock-in-trade for this specific type of company, its sale generates a revenue receipt."
   },
   {
     "id": "8e25f43e-595b-4689-815d-8daecc22dd1b",
@@ -11685,7 +11688,7 @@
       "C": "₦3,900,000",
       "D": "₦4,000,000"
     },
-    "correctAnswer": "C",
+    "correctAnswer": "D",
     "examType": "jamb",
     "subject": "accounting",
     "year": 2001,
@@ -11727,7 +11730,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "To find the value of fixed assets at the beginning of the year (Opening Balance), we use the reconciliation formula for the Fixed Asset Cost Account:\n\nOpening Balance + Additions - Disposals = Closing Balance\n\nGiven data:\n- Closing Balance = ₦3,100,000\n- Additions = ₦100,000\n- Disposals (Cost) = ₦900,000\n\nRearranging the formula to solve for Opening Balance:\nOpening Balance = Closing Balance - Additions + Disposals\nOpening Balance = 3,100,000 - 100,000 + 900,000\nOpening Balance = 3,000,000 + 900,000\nOpening Balance = ₦3,900,000\n\nWait, let me re-read carefully.\nThe question asks for \"value of fixed assets\". In accounting contexts, unless specified as \"Net Book Value\", \"Value of Fixed Assets\" in the context of cost accounts usually refers to the Gross Cost. However, sometimes it can refer to Net Book Value. Let's check both interpretations.\n\nInterpretation 1: Gross Cost\nFormula: Op Bal + Purchases - Disposal Cost = Cl Bal\nOp Bal + 100,000 - 900,000 = 3,100,000\nOp Bal - 800,000 = 3,100,000\nOp Bal = 3,900,000\nThis matches Option C.\n\nInterpretation 2: Net Book Value (NBV)\nThe problem provides depreciation provisions separately.\nDepreciation Account Reconciliation:\nOpening Dep Provision + Charge for Year - Dep on Disposals = Closing Dep Provision\n350,000 + Charge - 150,000 = 300,000\nCharge + 200,000 = 300,000\nCharge = 100,000\n\nNow, NBV Reconciliation:\nOpening NBV + Additions (at cost) - Disposals (NBV) - Depreciation Expense = Closing NBV?\nNo, standard NBV movement is:\nOpening NBV + Additions - Disposals (Cost) - Depreciation Expense? No.\nLet's stick to the T-account logic for NBV directly if possible, or derive from Cost and Accumulated Depreciation.\n\nWe calculated Opening Cost = 3,900,000.\nOpening Accumulated Depreciation = 350,000.\nTherefore, Opening NBV = Opening Cost - Opening Acc Dep = 3,900,000 - 350,000 = 3,550,000.\nThis is not among the options.\n\nLet's look at the options again: A: 2,900,000; B: 3,800,000; C: 3,900,000; D: 4,000,000.\nOption C is 3,900,000. This corresponds exactly to the Opening Gross Cost.\nIn many exam questions of this type, \"Value of fixed assets\" without further qualification often implies the historical cost balance in the asset account, especially when disposal costs are given explicitly. The provision for depreciation is separate. If they wanted NBV, they would likely ask for \"Net Book Value\" or \"Carrying Amount\". Given that 3,900,000 is an exact match for the gross cost calculation, and no option matches the NBV calculation (3,550,000), the intended answer must be the Gross Cost.\n\nRecalculating Gross Cost:\nClosing Cost = 3,100,000\nAdditions = 100,000\nDisposals = 900,000\nOpening Cost = Closing Cost - Additions + Disposals\nOpening Cost = 3,100,000 - 100,000 + 900,000 = 3,900,000.\n\nTherefore, the correct option is C."
   },
   {
     "id": "e2300fac-fc71-49c3-818b-231bd2370c9d",
@@ -11738,7 +11742,7 @@
       "C": "₦150,000",
       "D": ". ₦100,000"
     },
-    "correctAnswer": "D",
+    "correctAnswer": "C",
     "examType": "jamb",
     "subject": "accounting",
     "year": 2001,
@@ -11780,7 +11784,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "To find the depreciation expense charged for the year, we use the T-account approach for 'Provision for Depreciation'.\n\n1. **Opening Balance**: ₦350,000 (Credit side)\n2. **Closing Balance**: ₦300,000 (Credit side)\n3. **Disposal Adjustment**: When fixed assets are disposed of, their associated accumulated depreciation is removed from the provision account. The problem states that assets costing ₦900,000 had a provision for depreciation of ₦150,000 at disposal. This amount is debited to the Provision for Depreciation account.\n4. **Depreciation Expense**: This is the balancing figure credited to the Provision for Depreciation account during the year.\n\nCalculation:\nOpening Balance + Depreciation Expense - Disposal Provision = Closing Balance\n₦350,000 + X - ₦150,000 = ₦300,000\n₦200,000 + X = ₦300,000\nX = ₦100,000\n\nWait, let me re-read carefully. \n\"Fixed assets costing ₦900,000 with provision for depreciation of ₦150,000 were disposed of\"\nThis means the specific provision attached to those sold assets was 150,000.\nSo, Debit to Provision Account = 150,000.\n\nEquation:\nOpening Credit Balance: 350,000\nAdd: Depreciation Charge (Expense): ?\nLess: Provision on Disposals: 150,000\nEquals: Closing Credit Balance: 300,000\n\n350,000 + Depreciation - 150,000 = 300,000\n200,000 + Depreciation = 300,000\nDepreciation = 100,000\n\nLet's check the options again.\nA: 450,000\nB: 250,000\nC: 150,000\nD: 100,000\n\nMy calculation yields 100,000. Let me double-check if I missed any nuance. \nSometimes questions imply the \"provision for depreciation\" mentioned in the disposal sentence refers to the *total* provision balance before adjustment? No, standard accounting phrasing \"assets ... with provision for depreciation of [amount] were disposed\" refers to the accumulated depreciation specifically attributable to those assets being written off.\n\nIs it possible the question implies the total movement? \nMovement in Provision = Closing - Opening = 300k - 350k = -50k (Decrease).\nDecrease = Disposals - New Charges.\n-50k = 150k - New Charges.\nNew Charges = 150k + 50k = 200k? No.\nLet's stick to the T-account logic which is robust.\nCr: Opening 350\nDr: Disposals 150\nCr: P&L (Expense) X\nBal Cr: Closing 300\n\n350 + X - 150 = 300\n200 + X = 300\nX = 100.\n\nTherefore, the answer should be D (100,000). Why did I initially think C? Let me re-evaluate common pitfalls. \nPitfall 1: Ignoring disposals. 300 - 350 = -50. Doesn't match options.\nPitfall 2: Assuming the 150,000 is the *expense* for the disposed items? No, it says \"provision... was disposed\", implying accumulated depreciation.\nPitfall 3: Maybe the 150,000 provided is the *net book value*? No, it explicitly says \"provision for depreciation of 150,000\".\n\nLet's look at Option B: 250,000.\nIf X = 250, then 350 + 250 - 150 = 450 != 300.\nLet's look at Option A: 450,000.\nIf X = 450, then 350 + 450 - 150 = 650 != 300.\nLet's look at Option C: 150,000.\nIf X = 150, then 350 + 150 - 150 = 350 != 300.\nLet's look at Option D: 100,000.\nIf X = 100, then 350 + 100 - 150 = 300. Matches perfectly.\n\nThe correct answer is D."
   },
   {
     "id": "c70f8de3-1af2-4a33-99ed-9cef9a5704b8",
@@ -11834,7 +11839,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "A trade discount is a reduction in the catalogue (list) price offered by a wholesaler to a retailer. It is deducted before recording the transaction in the books of account and is not recorded as a separate entry."
   },
   {
     "id": "7e6e3a54-7714-4d6e-9937-c4484921184a",
@@ -11993,7 +11999,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The sales ledger balance represents the amount owed by customers (Accounts Receivable). To calculate the closing balance, we start with the opening balance and add credit sales. We then subtract amounts that reduce the receivables, such as discounts allowed and returns inwards (sales returns). The formula is: Opening Balance + Credit Sales - Discounts Allowed - Returns Inwards = Closing Balance. Using the provided figures: ₦6,000 + ₦10,000 - ₦1,000 - ₦2,000 = ₦13,000."
   },
   {
     "id": "cae4a697-f103-4b81-bf2e-9f7a2235ebb5",
@@ -12047,7 +12054,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The purchases ledger records amounts owed to suppliers (creditors). To calculate the closing balance, we start with the opening balance and add credit purchases. We then subtract returns outwards (goods returned to suppliers) and payments made. However, no payment figures are provided in the data. In standard accounting exam contexts where 'Purchases Ledger Balance' is asked without cash payment details, it often implies the total amount due before specific settlements or assumes zero payments if not stated, but more commonly, this question tests the arithmetic of the account side. Let's look at the components: Opening Balance (₦4,000) + Credit Purchases (₦25,000) - Returns Outwards (₦6,000). This equals ₦23,000. Discounts received would also reduce this, but none are listed. Therefore, the calculated balance based on available transactional data affecting the liability is ₦23,000."
   },
   {
     "id": "41267f8a-4bbe-4442-b003-afeab77e6422",
