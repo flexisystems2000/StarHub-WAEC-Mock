@@ -10925,7 +10925,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Reconciling the branch books with the head office books ensures that all inter-branch transactions (goods sent to branch, goods returned, cash sent/received, branch expenses, etc.) are matched and recorded in the correct period and by the correct party. Once the reconciliation is complete, the branch's revenue, expenses and results can be correctly determined, so the true profit or loss arising from branch activities can be ascertained. The purpose is therefore not to compute returns on a single shipment (A) but the overall correct profit or loss of the branch (B). Reconciliation does not give the branch operational control over stock (C) nor establish debtors' balances (D); those are matters of stock control and debtor ledger management, and reconciliation is a checking/verification procedure performed between head office and branch records."
   },
   {
     "id": "a24b48b5-ed53-42a7-81db-1401f2274790",

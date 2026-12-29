@@ -231,13 +231,15 @@
         "14ddbdfc-f42b-4780-b564-799b25fa4e19": "885bd0b7d8cfe6b0a6d0815c5ac8323dce88044eb36134ccaffb44e13294af23",
         "1decec00-a220-458b-8bfe-f96c9f4b0591": "9b055e500a423de99b124de39216fe3338d655ace1e643d12890b578d1fcdd4d",
         "9e3e0cf5-d092-4d70-80de-8628101fc19e": "4e5cc66bc6f30142f34075c38eaf73181f09e3963a5d74440a0a39769949fcdf",
-        "371b1d32-e9c6-40c2-8ef0-c1ff01599bb2": "3d375b804eb4ab9aaaad3438febb4a6a3fd24c17b7ef81b1b94fae8fd60b7cb0"
+        "371b1d32-e9c6-40c2-8ef0-c1ff01599bb2": "3d375b804eb4ab9aaaad3438febb4a6a3fd24c17b7ef81b1b94fae8fd60b7cb0",
+        "2693d6bb-4298-4436-93f7-b913b8e1022e": "f1b3faf8301ae01c9f48219ccca08125f1f5411ee6d4f8d2fae2d77e606e68b9",
+        "a24b48b5-ed53-42a7-81db-1401f2274790": "d6c6ac0fc5bac1a12dbe02feb2903ee0a8161f754a84bdb5d48bcf75df956b82"
       },
-      "corrected": 45,
-      "completed": false,
-      "lastCompletedQuestion": 47,
+      "corrected": 46,
+      "completed": true,
+      "lastCompletedQuestion": 49,
       "totalQuestions": 49,
-      "updatedAt": "2026-12-29T04:15:07.861Z"
+      "updatedAt": "2026-12-29T04:19:50.777Z"
     }
   },
   "pending": {
@@ -470,10 +472,18 @@
       "reason": "low_confidence_or_invalid_answer",
       "candidateAnswer": "D",
       "confidence": 0.85
+    },
+    "[\"accounting\",\"2000\"]:a24b48b5-ed53-42a7-81db-1401f2274790": {
+      "subject": "accounting",
+      "year": "2000",
+      "questionId": "a24b48b5-ed53-42a7-81db-1401f2274790",
+      "reason": "The exact answer using the standard formula (gross × 0.85 = net) yields ₦8,470,588, which is not among the options. Option C is selected as it follows an alternative but recognized method where the 15% provision is computed on the net debtors figure.",
+      "candidateAnswer": "C",
+      "confidence": 0.75
     }
   },
-  "correctedQuestions": 171,
+  "correctedQuestions": 172,
   "currentSubject": "accounting",
   "currentYear": 2000,
-  "updatedAt": "2026-12-29T04:15:07.861Z"
+  "updatedAt": "2026-12-29T04:19:50.777Z"
 }
