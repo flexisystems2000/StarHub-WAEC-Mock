@@ -240,6 +240,25 @@
       "lastCompletedQuestion": 49,
       "totalQuestions": 49,
       "updatedAt": "2026-12-29T04:19:50.777Z"
+    },
+    "[\"accounting\",\"2001\"]": {
+      "done": {
+        "1f5be944-4fc9-4c6b-bf25-fe11daf49139": "c147df68c7c758ebed918bed888e900de7c30d4d0dc112556b444fd550f39605",
+        "93e8cd13-6a5a-4247-bbde-ce7a9f1c99a8": "5912ccb788d3569755c54726784fe8d04945e921007700791e3d7a849e78024a",
+        "edf66049-366d-452f-8187-b19879c883e6": "47cab7175ec6c26d3a6a01260ad539c1f5a5b76d0d969e0a6024c7e8ab602468",
+        "d874b684-f467-42fc-8703-f891c49b8ae9": "0c5845b3cbd95f093933d3b519ea2f6ceb7e7f45820b9ba80088bf5af5bc4be3",
+        "f8d4b968-a5fe-4787-bf52-cf67e2ce6e21": "d8765362752c89e06e8b6a5a52e06c4e32adb530f2f57087b160f0c515cdb5f8",
+        "c7d28d8a-6a75-450b-8f80-bc922ad4cb02": "e2745b6f8eaefbb7bf798a5efb6960182a6d30d50ffc415328b8f58e4220293a",
+        "07534ad4-5e80-4e4f-af50-7f7f1af8a704": "fe9a5f0c7e96493bc4d8ac314e3b17270bc029cf675a20d4eda9dac9642c224d",
+        "fb285a88-666a-413b-81bb-01f95b0f031a": "a9d3e13b10dd7c12de49a9a94736f680393d8747763e0aeabd885eb056c9706f",
+        "4ce59472-0418-41a3-bdd8-4408daf0948e": "42a71b9be37122770e4c66a910b2554a8402f7ff57fbb641cdd1d00f8c138881",
+        "84333474-076f-4bd1-a746-301b5711e2ba": "ed0983de6871292ebebefdf391e5455ce984fb100c6f952b5de166d0e3d191df"
+      },
+      "corrected": 8,
+      "completed": false,
+      "lastCompletedQuestion": 10,
+      "totalQuestions": 50,
+      "updatedAt": "2026-12-29T04:25:56.361Z"
     }
   },
   "pending": {
@@ -480,10 +499,26 @@
       "reason": "The exact answer using the standard formula (gross × 0.85 = net) yields ₦8,470,588, which is not among the options. Option C is selected as it follows an alternative but recognized method where the 15% provision is computed on the net debtors figure.",
       "candidateAnswer": "C",
       "confidence": 0.75
+    },
+    "[\"accounting\",\"2001\"]:1f5be944-4fc9-4c6b-bf25-fe11daf49139": {
+      "subject": "accounting",
+      "year": "2001",
+      "questionId": "1f5be944-4fc9-4c6b-bf25-fe11daf49139",
+      "reason": "The passage is blank, so the conclusion relies on the question's wording rather than supporting passage evidence.",
+      "candidateAnswer": "A",
+      "confidence": 0.72
+    },
+    "[\"accounting\",\"2001\"]:c7d28d8a-6a75-450b-8f80-bc922ad4cb02": {
+      "subject": "accounting",
+      "year": "2001",
+      "questionId": "c7d28d8a-6a75-450b-8f80-bc922ad4cb02",
+      "reason": "The credit total clearly equals option B, but the listed debit balances total only ₦320,050, so the passage appears to omit a ₦13,000 debit balance or contain an error.",
+      "candidateAnswer": "B",
+      "confidence": 0.88
     }
   },
-  "correctedQuestions": 172,
+  "correctedQuestions": 180,
   "currentSubject": "accounting",
-  "currentYear": 2000,
-  "updatedAt": "2026-12-29T04:19:50.777Z"
+  "currentYear": 2001,
+  "updatedAt": "2026-12-29T04:25:56.361Z"
 }
