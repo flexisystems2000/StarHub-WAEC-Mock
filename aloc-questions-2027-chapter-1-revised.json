@@ -15920,7 +15920,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "When accounting records are incomplete and there is insufficient information to prepare a full income statement to determine profit, the standard accounting procedure is to draw up a statement of affairs. A statement of affairs lists the assets and liabilities at two different dates (typically the beginning and end of the period) to calculate the opening and closing capital. The profit or loss for the period is then determined as the difference between the closing capital and the opening capital, adjusted for any drawings and additional capital introduced during the period."
   },
   {
     "id": "c9a8592b-cfed-417a-b866-9dd6a92c3e64",
@@ -15974,7 +15975,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Control accounts are summary accounts in the general ledger that contain the total balances of individual accounts recorded in subsidiary ledgers (such as sales ledger control account or purchase ledger control account). Their primary purpose is to verify the arithmetic accuracy of the postings made from the subsidiary books (subsidiary ledgers) into the general ledger. By comparing the balance of the control account with the sum of the individual balances in the corresponding subsidiary ledger, errors in posting can be detected."
   },
   {
     "id": "cdcde4ed-626b-4acd-826f-dde368e52510",
@@ -16027,7 +16029,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The single-entry system is primarily characterized by its ease of use and low cost. It does not maintain a complete set of accounts (unlike double-entry), so it lacks completeness and often suffers from lower accuracy due to the absence of balancing mechanisms like trial balances. Therefore, its main advantage is simplicity in operation."
   },
   {
     "id": "0dd6936b-f1a3-49b8-b6b7-e1ed091a2294",
@@ -16081,7 +16084,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "To find the closing stock, we first calculate Net Sales and Net Purchases. Net Sales = Sales - Sales Returns = ₦195,200 - ₦1,200 = ₦194,000. Net Purchases = Purchases - Purchases Returns = ₦126,000 - ₦2,000 = ₦124,000. The Cost of Goods Sold (COGS) is derived from the Gross Profit formula: Gross Profit = Net Sales - COGS. Therefore, COGS = Net Sales - Gross Profit = ₦194,000 - ₦66,000 = ₦128,000. Finally, using the inventory equation: COGS = Opening Stock + Net Purchases - Closing Stock. Rearranging for Closing Stock: Closing Stock = Opening Stock + Net Purchases - COGS = ₦34,000 + ₦124,000 - ₦128,000 = ₦30,000."
   },
   {
     "id": "127865a1-0e0c-432f-9224-42c06c70bd36",
@@ -16134,7 +16138,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The Consolidated Revenue Fund (CRF) tracks government cash balances. The relationship between the opening balance, closing balance, and transactions is defined by the equation: Opening Balance + Total Inflows - Total Outflows = Closing Balance. \n\nIn this context:\n1. **Total Inflows** include Revenue collected during the year and Treasury Bills issued (which are short-term borrowings that increase the fund's cash balance). Note: While T-Bills are liabilities, their issuance brings cash into the CRF, which is then used for expenditure. When calculating the *fund* balance movement, we look at cash received vs cash spent.\n2. **Total Outflows** include Expenditure paid out of the fund.\n\nGiven data:\n- Closing Balance (31st Dec) = ₦14,744m\n- Treasury Bills Issued (Cash Inflow) = ₦7,124m\n- Revenue (Cash Inflow) = ₦6,387m\n- Expenditure (Cash Outflow) = ₦8,767m\n\nLet X be the Opening Balance.\nX + 7,124 + 6,387 - 8,767 = 14,744\nX + 13,511 - 8,767 = 14,744\nX + 4,744 = 14,744\nX = 14,744 - 4,744\nX = 10,000\n\nTherefore, the opening balance is ₦10,000m."
   },
   {
     "id": "d7cbfec3-b3a3-4a0d-9781-f239ddc769d4",
@@ -16145,7 +16150,7 @@
       "C": "₦4,400",
       "D": "₦5,000."
     },
-    "correctAnswer": "B",
+    "correctAnswer": "D",
     "examType": "jamb",
     "subject": "accounting",
     "year": 2002,
@@ -16187,7 +16192,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "In partnership accounting, capital balances remain fixed unless there are specific adjustments to the capital accounts themselves (such as additional contributions or withdrawals of capital). The provisions listed—interest on capital, salary, drawings, and profit sharing—are all items that affect the partners' Current Accounts (or Drawing Accounts), not their Capital Accounts. Therefore, Abba's capital balance remains unchanged at ₦5,000."
   },
   {
     "id": "8334889a-9e90-40ac-90c1-713828e5300a",
@@ -16240,7 +16246,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "To determine Kaka's closing current account balance, we must calculate his share of the net profit after adjusting for interest on capital and salaries. \n\n1. **Calculate Adjustments:**\n   - Total Interest on Capital = (5% of 5,000) + (5% of 4,000) + (5% of 3,000) = 250 + 200 + 150 = ₦600.\n   - Total Salaries = 300 (Abba) + 300 (Bada) + 0 (Kaka) = ₦600.\n   - Total Adjustments to be deducted from Net Profit = 600 + 600 = ₦1,200.\n\n2. **Calculate Distributable Profit:**\n   - Net Profit before adjustments = ₦2,250.\n   - Distributable Profit = 2,250 - 1,200 = ₦1,050.\n\n3. **Allocate Share of Profit to Kaka:**\n   - Profit sharing ratio is 3:2:1 (Total parts = 6).\n   - Kaka's share = (1/6) * 1,050 = ₦175.\n\n4. **Calculate Closing Current Account Balance for Kaka:**\n   - Opening Balance = ₦175 (Credit).\n   - Add: Interest on Capital = ₦150 (Credit).\n   - Add: Salary = ₦0.\n   - Add: Share of Profit = ₦175 (Credit).\n   - Less: Drawings = ₦250 (Debit).\n   - No interest charged on drawings.\n   \n   Closing Balance = 175 + 150 + 0 + 175 - 250 = ₦250."
   },
   {
     "id": "820c9df5-9889-4e3d-bb28-d750c2aed29e",
@@ -16292,7 +16299,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Upon the dissolution of a partnership, the standard legal procedure (as outlined in typical Partnership Acts, such as Section 48 of the Indian Partnership Act or similar provisions in other jurisdictions) dictates a specific order for applying assets. The amount realized from the sale of assets is first applied to pay the debts and liabilities of the firm to third parties (persons who are not partners). Only after these external obligations are settled are any remaining amounts used to repay advances made by partners, and finally, capital contributions. Taxes may be considered part of liabilities but 'all taxes' is not the primary defining step compared to general firm debts; starting a new business is irrelevant to liquidation; equal sharing ignores profit/loss ratios and priority of claims."
   },
   {
     "id": "90516019-f60f-49cf-994e-49611267b91e",
@@ -16345,7 +16353,8 @@
       "classificationConfidence": 0.8,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The definition provided in the question—reporting revenues and expenditures in the period they are actually received (cash inflow) or paid (cash outflow)—corresponds directly to cash accounting. This method ignores when the transaction was incurred or earned, focusing solely on the movement of cash."
   },
   {
     "id": "94be0b9c-29d2-4cce-997d-a9e3ff5c31d5",

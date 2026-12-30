@@ -341,13 +341,23 @@
         "921d30eb-50b7-4fad-b6bb-8c3e8e06cc45": "2d38dc7863a5cb06a50f9591c979af7fee14a011772319989a710ee7a708f817",
         "a415cc1e-36f6-4090-9a5b-2fccc063eb16": "527ca15b34af2a6af9e2626cea5bf3061670e859c35b295307fa2009b2991ed4",
         "f937c2a5-7143-4ee7-b035-af6b2c6a7c79": "4b0f8addd2a1a4d815c346cd2fb2f33f3bce0ee8a913106a6a97892145c124f5",
-        "67f82266-ab5f-4534-aa80-aca66af887a3": "fdd60f1863a48594f7452384eb9f78a81439b7b5cbb2ba2f3931580bf4befb30"
+        "67f82266-ab5f-4534-aa80-aca66af887a3": "fdd60f1863a48594f7452384eb9f78a81439b7b5cbb2ba2f3931580bf4befb30",
+        "7db73408-44a7-48b6-b8f3-9102ad6cdd1f": "2d22affa80a0c90c3fb7d6093e1a3fcb578a660a3327caef47f5e6f545d64c2f",
+        "f19e8eec-02b9-4e1f-b2fb-e78921e14409": "438f93c716f1421b4d6bd22e9ef2fac374d9040e6c289f42398ca4dde7650e79",
+        "c9a8592b-cfed-417a-b866-9dd6a92c3e64": "ef8fdb4503c2f0f5d95804da7cfc01947f18aa0b89c5b56b41d8fc8f56e977e1",
+        "cdcde4ed-626b-4acd-826f-dde368e52510": "495721bc945edde0a42c9169b6f4ec9cf13ff94ee416193410a5166492f6dcbd",
+        "0dd6936b-f1a3-49b8-b6b7-e1ed091a2294": "8abd26a4f547029e79469521a5da401d6e2154765acf63b55d2a55fab0ce6956",
+        "127865a1-0e0c-432f-9224-42c06c70bd36": "2aaa4c87a7130886be1a0de98747ab2f04749c888fba56da6791511c9d0fd249",
+        "d7cbfec3-b3a3-4a0d-9781-f239ddc769d4": "1cb25e030415ec8bc44639aa96cc1b1df328bc6b87086586bc353fa0ec598bc7",
+        "8334889a-9e90-40ac-90c1-713828e5300a": "f58db48daff56d0c00281eeccf1a63dae637c3a619f1f48e755b7b7378e88cf5",
+        "820c9df5-9889-4e3d-bb28-d750c2aed29e": "46f2bc9ecd63d423ee4985b9ba5c862e5e893d7b1462ce3b0280b402e93b404a",
+        "90516019-f60f-49cf-994e-49611267b91e": "754c03c8a9f9c210c80682458423a652f1b76dcae3d1170e2b05d39a962a4de8"
       },
-      "corrected": 28,
-      "completed": false,
-      "lastCompletedQuestion": 40,
+      "corrected": 37,
+      "completed": true,
+      "lastCompletedQuestion": 50,
       "totalQuestions": 50,
-      "updatedAt": "2026-12-30T15:00:16.176Z"
+      "updatedAt": "2026-12-30T15:04:22.269Z"
     }
   },
   "pending": {
@@ -712,10 +722,18 @@
       "reason": "The question is ambiguous regarding whether ₦45,000 represents closing creditors balance or credit purchases directly. Both interpretations (yielding ₦35,000 or ₦70,000) are plausible. The confidence is lowered because without knowing if payments to creditors occurred or the exact convention intended, the answer relies on assuming ₦45,000 represents credit purchases directly.",
       "candidateAnswer": "D",
       "confidence": 0.6
+    },
+    "[\"accounting\",\"2002\"]:7db73408-44a7-48b6-b8f3-9102ad6cdd1f": {
+      "subject": "accounting",
+      "year": "2002",
+      "questionId": "7db73408-44a7-48b6-b8f3-9102ad6cdd1f",
+      "reason": "The unit arithmetic (500 - 300 - 200 = 0) yields zero closing stock, but among the options, only B aligns with the single applicable purchase rate of ₦25, suggesting a typo in the question's quantities.",
+      "candidateAnswer": "B",
+      "confidence": 0.65
     }
   },
-  "correctedQuestions": 244,
+  "correctedQuestions": 253,
   "currentSubject": "accounting",
   "currentYear": 2002,
-  "updatedAt": "2026-12-30T15:00:16.176Z"
+  "updatedAt": "2026-12-30T15:04:22.269Z"
 }
