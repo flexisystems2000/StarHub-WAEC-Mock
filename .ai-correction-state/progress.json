@@ -370,13 +370,23 @@
         "cb1c7628-8962-428a-8d3a-c8eccfa33383": "052eb743d19849e5f3d1e03d3d78186e6d477de2f76f3f426c647880b6ac4d4c",
         "4fb9b8ac-683a-474c-8b24-adac486ace6c": "c03c093e5b3a9671f39918243dccbaa049c0f00af734ca9dbe6d333a2b53e4c6",
         "b988c121-d699-4507-99d8-4df941f70969": "41c8bab4292504d1320bd03225521496d85cdbce9b385b5ec8c34d9dc71747c2",
-        "def43b6d-463e-4386-b4ea-d25f23ee056f": "483993bc6477fc40af96167bf7fbf0082b60ccaad5f1791dfc5c342475030d33"
+        "def43b6d-463e-4386-b4ea-d25f23ee056f": "483993bc6477fc40af96167bf7fbf0082b60ccaad5f1791dfc5c342475030d33",
+        "8d701701-0e3a-45f4-8e0d-887904c51b00": "6ffc4bfb956e731b28254d97bc74a8e681f8ddccfaad9f4dab61be4e0529a9e8",
+        "066b310b-1665-447c-a8a0-443a27e6786b": "76240fa17f5a459a112627da0f4c5895d385b40ce6282bb6f84b14be5d66f4c9",
+        "c4732055-dde2-4d32-8c15-b8ccf9a52565": "d5ddd725e8893e64363eced653b65126bd506d40e2f0efad2581c99ab0fa943a",
+        "951003ed-3732-48ec-94b2-f94669b23123": "2c89996c2590fad78bc7097a7a19be6618a78b0f8607b7aa882e55f3a5329ab8",
+        "958612e2-3cea-4d9d-857d-f94777f82df2": "8158f67840a16a2c3ce0ec5b4a7c70312496a0803a0d10c35846625b9f4a27e3",
+        "5508c3f1-0fb8-4ced-82ae-57409707a8e2": "e5c439d2b64aa37f6d018ffeca58c7c3cbabe0a9f85230099a0115f73eda3226",
+        "929b75d2-2a9a-4fd3-a67e-46ec326f88a2": "52f499f64a5dd2a251012fc810c32dcf66b6913fcec49b74316ab34751cda3ee",
+        "20416d2a-c679-4068-ae2a-4fed6cd753d7": "ec5729b32c96ae04030ef763765808c38ed4fc07fe35461a96b8c5d159cdbcc0",
+        "9d38984e-1c19-4c69-8020-6823a83d866e": "192e90ef2587ef7bcd4c69b9acb97b13f88df6af5314c05e89875373ac070d61",
+        "4f4474c4-c8d9-4115-bdbd-db433f1127d1": "12b9849190e4e1b521b235cd1c478e7d6a53cc40f2636cdee57f8672dcd7dea9"
       },
-      "corrected": 10,
+      "corrected": 15,
       "completed": false,
-      "lastCompletedQuestion": 10,
+      "lastCompletedQuestion": 20,
       "totalQuestions": 50,
-      "updatedAt": "2026-12-30T19:37:25.044Z"
+      "updatedAt": "2026-12-30T19:41:45.591Z"
     }
   },
   "pending": {
@@ -749,10 +759,40 @@
       "reason": "The unit arithmetic (500 - 300 - 200 = 0) yields zero closing stock, but among the options, only B aligns with the single applicable purchase rate of ₦25, suggesting a typo in the question's quantities.",
       "candidateAnswer": "B",
       "confidence": 0.65
+    },
+    "[\"accounting\",\"2003\"]:958612e2-3cea-4d9d-857d-f94777f82df2": {
+      "subject": "accounting",
+      "year": "2003",
+      "questionId": "958612e2-3cea-4d9d-857d-f94777f82df2",
+      "reason": "image_requires_vision"
+    },
+    "[\"accounting\",\"2003\"]:5508c3f1-0fb8-4ced-82ae-57409707a8e2": {
+      "subject": "accounting",
+      "year": "2003",
+      "questionId": "5508c3f1-0fb8-4ced-82ae-57409707a8e2",
+      "reason": "image_requires_vision"
+    },
+    "[\"accounting\",\"2003\"]:20416d2a-c679-4068-ae2a-4fed6cd753d7": {
+      "subject": "accounting",
+      "year": "2003",
+      "questionId": "20416d2a-c679-4068-ae2a-4fed6cd753d7",
+      "reason": "image_requires_vision"
+    },
+    "[\"accounting\",\"2003\"]:9d38984e-1c19-4c69-8020-6823a83d866e": {
+      "subject": "accounting",
+      "year": "2003",
+      "questionId": "9d38984e-1c19-4c69-8020-6823a83d866e",
+      "reason": "image_requires_vision"
+    },
+    "[\"accounting\",\"2003\"]:4f4474c4-c8d9-4115-bdbd-db433f1127d1": {
+      "subject": "accounting",
+      "year": "2003",
+      "questionId": "4f4474c4-c8d9-4115-bdbd-db433f1127d1",
+      "reason": "image_requires_vision"
     }
   },
-  "correctedQuestions": 263,
+  "correctedQuestions": 268,
   "currentSubject": "accounting",
   "currentYear": 2003,
-  "updatedAt": "2026-12-30T19:37:25.044Z"
+  "updatedAt": "2026-12-30T19:41:45.591Z"
 }
