@@ -311,13 +311,23 @@
         "51da540c-7e8b-419b-81b3-2fd03de0751f": "7f36c5907d527958c9600e50f03f32e33b173c4d75313f088690c0a35c1fd0c5",
         "c60dad18-ea1e-4f68-897c-3a62e23e7dc0": "16fba7acc4d0e1df3dccddc3cdb17e3eebf25a8142de2506a4001afdeff21144",
         "1bf554c6-abd7-4c8d-bad0-e5b01079f826": "b681fd969deba18915213645e6a5baa9d16877182d9daa4ac62d28f1d2861a7a",
-        "4747e58a-ae1d-45a7-ac34-51bbdc56cf28": "af17d0fa2078a521bb65814d32e749cfc5dda21f6ca444948a3c76b24f522c73"
+        "4747e58a-ae1d-45a7-ac34-51bbdc56cf28": "af17d0fa2078a521bb65814d32e749cfc5dda21f6ca444948a3c76b24f522c73",
+        "dca8bad8-46bd-4577-bdc1-e4b670fcfa58": "44c2510f793648b292daf7a0f4f299a6f3a5555e912d03438aa7ea5e08177bbd",
+        "b8171861-a25d-41e9-942a-b6588c3c7edf": "484dc470fb50778be94e018ea9450e56e1e0a7d97c9c803661f36b0dee7e0006",
+        "96576737-2624-4b41-8aa7-a2df25bb08ee": "7a6c8a9c9c781969a1007a56522f1d93fe48a07da407465715842a22c820a3c6",
+        "8a6caea5-25f4-4c18-bbc8-80cc04c51b00": "fb4c977b0a4dc8094b86ea6657f0d8285d94d5ab2226b5a7145be29f9f85c4e6",
+        "9d3e1358-7491-4d15-95a3-21ec4e6d96a9": "40a760307e838ce04be40cf916dd0cda2f15f75c57c0acd8e35f807a4f092320",
+        "f830af04-9993-4d73-9a11-7c0d07ed7f06": "a723fd14b849ee5be006a2886bc30bf90c2c279f7ab6a005bff3aa9dd73b013a",
+        "9de5dc13-f6f3-4b60-80aa-c369f7b72a3c": "12b03cd8a5ba1a8854ec481980042232690f718395b27119617c47ab0a7127d3",
+        "6e3db7bb-f14d-4f89-a731-112f5a2f4cba": "4a6faa17adb2f78f1e89345ffe4d8493c665a10f52d06053b1dd2bfc4753b77d",
+        "e1491b47-ae0b-4daa-a1e0-915d29298ebc": "b445a02c370a13c10b810586e5dbedb88c1ade9cf4258fb0ab5718d6c6f92880",
+        "efbae0df-542b-4f45-8f8b-1e5adad4c753": "b8828b390e090dca86366342e76e4525afbe21b893104030667bd9d764427639"
       },
-      "corrected": 9,
+      "corrected": 16,
       "completed": false,
-      "lastCompletedQuestion": 10,
+      "lastCompletedQuestion": 20,
       "totalQuestions": 50,
-      "updatedAt": "2026-12-30T11:52:28.344Z"
+      "updatedAt": "2026-12-30T11:57:06.464Z"
     }
   },
   "pending": {
@@ -608,10 +618,30 @@
       "year": "2002",
       "questionId": "a052be86-1857-4268-8d63-669d051e51af",
       "reason": "image_requires_vision"
+    },
+    "[\"accounting\",\"2002\"]:9d3e1358-7491-4d15-95a3-21ec4e6d96a9": {
+      "subject": "accounting",
+      "year": "2002",
+      "questionId": "9d3e1358-7491-4d15-95a3-21ec4e6d96a9",
+      "reason": "image_requires_vision"
+    },
+    "[\"accounting\",\"2002\"]:f830af04-9993-4d73-9a11-7c0d07ed7f06": {
+      "subject": "accounting",
+      "year": "2002",
+      "questionId": "f830af04-9993-4d73-9a11-7c0d07ed7f06",
+      "reason": "image_requires_vision"
+    },
+    "[\"accounting\",\"2002\"]:efbae0df-542b-4f45-8f8b-1e5adad4c753": {
+      "subject": "accounting",
+      "year": "2002",
+      "questionId": "efbae0df-542b-4f45-8f8b-1e5adad4c753",
+      "reason": "low_confidence_or_invalid_answer",
+      "candidateAnswer": "D",
+      "confidence": 0.85
     }
   },
-  "correctedQuestions": 225,
+  "correctedQuestions": 232,
   "currentSubject": "accounting",
   "currentYear": 2002,
-  "updatedAt": "2026-12-30T11:52:28.344Z"
+  "updatedAt": "2026-12-30T11:57:06.464Z"
 }
