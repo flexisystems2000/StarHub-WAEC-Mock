@@ -17981,7 +17981,7 @@
       "C": "12000",
       "D": "12500"
     },
-    "correctAnswer": "A",
+    "correctAnswer": "B",
     "examType": "jamb",
     "subject": "accounting",
     "year": 2003,
@@ -18022,7 +18022,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The goods were transferred at a profit margin of 25%. A profit margin is calculated on the selling price (transfer price). The unrealized profit is 25% of the transfer value of the unsold goods: 25% × ₦10,000 = ₦2,500."
   },
   {
     "id": "a38a89cc-40e8-44fd-8cf5-d820537e6ef4",
@@ -18075,7 +18076,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The accumulation fund of a non-profit organization is calculated as Total Assets minus Total Liabilities. Assets include Cash (₦100,000) and Subscription in arrears (₦5,000), totaling ₦105,000. Liabilities include Loan (₦30,000) and Subscription in advance (₦15,000), totaling ₦45,000. Accumulation Fund = ₦105,000 - ₦45,000 = ₦60,000."
   },
   {
     "id": "b671f341-e0c1-4430-86cc-4d2e44c2f563",
@@ -18128,7 +18130,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The expenses incurred wholly in department M (₦5,000) are not apportioned. The general expenses of ₦25,000 are apportioned between departments M and N in the ratio 2:3. Department N's share is 3/5 of ₦25,000, which equals ₦15,000."
   },
   {
     "id": "d8bc8192-f05e-4bf7-a188-d0c54d13f0a1",
@@ -18181,7 +18184,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The Receipts and Payments Account records only actual cash received and cash paid during the period. Cash receipts: Amount received from sales = ₦260,000 (total sales of ₦300,000 is ignored because it includes credit sales; only cash actually received is recorded). Cash payments: Cash purchase of club house = ₦100,000 + Electricity bill paid = ₦5,000 = ₦105,000 (credit purchase of equipment and salaries owed are not cash transactions and are excluded). Balance = Cash Receipts - Cash Payments = ₦260,000 - ₦105,000 = ₦155,000."
   },
   {
     "id": "93a4d1e2-a777-440e-9696-882a9bcd8b1f",
@@ -18233,7 +18237,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The Income and Expenditure Account records revenues earned and expenses incurred during the period, regardless of cash flow. \n\n1. **Revenue**: The total sales of tickets (₦300,000) is recognized as income because it represents the value of services provided/tickets sold. The amount actually received in cash (₦260,000) is relevant for the Receipts and Payments account or Balance Sheet (cash/bank), but accrual accounting requires recognizing the full revenue earned.\n2. **Expenses**:\n   - Electricity bill paid (₦5,000): This is an expense incurred for the operation of the club. It is deducted.\n   - Salaries owed (₦2,000): Under the accrual basis, salaries incurred during the period are expenses, even if unpaid. They are deducted.\n   - Cash purchase of club house (₦100,000): This is a capital expenditure (acquisition of a fixed asset). It does not appear in the Income and Expenditure Account; it affects the Balance Sheet.\n   - Credit purchase of equipment (₦60,000): Equipment is a non-current asset. Its cost is capitalized on the Balance Sheet. Depreciation would be an expense, but no depreciation rate or useful life is given, so we assume zero depreciation for this specific calculation context or that it's excluded from immediate P&L impact without further data. Crucially, the purchase itself is not an operating expense.\n\nCalculation:\nIncome: ₦300,000\nLess Expenses:\n- Electricity: ₦5,000\n- Salaries: ₦2,000\nTotal Expenses: ₦7,000\n\nBalance = ₦300,000 - ₦7,000 = ₦293,000."
   },
   {
     "id": "2d8b9360-6050-4791-a0c1-3f9bf38a4fba",
@@ -18286,7 +18291,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "In single-entry bookkeeping, only personal accounts are typically maintained. To convert this system to double-entry bookkeeping, one must first determine the financial position of the business by listing all assets and liabilities. This statement allows for the calculation of capital (Assets - Liabilities = Capital) at specific points in time, which is necessary to reconstruct the missing real and nominal accounts required for a full double-entry trial balance."
   },
   {
     "id": "5528d6cf-3343-4fe7-bbd7-bc468d11f3f3",
@@ -18297,7 +18303,7 @@
       "C": "₦73000",
       "D": "₦83000"
     },
-    "correctAnswer": "D",
+    "correctAnswer": "B",
     "examType": "jamb",
     "subject": "accounting",
     "year": 2003,
@@ -18339,7 +18345,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Capital is calculated as Total Assets minus Total Liabilities. The total assets are Cash (₦70,000) + Inventory (₦58,000) + Machines (₦100,000) = ₦228,000. The total liabilities are Creditors (₦85,000) + Bank Loan (₦60,000) = ₦145,000. Therefore, Capital = ₦228,000 - ₦145,000 = ₦83,000. Wait, let me re-calculate carefully.\n\nAssets:\nCash: 70,000\nInventory: 58,000\nMachines: 100,000\nTotal Assets = 70,000 + 58,000 + 100,000 = 228,000\n\nLiabilities:\nCreditors: 85,000\nBank Loan: 60,000\nTotal Liabilities = 85,000 + 60,000 = 145,000\n\nCapital = Total Assets - Total Liabilities\nCapital = 228,000 - 145,000 = 83,000\n\nLet me check the options again.\nA: 53,000\nB: 63,000\nC: 73,000\nD: 83,000\n\nThe calculation yields 83,000. This corresponds to Option D."
   },
   {
     "id": "9aa6bc22-73e1-45ae-b2d7-b6b3449b7797",
@@ -18392,7 +18399,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "A receipts and payments account is a summary of cash transactions recorded in the cash book for a specific period. It lists all actual cash received (receipts) and cash paid out (payments), regardless of whether they relate to revenue or capital items, effectively serving as an abstract or summary of the cash book."
   },
   {
     "id": "5354b0ab-eb64-45b3-9bef-c7f96c407efb",
@@ -18403,7 +18411,7 @@
       "C": "₦245 000",
       "D": "₦215 000"
     },
-    "correctAnswer": "C",
+    "correctAnswer": "B",
     "examType": "jamb",
     "subject": "accounting",
     "year": 2003,
@@ -18446,7 +18454,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "To determine the sales figure, we use the Debtors Control Account reconciliation formula. The closing balance of debtors equals the opening balance plus credit sales (total sales) minus cash/receipts collected from debtors. Rearranging the formula to solve for Sales: Sales = Closing Balance + Receipts - Opening Balance.\n\nGiven:\nOpening Balance (b/d) = ₦25,000\nReceipts (Cheques received) = ₦255,000\nClosing Balance (c/d) = ₦15,000\n\nCalculation:\nSales = 15,000 + 255,000 - 25,000\nSales = 270,000 - 25,000\nSales = ₦245,000\n\nWait, let me re-evaluate the standard T-account logic carefully.\nDebit side: Opening Balance (25,000), Sales (X)\nCredit side: Receipts (255,000), Closing Balance (15,000)\nEquation: Debits = Credits\n25,000 + X = 255,000 + 15,000\n25,000 + X = 270,000\nX = 270,000 - 25,000\nX = 245,000\n\nLet's check the options again.\nA: 295,000\nB: 265,000\nC: 245,000\nD: 215,000\n\nMy calculation yields 245,000, which corresponds to Option C.\n\nLet me double-check if 'Total debtors b/d' implies something else or if there is a trick. Usually, Sales are on the debit side of the debtor account because they increase what customers owe. Receipts are on the credit side because they decrease what customers owe. The closing balance is carried down as a debit balance (asset).\nSo, Opening Dr + Sales Dr = Receipts Cr + Closing Dr?\nNo, the balancing figure in a control account usually works like this:\nBalance c/d is placed on the credit side to bring the total debits equal to total credits during preparation, but it represents a debit balance asset. So effectively:\nAssets (End) = Assets (Start) + Increase (Sales) - Decrease (Receipts)\n15,000 = 25,000 + Sales - 255,000\nSales = 15,000 - 25,000 + 255,000\nSales = -10,000 + 255,000\nSales = 245,000.\n\nTherefore, the correct answer is C."
   },
   {
     "id": "a46f253d-de38-4a6c-a6f2-12f6bb039668",
@@ -18499,7 +18508,8 @@
       "classificationConfidence": 0.8,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "In the context of UK public sector finance (specifically local government), warrants are legal authorities issued by the Treasury or relevant bodies allowing spending against specific funds. A 'Development fund general warrant' authorizes expenditure from the development fund, which is used for capital projects and asset creation, making it a capital expenditure warrant. The other options relate to revenue/provisional spending or supplementary adjustments not inherently tied to capital classification in this manner."
   },
   {
     "id": "033d4631-6914-4978-aaae-aa3a959661eb",
