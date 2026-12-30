@@ -17539,7 +17539,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The sales ledger control account summarizes the balances of individual customer accounts (debtors). Provision for bad debts represents an anticipated reduction in the value of these debtors. Since debtors are assets with a normal debit balance, a reduction in their carrying amount is recorded as a credit to the control account (often via a specific 'Provision for Bad Debts' line item or by reducing the total debtor figure before reconciliation). Therefore, it appears on the credit side."
   },
   {
     "id": "ca79df98-cf62-4f6a-88a2-c611ed402481",
@@ -17593,7 +17594,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Stock valuation is the process of assigning a monetary value to inventory held by a business. This data is critical for determining the cost of goods sold (COGS) and the value of closing stock on the balance sheet. Specifically, it allows management to determine the financial worth of the stock remaining at the end of the accounting period (end of business). Option A refers to accounts receivable/payable classification. Option C refers to opening stock, which is usually carried forward from the previous period's closing stock rather than being the primary purpose of current period valuation efforts. Option D refers to purchases, which are recorded based on invoice costs, not stock valuation."
   },
   {
     "id": "8ea8ade2-c452-42a0-92ac-60fa72f9cdff",
@@ -17699,7 +17701,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Advertising expenses are incurred to promote and sell products. In cost and management accounting, these costs are classified as selling and distribution overheads and are therefore charged to the sales department."
   },
   {
     "id": "c137a235-7045-4428-9c93-64aca4d1d463",
@@ -17752,7 +17755,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "In cost accounting, overheads are broadly classified into four main categories based on their function within the organization: Production (or Factory) Overheads, Administration Overheads, Selling Overheads, and Distribution Overheads. Option B correctly lists these four functional classifications. Options A and D incorrectly include 'material', which is a direct cost element rather than an overhead classification. Option C incorrectly includes 'wages' (specifically direct wages), which is also a direct cost element, and omits administration."
   },
   {
     "id": "fe8aefbb-073d-492f-9089-30bb5a52208f",
@@ -17912,7 +17916,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Raw materials consumed is calculated as: Opening Raw Materials + Purchases of Raw Materials - Closing Raw Materials. Using the figures provided: ₦3,500 + ₦56,000 - ₦4,900 = ₦54,600."
   },
   {
     "id": "8a9ca5b0-a953-4cb3-85e9-471a0c0ec439",
@@ -17923,7 +17928,7 @@
       "C": "debtors",
       "D": "stocks"
     },
-    "correctAnswer": "C",
+    "correctAnswer": "D",
     "examType": "jamb",
     "subject": "accounting",
     "year": 2003,
@@ -17964,7 +17969,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "An income and expenditure account is prepared on an accrual basis, meaning it records income earned and expenses incurred during the period regardless of when cash changes hands. This allows it to disclose adjustments for opening and closing stocks (inventories), which represent goods purchased but not yet consumed or sold. A receipts and payments account is purely a cash-based summary and cannot reflect stock levels. Therefore, the disclosure of stocks makes the income and expenditure account more informative."
   },
   {
     "id": "25f63d4e-bf8e-4d7f-8f1b-0566ad80bc41",

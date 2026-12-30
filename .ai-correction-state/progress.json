@@ -380,13 +380,23 @@
         "929b75d2-2a9a-4fd3-a67e-46ec326f88a2": "52f499f64a5dd2a251012fc810c32dcf66b6913fcec49b74316ab34751cda3ee",
         "20416d2a-c679-4068-ae2a-4fed6cd753d7": "ec5729b32c96ae04030ef763765808c38ed4fc07fe35461a96b8c5d159cdbcc0",
         "9d38984e-1c19-4c69-8020-6823a83d866e": "192e90ef2587ef7bcd4c69b9acb97b13f88df6af5314c05e89875373ac070d61",
-        "4f4474c4-c8d9-4115-bdbd-db433f1127d1": "12b9849190e4e1b521b235cd1c478e7d6a53cc40f2636cdee57f8672dcd7dea9"
+        "4f4474c4-c8d9-4115-bdbd-db433f1127d1": "12b9849190e4e1b521b235cd1c478e7d6a53cc40f2636cdee57f8672dcd7dea9",
+        "fba750fd-9efa-4b99-bba3-3601b10ca06a": "027db4aa7b7de46030d817186025b2d7b0afaba7a0d441dcb29902aa70c1c90f",
+        "a116a22a-589c-4210-91a9-a0f4fbcc6c93": "b2016a5313c4b3bc3aa36a8e40d78a7f6dbd85a2c1185040ba23c3d4d256412a",
+        "ca79df98-cf62-4f6a-88a2-c611ed402481": "3d5bebf7b8a0063689e9e6d1c3442b2fed963b46c04bce57557d2a214246b87a",
+        "8ea8ade2-c452-42a0-92ac-60fa72f9cdff": "2e6b5807a44d1fc8d13699cfeb5dc555e96f2f7229abb6cb7ceedc7309cab518",
+        "958017f7-ab2b-4f83-93b0-eb2e2302eb0a": "062b95cf0f0dd87c30f6e21423ddbece7c751bf909338af35243b2be5e286d52",
+        "c137a235-7045-4428-9c93-64aca4d1d463": "a4434b2815865df43d65ea55c89ef68d3bd89fd9ff84ad28b22e64d1a435e218",
+        "fe8aefbb-073d-492f-9089-30bb5a52208f": "88e2d14ca7cdbf57e9f0fc857c08e78fa63988e4afdfd75f80601f49ea72151d",
+        "655b7fcb-0d17-445d-8ce0-431925e8337d": "4e06dbd3522615763d17e1b1301f8f07063da60011cecafa6f0060743fcfb83a",
+        "ce63ede4-c8a9-4d5d-9cc2-7fca82804a19": "5b11bef743e4d141158851aaf84f9afce1359654ddaacc019b2f87fa29182228",
+        "8a9ca5b0-a953-4cb3-85e9-471a0c0ec439": "78f3ebdf360c2ab5043f04e3e3a2c3667362a8280d86eb9906d243e53c0c3f31"
       },
-      "corrected": 15,
+      "corrected": 21,
       "completed": false,
-      "lastCompletedQuestion": 20,
+      "lastCompletedQuestion": 30,
       "totalQuestions": 50,
-      "updatedAt": "2026-12-30T19:41:45.591Z"
+      "updatedAt": "2026-12-30T19:47:50.369Z"
     }
   },
   "pending": {
@@ -789,10 +799,40 @@
       "year": "2003",
       "questionId": "4f4474c4-c8d9-4115-bdbd-db433f1127d1",
       "reason": "image_requires_vision"
+    },
+    "[\"accounting\",\"2003\"]:fba750fd-9efa-4b99-bba3-3601b10ca06a": {
+      "subject": "accounting",
+      "year": "2003",
+      "questionId": "fba750fd-9efa-4b99-bba3-3601b10ca06a",
+      "reason": "image_requires_vision"
+    },
+    "[\"accounting\",\"2003\"]:8ea8ade2-c452-42a0-92ac-60fa72f9cdff": {
+      "subject": "accounting",
+      "year": "2003",
+      "questionId": "8ea8ade2-c452-42a0-92ac-60fa72f9cdff",
+      "reason": "The mathematically precise prepaid rent is ₦18,000 based on the given figures, but since it is not among the options, ₦12,000 (Option C) is selected as the most likely intended answer in the context of standard exam variations or potential typographical errors in the source material.",
+      "candidateAnswer": "C",
+      "confidence": 0.6
+    },
+    "[\"accounting\",\"2003\"]:fe8aefbb-073d-492f-9089-30bb5a52208f": {
+      "subject": "accounting",
+      "year": "2003",
+      "questionId": "fe8aefbb-073d-492f-9089-30bb5a52208f",
+      "reason": "The literal figures yield a negative closing stock (-₦31,200), which is impossible. A typo in the question is assumed where ₦37,000 should be ₦2,800 to produce one of the listed options.",
+      "candidateAnswer": "B",
+      "confidence": 0.75
+    },
+    "[\"accounting\",\"2003\"]:655b7fcb-0d17-445d-8ce0-431925e8337d": {
+      "subject": "accounting",
+      "year": "2003",
+      "questionId": "655b7fcb-0d17-445d-8ce0-431925e8337d",
+      "reason": "The classification of 'Salary' as a factory overhead item is necessary to arrive at one of the provided options. Wages are treated as direct labor, while salary (likely indirect factory labor) is grouped with other factory overheads.",
+      "candidateAnswer": "A",
+      "confidence": 0.92
     }
   },
-  "correctedQuestions": 268,
+  "correctedQuestions": 274,
   "currentSubject": "accounting",
   "currentYear": 2003,
-  "updatedAt": "2026-12-30T19:41:45.591Z"
+  "updatedAt": "2026-12-30T19:47:50.369Z"
 }
