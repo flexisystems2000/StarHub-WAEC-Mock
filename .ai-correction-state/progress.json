@@ -321,13 +321,23 @@
         "9de5dc13-f6f3-4b60-80aa-c369f7b72a3c": "12b03cd8a5ba1a8854ec481980042232690f718395b27119617c47ab0a7127d3",
         "6e3db7bb-f14d-4f89-a731-112f5a2f4cba": "4a6faa17adb2f78f1e89345ffe4d8493c665a10f52d06053b1dd2bfc4753b77d",
         "e1491b47-ae0b-4daa-a1e0-915d29298ebc": "b445a02c370a13c10b810586e5dbedb88c1ade9cf4258fb0ab5718d6c6f92880",
-        "efbae0df-542b-4f45-8f8b-1e5adad4c753": "b8828b390e090dca86366342e76e4525afbe21b893104030667bd9d764427639"
+        "efbae0df-542b-4f45-8f8b-1e5adad4c753": "b8828b390e090dca86366342e76e4525afbe21b893104030667bd9d764427639",
+        "dd5c4f75-dd37-4a6f-a17e-4a78b51d607f": "6cdeb67ffb26f52c71da797cdb1496bb6f99de2f51dc0e2a8856bd7a9ba2c733",
+        "2e097579-702f-4fd7-9094-3c0eb22a9911": "f3da20d93ba1b8ed28c62ca00eba5175f03b74cf3e0aa514eaa8f05236614091",
+        "96652011-dc53-43f3-b0a0-37f838dcd170": "39873dbd4c5e1cbbf814a8f4df584a9f7e350ee45d06d1ab9973fb9521b404a8",
+        "207f2a1c-6cfb-4bad-b64b-1801d9affa86": "4b9c4466806fb3a6cab76b381cf0f2feb5774ec97d608faf99b36aaf93b6e6ca",
+        "fd18e9d7-b352-4bfd-aa86-6faa6ea9baab": "eea277b018145dcd7bbbfa93961faabddaf61e6d9838a08b32e0ded929650f42",
+        "1d98b82c-b777-4e57-9351-59bee516a62f": "6cf5993ca264a153529da6bbbbf5976a078a2afc54380ea151b7790340d13d3f",
+        "2ddfd3cc-e0c0-40df-8cb1-52a9f887260e": "5d7f649bce9151e1428cac99867be209bac5df78cc4d83110002a6bc036161c1",
+        "afec4d82-9040-4260-b8ef-edb7872b3a32": "9b57cb9031cd6f3ed9b88e1d771fde08940a4c9d86abd7fbbf48a8facdc44d80",
+        "f813855e-93bd-4ab7-9ded-3a2fc9ce5ec0": "8d9f313a9c13a0d0e3bc73990d2ebe4594ddf6e9324e9b6efcce47b80b05a15c",
+        "c2cb7557-fc85-4774-8553-7472e99bd073": "599543731c21b7477296fd5922c62fa0237a37883feafc32fc5d7918f7fd3ae9"
       },
-      "corrected": 16,
+      "corrected": 21,
       "completed": false,
-      "lastCompletedQuestion": 20,
+      "lastCompletedQuestion": 30,
       "totalQuestions": 50,
-      "updatedAt": "2026-12-30T11:57:06.464Z"
+      "updatedAt": "2026-12-30T14:53:58.883Z"
     }
   },
   "pending": {
@@ -638,10 +648,42 @@
       "reason": "low_confidence_or_invalid_answer",
       "candidateAnswer": "D",
       "confidence": 0.85
+    },
+    "[\"accounting\",\"2002\"]:2e097579-702f-4fd7-9094-3c0eb22a9911": {
+      "subject": "accounting",
+      "year": "2002",
+      "questionId": "2e097579-702f-4fd7-9094-3c0eb22a9911",
+      "reason": "The distinction between 'cost of goods sold by branch' and 'cost of goods credited to head office trading account' can vary by textbook convention. The most standard interpretation is that goods sent to branch at cost are credited to the HO trading account net of returns, giving ₦7,660.",
+      "candidateAnswer": "A",
+      "confidence": 0.82
+    },
+    "[\"accounting\",\"2002\"]:207f2a1c-6cfb-4bad-b64b-1801d9affa86": {
+      "subject": "accounting",
+      "year": "2002",
+      "questionId": "207f2a1c-6cfb-4bad-b64b-1801d9affa86",
+      "reason": "image_requires_vision"
+    },
+    "[\"accounting\",\"2002\"]:fd18e9d7-b352-4bfd-aa86-6faa6ea9baab": {
+      "subject": "accounting",
+      "year": "2002",
+      "questionId": "fd18e9d7-b352-4bfd-aa86-6faa6ea9baab",
+      "reason": "image_requires_vision"
+    },
+    "[\"accounting\",\"2002\"]:afec4d82-9040-4260-b8ef-edb7872b3a32": {
+      "subject": "accounting",
+      "year": "2002",
+      "questionId": "afec4d82-9040-4260-b8ef-edb7872b3a32",
+      "reason": "image_requires_vision"
+    },
+    "[\"accounting\",\"2002\"]:f813855e-93bd-4ab7-9ded-3a2fc9ce5ec0": {
+      "subject": "accounting",
+      "year": "2002",
+      "questionId": "f813855e-93bd-4ab7-9ded-3a2fc9ce5ec0",
+      "reason": "image_requires_vision"
     }
   },
-  "correctedQuestions": 232,
+  "correctedQuestions": 237,
   "currentSubject": "accounting",
   "currentYear": 2002,
-  "updatedAt": "2026-12-30T11:57:06.464Z"
+  "updatedAt": "2026-12-30T14:53:58.883Z"
 }
