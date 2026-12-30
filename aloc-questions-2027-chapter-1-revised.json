@@ -13142,7 +13142,7 @@
       "C": "-₦7,000",
       "D": "₦3,000"
     },
-    "correctAnswer": "C",
+    "correctAnswer": "D",
     "examType": "jamb",
     "subject": "accounting",
     "year": 2001,
@@ -13183,7 +13183,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Net current assets are calculated by subtracting current liabilities from current assets. Based on the provided information, the current assets consist of debtors (₦13,000) and cash in hand (₦5,000), totaling ₦18,000. The current liability is creditors (₦25,000). Therefore, Net Current Assets = ₦18,000 - ₦25,000 = -₦7,000. Wait, let me re-evaluate standard accounting definitions often used in such exams. Sometimes 'net current assets' refers strictly to Working Capital. Let's look at the options again. A: 43,000, B: 28,000, C: -7,000, D: 3,000.\n\nLet's re-read carefully. \nCurrent Assets: Debtors (13,000) + Cash (5,000) = 18,000.\nCurrent Liabilities: Creditors (25,000).\nNet Current Assets = 18,000 - 25,000 = -7,000.\n\nHowever, option C is -₦7,000. Option D is ₦3,000. Is there a misinterpretation? \nPerhaps stock/inventory is missing? No, not listed. \nIs 'Authorized capital' or 'Issued shares' relevant? No, those are equity/long-term items.\nReserves are equity.\nPreference shares are long-term liabilities/equity depending on classification, but usually non-current.\n\nSo the calculation stands: CA (18k) - CL (25k) = -7k.\nWhy might D be considered? If someone mistakenly added creditors instead of subtracting? 18+25=43 (Option A). If someone ignored cash? 13-25=-12. If someone ignored debtors? 5-25=-20.\nIf someone took Reserves as an asset? Unlikely.\n\nLet's check if I missed any item. \"Debtors 13,000\", \"Cash in hand 5,000\". Total 18,000. \"Creditors 25,000\". \nResult is definitely -7,000.\n\nTherefore, the correct answer is C."
   },
   {
     "id": "5d0e6711-41c6-4204-8300-3989f58e9ca2",
@@ -13236,7 +13237,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Shareholder's fund (also known as shareholders' equity) consists of the capital contributed by shareholders plus accumulated reserves. It does not include liabilities such as creditors, nor does it include assets like debtors or cash in hand directly (these are part of the balance sheet equation Assets = Liabilities + Equity, but we calculate Equity from its components). \n\nThe components of Shareholder's Fund here are:\n1. Issued and fully paid Ordinary Shares: ₦50,000\n2. Preference Shares: 10,000 shares × ₦1 each = ₦10,000\n3. Reserves: ₦10,000\n\nTotal Shareholder's Fund = ₦50,000 + ₦10,000 + ₦10,000 = ₦70,000.\n\nNote: Authorized capital is the maximum limit and is not included in the calculation unless issued. Creditors are liabilities. Debtors and Cash are assets."
   },
   {
     "id": "dc1f54c1-d7ea-493a-806c-48c06bea5a67",
@@ -13288,7 +13290,8 @@
       "classificationConfidence": 0.8,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The Companies and Allied Matters Act (originally the Decree) of 1990 was the primary legislation regulating company registration in Nigeria for several decades. Although it has since been replaced by the Companies and Allied Matters Act (CAMA) 2020, within the context of historical exam questions and the specific options provided, CAMA 1990 is the correct identification of the law that regulated registration prior to the 2020 amendment. The Constitution establishes general rights but does not detail corporate registration procedures. The Nigerian Enterprises Promotion Decrees relate to indigenous participation requirements, not the fundamental mechanism of incorporation. The Companies Decree 1968 was superseded by later laws."
   },
   {
     "id": "602c56ab-f850-4e5f-b5e2-d4d50ab5ca8b",
@@ -13341,7 +13344,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The total joint cost is ₦150,000. First, 50% of the costs are shared equally between X and Y. 50% of ₦150,000 is ₦75,000. This amount is split equally, so Department X receives ₦75,000 / 2 = ₦37,500. The remaining balance is also 50%, which is ₦75,000. This balance is shared in the ratio 2:1 (X:Y). The total parts in the ratio are 2 + 1 = 3. Department X's share of the balance is (2/3) * ₦75,000 = ₦50,000. Therefore, the total portion attributable to X is the equal share plus the ratio share: ₦37,500 + ₦50,000 = ₦87,500."
   },
   {
     "id": "544c3bd4-d320-46da-a176-ccd739eb1e1a",
@@ -13393,7 +13397,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "When goods are transferred between departments at a selling price, the receiving department records them as inventory (Stock) at that higher value. However, for the combined balance sheet of the entire entity, the internal profit element embedded in this transfer price must be eliminated because no sale to an external party has occurred. Therefore, the Stock account is adjusted (reduced) by removing the unrealized profit to reflect the true cost to the business. While inter-departmental debtors and creditors exist, they cancel each other out upon consolidation and do not affect the final combined figures; only the valuation of the unsold stock requires adjustment."
   },
   {
     "id": "70cb124d-4176-4c42-a677-3b3a8d2e131f",
@@ -13445,7 +13450,8 @@
       "classificationConfidence": 0.6,
       "needsReview": true
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "When a branch sends cash to the head office, the head office receives an asset (cash/bank). In double-entry bookkeeping, an increase in an asset is recorded as a debit. Therefore, Cash is debited. The corresponding credit must reduce the amount owed by or due from the branch, which is tracked in the Branch Current Account. Thus, the Branch Current Account is credited."
   },
   {
     "id": "776b2721-27cd-4144-8a66-987fd4b9d7af",
@@ -13497,7 +13503,8 @@
       "classificationConfidence": 0.8,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "When the head office pays an expense on behalf of the branch, the branch incurs a cost (expense) and simultaneously increases its liability to the head office. In accounting terms, expenses are debited to increase them, so the Profit and Loss Account is debited. The amount owed to the head office is recorded in the Head Office Current Account (or Branch Adjustment Account), which represents a liability for the branch; liabilities are credited when they increase. Therefore, the correct entry for the branch is to Debit the Profit and Loss Account and Credit the Head Office Account."
   },
   {
     "id": "fe3fd9d2-9d25-4e6e-974c-7e8c7fad444f",
@@ -13550,7 +13557,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The Auditor General is the independent officer responsible for auditing government accounts and ensuring that public expenditure and appropriations comply with approved guidelines, laws, and regulations. This role involves examining financial statements to verify legality, propriety, and efficiency."
   },
   {
     "id": "15904ca1-8508-4ee8-918f-d3bd556ab6cf",

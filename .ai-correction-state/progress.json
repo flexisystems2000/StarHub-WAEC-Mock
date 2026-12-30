@@ -282,13 +282,23 @@
         "af6b6ece-1d86-47ae-84d7-52c999376d0e": "336a9b98ea2f760c92ff012fa150bf3ae4356016569b32dd88bc6cb09bfca88f",
         "976d20a6-2cf5-48b4-b44a-70bb18156116": "22c4eb501de7777d41bc6011a70be1fd965b7c734d9dc2299af0835a5d9e2cec",
         "93888c3d-6032-4ee9-a3ac-3d4eb40daa64": "c01c5d0e81fba12170e1ecb3112b83e717d3c80e0bb61a17668ab4f81fa017c2",
-        "ec9b8b65-7402-4b2b-a88b-7145273c67ff": "af4504aa120e7633792822a3ae92e72c8aa0256dfa9fe5e975be22d024328715"
+        "ec9b8b65-7402-4b2b-a88b-7145273c67ff": "af4504aa120e7633792822a3ae92e72c8aa0256dfa9fe5e975be22d024328715",
+        "c548f9f0-556e-44d2-9d0c-9cb8327f1959": "1b154c5268ce3d0cd388784cdeebff3959f7a254ac65ff41ffe0156e99834e1f",
+        "5d0e6711-41c6-4204-8300-3989f58e9ca2": "dee1141b6ba6d2895e1429151a2628d289639f148f441b3949261bd1c9ee1425",
+        "dc1f54c1-d7ea-493a-806c-48c06bea5a67": "01b901c1dce32bada48c5a601cea1d836bcd3af477b8121854266e6b00b8d4bc",
+        "602c56ab-f850-4e5f-b5e2-d4d50ab5ca8b": "a4c06f3b74abaaabb4da71e50e52e0a9522bd7f3a58d184a121482beb717ed96",
+        "544c3bd4-d320-46da-a176-ccd739eb1e1a": "50751b6c912c096d62ff68bda7672a28e09886d94c7491c9a62f762b129c1e89",
+        "70cb124d-4176-4c42-a677-3b3a8d2e131f": "78363d90ca7c1754554542d1820a9e39e68ed1de4d7955cffe158b7569918c65",
+        "776b2721-27cd-4144-8a66-987fd4b9d7af": "ab3bff5ab150226ba96febe6f754cde511cd47585ba83f5bd1afac476726d79c",
+        "fe3fd9d2-9d25-4e6e-974c-7e8c7fad444f": "695a83070559726c748ce47d8dda965a103362fe5ce329ca64912008c2c4b1d4",
+        "15904ca1-8508-4ee8-918f-d3bd556ab6cf": "f297717459a42364a847d6c006d918cbe656f66846d672695332d0e4c5927400",
+        "388caedf-3e65-47a9-ada4-d78527ed4292": "c1bb57c75422660b5e53263ee81f434b484360d6af49258ea986a4967282f70a"
       },
-      "corrected": 36,
-      "completed": false,
-      "lastCompletedQuestion": 40,
+      "corrected": 44,
+      "completed": true,
+      "lastCompletedQuestion": 50,
       "totalQuestions": 50,
-      "updatedAt": "2026-12-29T18:27:39.832Z"
+      "updatedAt": "2026-12-30T11:48:19.546Z"
     }
   },
   "pending": {
@@ -557,10 +567,26 @@
       "year": "2001",
       "questionId": "1b345c9c-a5fb-4bde-812e-161d614cbf6f",
       "reason": "image_requires_vision"
+    },
+    "[\"accounting\",\"2001\"]:15904ca1-8508-4ee8-918f-d3bd556ab6cf": {
+      "subject": "accounting",
+      "year": "2001",
+      "questionId": "15904ca1-8508-4ee8-918f-d3bd556ab6cf",
+      "reason": "low_confidence_or_invalid_answer",
+      "candidateAnswer": "B",
+      "confidence": 0.85
+    },
+    "[\"accounting\",\"2001\"]:388caedf-3e65-47a9-ada4-d78527ed4292": {
+      "subject": "accounting",
+      "year": "2001",
+      "questionId": "388caedf-3e65-47a9-ada4-d78527ed4292",
+      "reason": "The question uses ambiguous terminology ('balance of the fund') which could mean either the equity fund balance (unchanged at 11m since gain and loss offset) or the physical cash fund (2+2+5=9m). Given the options and typical exam conventions for realization cash pools, 9m is the most defensible answer, but the ambiguity lowers confidence.",
+      "candidateAnswer": "A",
+      "confidence": 0.72
     }
   },
-  "correctedQuestions": 208,
+  "correctedQuestions": 216,
   "currentSubject": "accounting",
   "currentYear": 2001,
-  "updatedAt": "2026-12-29T18:27:39.832Z"
+  "updatedAt": "2026-12-30T11:48:19.546Z"
 }
