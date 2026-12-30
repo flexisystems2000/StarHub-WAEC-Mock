@@ -299,6 +299,25 @@
       "lastCompletedQuestion": 50,
       "totalQuestions": 50,
       "updatedAt": "2026-12-30T11:48:19.546Z"
+    },
+    "[\"accounting\",\"2002\"]": {
+      "done": {
+        "f43c653b-666a-4de4-bbcc-88b0ae359085": "27b459c5becc0d7f923e68fc864f15969344dd27fb95b9116dddf0111e2b8260",
+        "23617093-b80d-439b-991f-c0b71c3989ed": "be2cfaa080eab60c1a8d714423a5c2338173c9c4b2bf9313e121d7ab427d0d77",
+        "685a129f-a065-4571-9130-83c6d0bb7da3": "1ba97566d6c0be1d6cd9d7feeb3cf0973ae1b595fff35f3b04fcbf5e72067b87",
+        "a052be86-1857-4268-8d63-669d051e51af": "093de0cb6e2a9c34e30a4e11a671e7a36a8469474bb4d514564e93939cf3121c",
+        "2725fe89-6bd9-4d3f-9f09-d3da49a28e43": "1f343dd288d9c76e6356c15783f379845c881ad25dfeb8351774d2b990b344d8",
+        "1a214f7f-8b7b-4dae-9543-b60bb70b76f5": "0865eda3e64ceb641db8c02b88da3d5d9374e2b4f25ebd5c458ac9255ab18c9f",
+        "51da540c-7e8b-419b-81b3-2fd03de0751f": "7f36c5907d527958c9600e50f03f32e33b173c4d75313f088690c0a35c1fd0c5",
+        "c60dad18-ea1e-4f68-897c-3a62e23e7dc0": "16fba7acc4d0e1df3dccddc3cdb17e3eebf25a8142de2506a4001afdeff21144",
+        "1bf554c6-abd7-4c8d-bad0-e5b01079f826": "b681fd969deba18915213645e6a5baa9d16877182d9daa4ac62d28f1d2861a7a",
+        "4747e58a-ae1d-45a7-ac34-51bbdc56cf28": "af17d0fa2078a521bb65814d32e749cfc5dda21f6ca444948a3c76b24f522c73"
+      },
+      "corrected": 9,
+      "completed": false,
+      "lastCompletedQuestion": 10,
+      "totalQuestions": 50,
+      "updatedAt": "2026-12-30T11:52:28.344Z"
     }
   },
   "pending": {
@@ -583,10 +602,16 @@
       "reason": "The question uses ambiguous terminology ('balance of the fund') which could mean either the equity fund balance (unchanged at 11m since gain and loss offset) or the physical cash fund (2+2+5=9m). Given the options and typical exam conventions for realization cash pools, 9m is the most defensible answer, but the ambiguity lowers confidence.",
       "candidateAnswer": "A",
       "confidence": 0.72
+    },
+    "[\"accounting\",\"2002\"]:a052be86-1857-4268-8d63-669d051e51af": {
+      "subject": "accounting",
+      "year": "2002",
+      "questionId": "a052be86-1857-4268-8d63-669d051e51af",
+      "reason": "image_requires_vision"
     }
   },
-  "correctedQuestions": 216,
+  "correctedQuestions": 225,
   "currentSubject": "accounting",
-  "currentYear": 2001,
-  "updatedAt": "2026-12-30T11:48:19.546Z"
+  "currentYear": 2002,
+  "updatedAt": "2026-12-30T11:52:28.344Z"
 }
