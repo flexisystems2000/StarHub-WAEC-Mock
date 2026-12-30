@@ -16407,7 +16407,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "In bank reconciliation, the cash book is updated for items that appear on the bank statement but have not yet been recorded in the cash book. These include interest received (credited by the bank) and direct credits (deposits made directly into the bank account). Unpresented cheques are timing differences used to adjust the bank statement balance, not the cash book. Debit notes relate to purchases/creditors, not bank reconciliation."
   },
   {
     "id": "280bbf1f-6164-4039-baa0-81d966ce8f35",
@@ -16460,7 +16461,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The two legally recognized professional accounting bodies in Nigeria are the Institute of Chartered Accountants of Nigeria (ICAN), established by Act of Parliament in 1965, and the Association of National Accountants of Nigeria (ANAN), established by Decree in 1979. Option C correctly identifies both bodies."
   },
   {
     "id": "bfcd2088-8183-49a1-bc37-d0fd75728e9e",
@@ -16513,7 +16515,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Verifiability in accounting means that independent observers could reach a consensus that a particular depiction of an economic phenomenon is faithful. This requires evidence to support recorded transactions. Source documents are the original records (such as invoices, receipts, and contracts) that provide objective evidence that a transaction occurred. Without source documents, accounting information cannot be verified."
   },
   {
     "id": "8c5bdf29-967f-4933-8746-fda5c3193820",
@@ -16567,7 +16570,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "First, calculate Drawings: 50% of Capital (₦2000) = ₦1000. Next, separate the accounts into debit and credit balances. Debit balances: Bank (₦1200) + Purchases (₦2500) + Stock (₦1300) + Fixed assets (₦3700) + Drawings (₦1000) = ₦9700. Credit balances: Capital (₦2000) + Sales (₦6700) + Creditors (₦1000) = ₦9700. The trial balance total is ₦9700."
   },
   {
     "id": "ca61bef2-90eb-410f-b8e6-006c4e6d11a4",
@@ -16619,7 +16623,8 @@
       "classificationConfidence": 0.7,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The passage states that drawings are always estimated at 50% of capital. The given capital is ₦2,000. Therefore, Drawings = 50% × ₦2,000 = ₦1,000."
   },
   {
     "id": "37303d99-5652-4608-bc25-535eb4d619f8",
@@ -16672,7 +16677,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Total sales consist of 95% cash and 5% credit. The problem states that the total cash sales were ₦19,000. To find the total sales, we divide the cash sales by their percentage: Total Sales = ₦19,000 / 0.95 = ₦20,000. The credit sales represent 5% of the total sales. Therefore, Credit Sales = 5% of ₦20,000 = 0.05 * 20,000 = ₦1,000."
   },
   {
     "id": "cb1c7628-8962-428a-8d3a-c8eccfa33383",
@@ -16726,7 +16732,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "When money is taken from the business cash tray (Cash account) and deposited into a bank account (Bank account), the Bank balance increases and the Cash balance decreases. In double-entry bookkeeping, an increase in an asset (Bank) is recorded as a Debit, and a decrease in an asset (Cash) is recorded as a Credit. Therefore, the entry in the cash book involves debiting the Bank column and crediting the Cash column."
   },
   {
     "id": "4fb9b8ac-683a-474c-8b24-adac486ace6c",
@@ -16779,7 +16786,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The principle of 'substance over form' dictates that financial statements should reflect the economic reality of transactions rather than merely their legal form. This ensures that assets, liabilities, income, and expenses are recognized based on what they actually represent economically, even if the legal documentation suggests otherwise."
   },
   {
     "id": "b988c121-d699-4507-99d8-4df941f70969",
@@ -16832,7 +16840,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "A contra entry is a transaction where both the debit and credit aspects are recorded in the same ledger, specifically the cash book. This occurs when money is transferred between the cash account and the bank account (e.g., depositing cash into the bank or withdrawing cash from the bank). Both accounts are part of the cash book, so the double entry is completed within the same ledger."
   },
   {
     "id": "def43b6d-463e-4386-b4ea-d25f23ee056f",
@@ -16885,7 +16894,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The fundamental accounting equation is Assets = Capital + Liabilities. Substituting the given values: ₦1500 (Assets) = ₦1000 (Capital) + ₦500 (Liabilities). Option C expresses this relationship as ₦1000 + ₦500 = ₦1500, which is mathematically equivalent."
   },
   {
     "id": "8d701701-0e3a-45f4-8e0d-887904c51b00",
