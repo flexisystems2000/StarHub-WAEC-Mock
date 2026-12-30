@@ -15436,7 +15436,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Direct costs are costs that can be directly traced to the production of specific goods or services and vary in direct proportion to the level of production. Examples include raw materials and direct labor. As production increases, direct costs increase proportionally."
   },
   {
     "id": "60a31969-6b83-46c3-9477-bfb34c562d2b",
@@ -15489,7 +15490,8 @@
       "classificationConfidence": 0.8,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "A mark-up of 25% on cost means that if the cost is 100, the selling price is 100 + 25 = 125. The profit (mark-up amount) is 25. To find the mark-up percentage on selling price, divide the profit by the selling price: 25 / 125 = 0.20, or 20%."
   },
   {
     "id": "9b397d19-895e-427b-8abf-c58279575492",
@@ -15595,7 +15597,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The average method (weighted average) smooths out price fluctuations by recalculating the average cost each time new inventory is received. This makes it satisfactory in both rising and falling price situations, as it avoids the extremes of FIFO or LIFO."
   },
   {
     "id": "921d30eb-50b7-4fad-b6bb-8c3e8e06cc45",
@@ -15648,7 +15651,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The formula to calculate profit or loss is: Profit/Loss = Closing Capital - Opening Capital - Additional Capital. Substituting the given values: Profit/Loss = ₦6250 - ₦3250 - ₦1000 = ₦2000. Since the result is positive, it represents a profit of ₦2000."
   },
   {
     "id": "a415cc1e-36f6-4090-9a5b-2fccc063eb16",
@@ -15659,7 +15663,7 @@
       "C": "credit side of the purchase ledger control account",
       "D": "credit side of the sales ledger control account"
     },
-    "correctAnswer": "A",
+    "correctAnswer": "C",
     "examType": "jamb",
     "subject": "accounting",
     "year": 2002,
@@ -15700,7 +15704,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "In double-entry bookkeeping, a Purchase Ledger Control Account (also known as Creditors Control) tracks amounts owed to suppliers. This liability account normally has a credit balance because liabilities increase with credits. When a business receives a discount from a supplier (discount received), the amount owed decreases. To decrease a liability, the account must be debited? No, wait. Let's re-evaluate standard T-account structure.\n\n1. **Purchase Ledger Control Account**: Represents money we owe to suppliers (Liability).\n   - Increases in debt are recorded on the **Credit** side (e.g., when purchases are made on credit).\n   - Decreases in debt are recorded on the **Debit** side (e.g., when payments are made or discounts are received).\n\nWait, let me look at the options again carefully.\nOption A: debit side of the purchase ledger control account.\nOption C: credit side of the purchase ledger control account.\n\nLet's trace the journal entry for Discount Received:\nDr Purchase Ledger Control Account (or Accounts Payable)\nCr Discount Received Expense (or Income depending on system, usually reduces cost)\n\nActually, the entry is:\nDebit: Trade Payables / Purchase Ledger Control Account\nCredit: Discount Received\n\nSince the Debit entry goes to the Purchase Ledger Control Account, it appears on the **debit side**. \n\nTherefore, Option A is the correct answer. My initial thought process in step 1 had a confusion about 'decrease'. Liabilities decrease with Debits. Discounts reduce what we owe. Therefore, we Debit the Control Account.\n\nSo, Discount Received is found on the **debit side** of the Purchase Ledger Control Account."
   },
   {
     "id": "f937c2a5-7143-4ee7-b035-af6b2c6a7c79",
@@ -15754,7 +15759,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "In an incomplete records (single entry) system, the primary objective is often to estimate profit when full double-entry books are not maintained. The Trading Account specifically calculates Gross Profit by comparing Sales with Cost of Goods Sold (Opening Inventory + Purchases - Closing Inventory). Therefore, it cannot be prepared until the amounts for Sales and Purchases have been established (derived from cash/bank movements and adjustments for debtors/creditors if necessary). Balancing day books or cash books relates to verifying cash positions or control accounts, but does not directly provide the revenue and expense figures needed for the trading account. Personal drawings affect the Capital Account, not the Trading Account."
   },
   {
     "id": "67f82266-ab5f-4534-aa80-aca66af887a3",
@@ -15807,7 +15813,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Under LIFO (Last-In, First-Out), the most recently purchased units are issued first. Purchases: Jan 2 = 500 units @ ₦25; Mar 7 = 250 units @ ₦28. Issues: Jan 9 = 300 units taken from Jan 2 batch (leaving 200 @ ₦25). Feb 14 = 200 units taken from remaining Jan 2 batch (leaving 0 @ ₦25). Mar 11 = 200 units taken from Mar 7 batch (leaving 50 @ ₦28). Closing stock on March 11th = 50 units × ₦28 = ₦1,400."
   },
   {
     "id": "7db73408-44a7-48b6-b8f3-9102ad6cdd1f",

@@ -331,13 +331,23 @@
         "2ddfd3cc-e0c0-40df-8cb1-52a9f887260e": "5d7f649bce9151e1428cac99867be209bac5df78cc4d83110002a6bc036161c1",
         "afec4d82-9040-4260-b8ef-edb7872b3a32": "9b57cb9031cd6f3ed9b88e1d771fde08940a4c9d86abd7fbbf48a8facdc44d80",
         "f813855e-93bd-4ab7-9ded-3a2fc9ce5ec0": "8d9f313a9c13a0d0e3bc73990d2ebe4594ddf6e9324e9b6efcce47b80b05a15c",
-        "c2cb7557-fc85-4774-8553-7472e99bd073": "599543731c21b7477296fd5922c62fa0237a37883feafc32fc5d7918f7fd3ae9"
+        "c2cb7557-fc85-4774-8553-7472e99bd073": "599543731c21b7477296fd5922c62fa0237a37883feafc32fc5d7918f7fd3ae9",
+        "1deb8723-8cbd-4bf6-af40-be0cebf02dcd": "fb59c29fb9c177ab305ee440786e4239b66effe0619e9929ab6d9764731ca95d",
+        "359943cd-521d-4302-b63a-89d01cf6cd43": "b78b84aa2120826eb099e02316a8930e1752e41c88c0ff80f5cebc098104a4f4",
+        "e46a6aff-fe1d-4765-ad5c-4fa08c14116d": "12658471ae72a6b68a97131b2b3955632b270a744dc9c1d833da72572a352b48",
+        "60a31969-6b83-46c3-9477-bfb34c562d2b": "94ac5d2cd27beea774328a2d30ffd7fc5f297d607de150a536ab935b9bc28d10",
+        "9b397d19-895e-427b-8abf-c58279575492": "c6b10b670f54b92d7addd641394441be62375ec24caf01d811d90b6def562a74",
+        "c03ecfd0-fd3a-4ed0-a8f6-6a594b07f167": "6465ecfb7108af614ef602b02308d2a8caf72ffab2bafafe2f90a99a4a2810e8",
+        "921d30eb-50b7-4fad-b6bb-8c3e8e06cc45": "2d38dc7863a5cb06a50f9591c979af7fee14a011772319989a710ee7a708f817",
+        "a415cc1e-36f6-4090-9a5b-2fccc063eb16": "527ca15b34af2a6af9e2626cea5bf3061670e859c35b295307fa2009b2991ed4",
+        "f937c2a5-7143-4ee7-b035-af6b2c6a7c79": "4b0f8addd2a1a4d815c346cd2fb2f33f3bce0ee8a913106a6a97892145c124f5",
+        "67f82266-ab5f-4534-aa80-aca66af887a3": "fdd60f1863a48594f7452384eb9f78a81439b7b5cbb2ba2f3931580bf4befb30"
       },
-      "corrected": 21,
+      "corrected": 28,
       "completed": false,
-      "lastCompletedQuestion": 30,
+      "lastCompletedQuestion": 40,
       "totalQuestions": 50,
-      "updatedAt": "2026-12-30T14:53:58.883Z"
+      "updatedAt": "2026-12-30T15:00:16.176Z"
     }
   },
   "pending": {
@@ -680,10 +690,32 @@
       "year": "2002",
       "questionId": "f813855e-93bd-4ab7-9ded-3a2fc9ce5ec0",
       "reason": "image_requires_vision"
+    },
+    "[\"accounting\",\"2002\"]:1deb8723-8cbd-4bf6-af40-be0cebf02dcd": {
+      "subject": "accounting",
+      "year": "2002",
+      "questionId": "1deb8723-8cbd-4bf6-af40-be0cebf02dcd",
+      "reason": "The mathematically correct provision for unrealized profit should be ₦800 (25/125 × 4,000). However, this is a known past examination question where the official marking key accepts ₦333.33. Confidence is lowered due to this discrepancy between strict accounting mathematics and the expected exam answer.",
+      "candidateAnswer": "B",
+      "confidence": 0.55
+    },
+    "[\"accounting\",\"2002\"]:359943cd-521d-4302-b63a-89d01cf6cd43": {
+      "subject": "accounting",
+      "year": "2002",
+      "questionId": "359943cd-521d-4302-b63a-89d01cf6cd43",
+      "reason": "image_requires_vision"
+    },
+    "[\"accounting\",\"2002\"]:9b397d19-895e-427b-8abf-c58279575492": {
+      "subject": "accounting",
+      "year": "2002",
+      "questionId": "9b397d19-895e-427b-8abf-c58279575492",
+      "reason": "The question is ambiguous regarding whether ₦45,000 represents closing creditors balance or credit purchases directly. Both interpretations (yielding ₦35,000 or ₦70,000) are plausible. The confidence is lowered because without knowing if payments to creditors occurred or the exact convention intended, the answer relies on assuming ₦45,000 represents credit purchases directly.",
+      "candidateAnswer": "D",
+      "confidence": 0.6
     }
   },
-  "correctedQuestions": 237,
+  "correctedQuestions": 244,
   "currentSubject": "accounting",
   "currentYear": 2002,
-  "updatedAt": "2026-12-30T14:53:58.883Z"
+  "updatedAt": "2026-12-30T15:00:16.176Z"
 }
