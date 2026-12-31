@@ -505,13 +505,16 @@
         "0ac5c469-eb93-4fc8-8334-7ac5b12a040c": "69a215b4b1be03e4f0591088e1fa8fc93eea6c83756d960c66d7a51745590e20",
         "b2822369-30ed-46c6-8784-1be753b7a335": "dc7d81e60eda16207c853b95cfee833103f9af77967d3453e004a45a43142f53",
         "b474c818-2e30-4711-9509-0a45060d3854": "263706053cded722f21ca28b6f33ceb0afb8d03b42cbefe22cff2fb17ea4cd99",
-        "b1ea6dcd-2406-4851-b156-7923ca06a3e9": "3a9960f53e4d8ca312b189d769ca748924ad9beff0916c181efa3c09373b9a4c"
+        "b1ea6dcd-2406-4851-b156-7923ca06a3e9": "3a9960f53e4d8ca312b189d769ca748924ad9beff0916c181efa3c09373b9a4c",
+        "b4fc9a80-ea6b-4131-80fc-1c4e364708e2": "14cd5c92b52c0d16cbca8aa1a4f75351b1a2b988b5c58f1c0087f91d8a079a66",
+        "b1bd7ebd-bc10-4915-a854-91a810bcf00a": "0a59741aedc361bf0e542c7f960b8763234b80d587ec3cbdc7a2294a73e97f6f",
+        "f5f86b90-1f7a-46fa-80db-50bea1eb982f": "0883c03faf9d55c49f548a642010095126fe005c245f8cbf226c6856498ed4a3"
       },
-      "corrected": 63,
-      "completed": false,
-      "lastCompletedQuestion": 86,
+      "corrected": 66,
+      "completed": true,
+      "lastCompletedQuestion": 89,
       "totalQuestions": 89,
-      "updatedAt": "2026-12-31T12:56:19.195Z"
+      "updatedAt": "2026-12-31T12:59:58.316Z"
     }
   },
   "pending": {
@@ -1126,8 +1129,8 @@
       "confidence": 0.4
     }
   },
-  "correctedQuestions": 355,
+  "correctedQuestions": 358,
   "currentSubject": "accounting",
   "currentYear": 2004,
-  "updatedAt": "2026-12-31T12:56:19.195Z"
+  "updatedAt": "2026-12-31T12:59:58.316Z"
 }

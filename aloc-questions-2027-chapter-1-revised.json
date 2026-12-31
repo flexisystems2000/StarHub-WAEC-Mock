@@ -23730,7 +23730,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Section 80(1) of the 1999 Constitution of Nigeria (as amended) explicitly states that all revenues or other moneys raised or received by the Federation shall be paid into and form one Consolidated Revenue Fund of the Federation."
   },
   {
     "id": "b1bd7ebd-bc10-4915-a854-91a810bcf00a",
@@ -23741,7 +23742,7 @@
       "C": "an appropriation bill",
       "D": "a budget proposal"
     },
-    "correctAnswer": "C",
+    "correctAnswer": "D",
     "examType": "jamb",
     "subject": "accounting",
     "year": 2004,
@@ -23784,7 +23785,8 @@
       "classificationConfidence": 0.8,
       "needsReview": true
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "In public administration and legislative processes, the document submitted by the Chief Executive (such as a Governor or President) to the legislature outlining the proposed revenues and expenditures for the upcoming fiscal period is technically termed a 'budget proposal' or 'executive budget'. The legislature then acts on this proposal by passing an 'appropriation bill', which becomes law after enactment."
   },
   {
     "id": "f5f86b90-1f7a-46fa-80db-50bea1eb982f",
@@ -23795,7 +23797,7 @@
       "C": "balance sheet of government",
       "D": "funds flow statement of government"
     },
-    "correctAnswer": "D",
+    "correctAnswer": "C",
     "examType": "jamb",
     "subject": "accounting",
     "year": 2004,
@@ -23837,7 +23839,8 @@
       "classificationConfidence": 0.8,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The statement of assets and liabilities lists what the government owns (assets) and what it owes (liabilities) at a specific point in time. This is functionally identical to a balance sheet, which reports financial position by equating Assets = Liabilities + Equity/Net Position. In contrast, income/expenditure accounts and appropriation accounts deal with flows of resources over a period, not static positions."
   },
   {
     "id": "e8ff25fd-e3c9-4ce5-bca0-b1da03395b67",
