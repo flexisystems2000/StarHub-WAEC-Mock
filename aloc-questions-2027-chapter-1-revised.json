@@ -20510,7 +20510,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The accumulated fund is calculated from the net assets of the club at January 1, 2000: club house ₦8,000 + cash ₦1,000 + subscription receivable ₦300 − wages owed ₦100 = ₦9,200. The subscription information is relevant to determining subscription income for the period but does not alter the stated opening balance of net assets."
   },
   {
     "id": "6f935106-846c-4a98-bcef-f9d852d32bbc",
@@ -20614,7 +20615,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "In an income and expenditure account, the debit side records expenditures and the credit side records income. When the debit side (expenditures) is higher than the credit side (income), the organization has spent more than it earned. In non-profit accounting terminology, this excess of expenditure over income is called a deficit."
   },
   {
     "id": "a1e4ed5a-5a6f-45d9-855e-27faa23ac5c3",
@@ -20666,7 +20668,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Subscription paid in advance by a member means the organization has received cash for a service or membership period that has not yet been provided. This creates an obligation to provide the service in the future, which is classified as a current liability on the balance sheet of a not-for-profit-making organization."
   },
   {
     "id": "ee5ae545-ef2d-498c-9538-2eb7d7723e55",
@@ -20718,7 +20721,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Departmental accounts are specifically designed to record transactions and determine the financial results (profit or loss) of individual departments within a single business entity. This allows management to compare the performance, efficiency, and weaknesses of each unit separately, which is essential for internal control and decision-making in a rapidly growing organization with multiple units."
   },
   {
     "id": "f2034a9a-dd00-4426-bb2e-4f3033f4abba",
@@ -20877,7 +20881,8 @@
       "classificationConfidence": 0.8,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "When a branch grants discounts to its customers, it reduces the amount receivable from those customers. In double-entry bookkeeping, reducing an asset (Debtors) requires a credit entry. The discount granted is an expense or reduction in revenue for the branch, which is recorded by debiting the Discount Account (specifically Branch Customers' Discount). Therefore, the transaction involves a debit to the Discount Account and a credit to the Branch Debtors' Account."
   },
   {
     "id": "09579a4c-512a-441f-9298-869b358c536c",
@@ -20930,7 +20935,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Transfers from the head office to branches should generally be made at cost price because the transfer is an internal movement of goods, not a sale to an external customer. Including a profit margin in the transfer price would distort the branch's actual cost and performance."
   },
   {
     "id": "33ffa6b2-162c-4d83-9030-31bd18e41ffb",
@@ -20941,7 +20947,7 @@
       "C": "goodwill",
       "D": "capital balances"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "D",
     "examType": "jamb",
     "subject": "accounting",
     "year": 2004,
@@ -20982,7 +20988,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Upon dissolution of a partnership, after all liabilities have been settled and assets realized, the remaining cash is distributed to partners according to their final capital account balances. The profit-sharing ratio (often found in the agreement) determines how gains/losses are allocated during operations or liquidation adjustments, but the actual payout comes from the resulting capital balances."
   },
   {
     "id": "63974571-51a6-4968-9747-160ed69cef61",

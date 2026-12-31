@@ -445,13 +445,23 @@
         "380cd60a-1d83-4fa8-bfee-4ae14c90b99d": "835157ee8720c704bffcc2ae088e4da42cd29f26f2a014d16731bb0666b61d60",
         "01aa3794-c15b-4dca-9e75-0c18759667b0": "d3867516f8e66c930064cac620218c70d4efb9cddaa6e2085841a4a036671958",
         "ef7838f8-7277-4c25-8b3b-8465d7719a2d": "7b83ced038c1a93780f72e98fd67fc99e4a370cf0258b1faf24da10925bfb2eb",
-        "26cc9394-a81e-4646-95fd-1698d1b90685": "e8b296fb7806b315ad367e184b411d5f79d26f30139b61671bc09431059d516f"
+        "26cc9394-a81e-4646-95fd-1698d1b90685": "e8b296fb7806b315ad367e184b411d5f79d26f30139b61671bc09431059d516f",
+        "6876c72f-602c-44ab-9b58-39acd9234727": "950a91cf8a948241057c2a5d617b8c4187a08858c9da6daa02ef7b9fa01c8636",
+        "6f935106-846c-4a98-bcef-f9d852d32bbc": "8b646eca7dabfe6043cc720b00dc565ffdef04542fed5f456f9e94dd7fe57e78",
+        "7bf83477-a315-4e36-aac5-9f95f783932a": "0cedbf4213d589b5b32c401095077ffdb4081d0e00f27140e5337fd4925b9120",
+        "a1e4ed5a-5a6f-45d9-855e-27faa23ac5c3": "c0cb6f58d34e5ab6dbe45b59786b03e68d8e124c1df28d61dfaee29269f06f0f",
+        "ee5ae545-ef2d-498c-9538-2eb7d7723e55": "be07bcfc4173f55b64e91350fe1f0f112b0e36c5f0b7680d7511151e5d6116ea",
+        "f2034a9a-dd00-4426-bb2e-4f3033f4abba": "94f632ef06c965870df9d15a3dd4fd68fa31363201db7bfc7138ddf7a5971994",
+        "376accdc-64d8-4794-bc12-ba3326c4dcce": "2321bff3d123d245f4ebba4947f6e36027c1565682b1ba44550a78fb335d07ee",
+        "d278ddb9-8d71-4e83-967f-b562e2692e88": "c3475f55b0a8c13f945bd81948702aafbc5e20412f9f93d940e8508e202e520d",
+        "09579a4c-512a-441f-9298-869b358c536c": "cbf4f1baf2280419a0bfcc6789222e3b0f06e84239b861134e1ccdee327e4fbd",
+        "33ffa6b2-162c-4d83-9030-31bd18e41ffb": "e61943b9ec08af53e3c9fdf07c78d641605714e95b3ff1ebe74fe8ae02dcb389"
       },
-      "corrected": 21,
+      "corrected": 28,
       "completed": false,
-      "lastCompletedQuestion": 26,
+      "lastCompletedQuestion": 36,
       "totalQuestions": 89,
-      "updatedAt": "2026-12-31T10:02:18.084Z"
+      "updatedAt": "2026-12-31T10:06:35.492Z"
     }
   },
   "pending": {
@@ -928,10 +938,30 @@
       "reason": "Independent calculation confirms the balancing figure is ₦14,478 when only purchases ledger items are used. Returns inwards and cash discount allowed belong to the sales ledger and must be excluded.",
       "candidateAnswer": "B",
       "confidence": 0.92
+    },
+    "[\"accounting\",\"2004\"]:6f935106-846c-4a98-bcef-f9d852d32bbc": {
+      "subject": "accounting",
+      "year": "2004",
+      "questionId": "6f935106-846c-4a98-bcef-f9d852d32bbc",
+      "reason": "The strict accruals calculation yields ₦1,500 (₦300 + ₦5,000 − ₦3,800), but since that is not an option, the question likely expects the simplified formula ignoring opening arrears carry-forward, giving ₦1,200.",
+      "candidateAnswer": "C",
+      "confidence": 0.75
+    },
+    "[\"accounting\",\"2004\"]:f2034a9a-dd00-4426-bb2e-4f3033f4abba": {
+      "subject": "accounting",
+      "year": "2004",
+      "questionId": "f2034a9a-dd00-4426-bb2e-4f3033f4abba",
+      "reason": "image_requires_vision"
+    },
+    "[\"accounting\",\"2004\"]:376accdc-64d8-4794-bc12-ba3326c4dcce": {
+      "subject": "accounting",
+      "year": "2004",
+      "questionId": "376accdc-64d8-4794-bc12-ba3326c4dcce",
+      "reason": "image_requires_vision"
     }
   },
-  "correctedQuestions": 313,
+  "correctedQuestions": 320,
   "currentSubject": "accounting",
   "currentYear": 2004,
-  "updatedAt": "2026-12-31T10:02:18.084Z"
+  "updatedAt": "2026-12-31T10:06:35.492Z"
 }
