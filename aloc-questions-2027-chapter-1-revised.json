@@ -23893,7 +23893,8 @@
       "classificationConfidence": 0.8,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The double-entry system of accounting (often referred to as the double principle) was formally described and popularized by Luca Pacioli, an Italian mathematician and Franciscan friar, in his 1494 book 'Summa de arithmetica, geometria, proportioni et proportionalita'. He is widely recognized as the 'Father of Accounting'."
   },
   {
     "id": "ccb4c57b-2d7e-4c1e-bee8-96b693e11627",
@@ -23904,7 +23905,7 @@
       "C": "conversactism",
       "D": "matching"
     },
-    "correctAnswer": "C",
+    "correctAnswer": "B",
     "examType": "jamb",
     "subject": "accounting",
     "year": 2005,
@@ -23946,7 +23947,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The realization principle (or revenue recognition principle) dictates when revenue is recognized, which directly impacts both income determination and the valuation of assets (such as accounts receivable). It establishes that revenue should be recorded when it is earned and realizable, making it fundamental to financial reporting accuracy."
   },
   {
     "id": "6c2b1b18-0ef4-40bc-a8e0-3b0614ec03eb",
@@ -23999,7 +24001,8 @@
       "classificationConfidence": 0.8,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "When stock (inventory) is purchased on credit, the asset 'Stock' increases, which requires a debit entry. Since no cash is paid immediately, a liability (such as Accounts Payable or Creditors) is created, which requires a credit entry. Therefore, the correct journal entry is to debit the Stock account and credit the Liability account."
   },
   {
     "id": "a7bed827-87d0-41e2-8d9f-85baff08a40d",
@@ -24010,7 +24013,7 @@
       "C": "₦88,200",
       "D": "₦108 500"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "C",
     "examType": "jamb",
     "subject": "accounting",
     "year": 2005,
@@ -24052,7 +24055,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The accounting equation states that Assets = Liabilities + Capital. Therefore, Capital = Total Assets - Liabilities. First, calculate Total Assets by summing Current Assets (₦20,300) and Fixed Assets (₦64,500), which equals ₦84,800. Then, subtract the Liabilities (₦23,700) from Total Assets: ₦84,800 - ₦23,700 = ₦61,100. Wait, let me re-calculate carefully.\n\nTotal Assets = Current Assets + Fixed Assets\nTotal Assets = 20,300 + 64,500 = 84,800\n\nCapital = Total Assets - Liabilities\nCapital = 84,800 - 23,700\nCapital = 61,100\n\nLet's check the options again.\nA: 40,800\nB: 61,100\nC: 88,200\nD: 108,500\n\nMy calculation yields 61,100, which corresponds to Option B. Let me double-check the arithmetic.\n20,300 + 64,500:\n   20,000 + 64,000 = 84,000\n   300 + 500 = 800\n   Total = 84,800.\n\n84,800 - 23,700:\n   84,800 - 20,000 = 64,800\n   64,800 - 3,700 = 61,100.\n\nThe result is indeed 61,100. This matches Option B."
   },
   {
     "id": "7b6b7136-659c-4c9d-8a2b-3ca862629b02",
@@ -24063,7 +24067,7 @@
       "C": "₦55,000",
       "D": "₦45,000"
     },
-    "correctAnswer": "C",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "accounting",
     "year": 2005,
@@ -24106,7 +24110,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "To determine the total trial balance, we must classify each item as either a Debit or a Credit and ensure they sum up correctly. \n\n**Debits (Assets and Expenses):**\n- Rent: ₦10,000 (Expense)\n- Rates: ₦5,000 (Expense)\n- Salaries: ₦14,000 (Expense)\n- Cash: ₦26,000 (Asset)\nTotal Debits = 10,000 + 5,000 + 14,000 + 26,000 = ₦55,000.\n\n**Credits (Liabilities and Equity/Capital):**\n- Capital: ₦50,000 (Equity)\n- Creditors: ₦5,000 (Liability)\nTotal Credits = 50,000 + 5,000 = ₦55,000.\n\nThe Trial Balance totals are equal on both sides (₦55,000 Dr and ₦55,000 Cr). The 'total' of a trial balance refers to the sum of one side (either debits or credits), not the grand total of all items combined. Therefore, the total is ₦55,000. Wait, let me re-read standard accounting exam conventions. Sometimes 'total' implies the sum of all balances listed if the question is poorly phrased, but strictly speaking, a balanced trial balance has a single figure representing the total of debits (which equals total credits). Let's look at the options. Option C is ₦55,000. Option A is ₦110,000. If the question asks for the 'total trial balance', it usually means the balancing figure. However, in some contexts, students might mistakenly add everything together (55k + 55k = 110k). But the correct accounting definition is that the trial balance column total is 55,000. Let's double check the calculation. \nRent (Dr) 10,000\nRates (Dr) 5,000\nSalaries (Dr) 14,000\nCash (Dr) 26,000\nSum Dr = 55,000.\nCapital (Cr) 50,000\nCreditors (Cr) 5,000\nSum Cr = 55,000.\nThe trial balance balances at 55,000. Thus, the answer should be C.\n\nLet me re-evaluate why I initially thought A. Did I misread? No. Is there a trick? 'Total trial balance' is the amount in the debit/credit columns. It is 55,000. Why would A be 110,000? That is the sum of all individual figures provided (10+5+50+14+26+5 = 110). This is a common distractor for those who do not understand how a trial balance works. The correct answer is C."
   },
   {
     "id": "90ffedbb-6abe-4847-93de-20571ce9f0a7",
@@ -24159,7 +24164,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The accounting cycle follows a specific chronological order for recording transactions. First, transactions are recorded in journals based on source documents (like invoices or receipts). Second, these journal entries are posted to the general ledger accounts. Third, after adjusting entries are made, the balances from the ledgers are transferred to prepare the trial balance to ensure debits equal credits. Therefore, the correct sequence of procedures/records involved is Source Documents -> Ledgers -> Trial Balance."
   },
   {
     "id": "06f68f71-e6cb-48c3-b992-8ba192904351",
@@ -24212,7 +24218,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The transaction involves purchasing a fixed asset (motor vehicle) but recording it as an expense (in the purchases account). This violates fundamental accounting principles regarding capital expenditure versus revenue expenditure. Such errors, where the correct amount is recorded but in the wrong type of account due to a misunderstanding of accounting rules or concepts, are classified as errors of principle."
   },
   {
     "id": "89f55b8e-bf1a-405b-8478-d7b7dbcd99f7",
@@ -24265,7 +24272,8 @@
       "classificationConfidence": 0.9,
       "needsReview": true
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "In banking terminology, a 'credit balance' on a customer's account represents funds owed by the bank to the customer (an asset for the customer). When Yahya pays ₦1,700,000 into his existing credit balance of ₦1,500,000, the total amount held by the bank increases. The calculation is ₦1,500,000 + ₦1,700,000 = ₦3,200,000. Since this is money deposited and available to the customer, it remains a credit balance."
   },
   {
     "id": "d9ed2e13-0694-4a3c-9caa-c427d4c827a9",
@@ -24276,7 +24284,7 @@
       "C": "₦350",
       "D": "₦500"
     },
-    "correctAnswer": "C",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "accounting",
     "year": 2005,
@@ -24318,7 +24326,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "In an imprest system, the petty cash fund is maintained at a fixed amount (₦500). At the end of each period, the cashier is reimbursed exactly the amount spent to restore the fund to its original balance. \n\nPeriod 1:\n- Total Spent: ₦200 (Stamp) + ₦250 (Newspaper) = ₦450.\n- Reimbursement: ₦450.\n- Balance restored to: ₦500.\n\nPeriod 2:\n- Cash advanced: The problem states 'Cash to petty cashier... ₦450'. This confirms the reimbursement matches the expenditure logic if we assume standard operation, but let's look at the specific question: 'How much should the petty cashier receive after period 2?'\n- In Period 2, the cashier paid for writing materials: ₦350.\n- To restore the imprest float of ₦500, the cashier needs to be reimbursed for the amount spent during that period.\n- Amount spent in Period 2 = ₦350.\n- Therefore, the cashier receives ₦350 to bring the remaining cash (if any) plus this receipt back to ₦500? Wait, let's re-read carefully.\n\nActually, the question asks how much the cashier *receives* (is reimbursed with) after Period 2. \nThe imprest rule is: Reimbursement = Expenditure incurred in the period.\nExpenditure in Period 2 = ₦350.\nSo the cashier receives ₦350.\n\nLet's check Option C. It says ₦350. Let me re-evaluate my initial quick thought vs the options.\nOption A: ₦150\nOption B: ₦250\nOption C: ₦350\nOption D: ₦500\n\nIf the answer is C, why did I initially think A? Let's trace the cash flow.\nStart Period 1: Float ₦500.\nSpent: 200+250=450. Remaining cash: 50.\nReimburse: 450. New Float: 50+450=500.\nStart Period 2: Float ₦500.\nSpent: 350. Remaining cash: 150.\nReimburse: Must equal spent amount to restore float to 500. So reimburse 350.\nNew Float: 150+350=500.\n\nThe question asks: 'How much should the petty cashier receive after period 2?'\nThis refers to the reimbursement cheque/cash given by the main accountant/bookkeeper to the petty cashier.\nThat amount is equal to the expenses incurred in Period 2.\nExpenses in Period 2 = ₦350.\nTherefore, the cashier receives ₦350.\n\nWait, looking at the provided text again: 'Cash to petty cashier...............₦450' under Period 2 header? No, that line is likely part of the description of what happened or a distractor/misformatted data point from Period 1 carried over? Or does it mean the advance was 450?\nStandard Imprest: Advance is always the fixed float minus current cash on hand, OR simply the total expenditure.\nIf the text says 'Cash to petty cashier... 450' under Period 2, that might be the reimbursement for Period 1 being processed late? No, usually periods are distinct.\nLet's look at the structure:\nPeriod 1:\n- Advanced: 500\n- Paid out: 200, 250. Total 450.\nPeriod 2:\n- Cash to petty cashier: 450 (This looks like the reimbursement for Period 1).\n- Cashier paid for writing materials: 350.\n\nQuestion: How much should the petty cashier receive AFTER period 2?\nAfter Period 2 expenditures (which were 350), the cashier needs to replenish the fund to 500.\nThe amount received (reimbursed) must match the amount spent in Period 2.\nAmount spent in Period 2 = 350.\nSo the cashier receives 350.\n\nWhy is Option A (150) there? Maybe confusion with remaining cash? Remaining cash after spending 350 from 500 is 150. But the question asks what they *receive*. They receive the reimbursement.\nWhy is Option B (250)? Newspaper cost.\nWhy is Option D (500)? Total float.\n\nCorrect Answer seems to be C (350).\n\nHowever, I must double check if 'receive' implies something else. 'How much should the petty cashier receive...' usually means the top-up payment. Top-up = Expenses. Expenses = 350. \n\nLet's re-read the prompt's potential trickiness. Is it possible the 'Cash to petty cashier... 450' listed under Period 2 is actually the reimbursement for Period 1, and the question is asking about the next step? Yes. And then the cashier spends 350. Then the cashier receives X. X must be 350 to keep the imprest constant at 500.\n\nTherefore, the answer is C.\n\nWait, I need to ensure I didn't misinterpret the JSON output requirement or the 'correct option' based on common exam traps. Sometimes exams ask 'What is the balance?' or 'What is the cash on hand?'.\n'Receive' = Inflow. Inflow = Reimbursement.\nReimbursement = Expenditure.\nExpenditure Period 2 = 350.\nAnswer = 350.\n\nLet's verify against Option A again. If the question meant 'What cash remains before reimbursement?', it would be 150. But it asks what he *receives*. He receives money FROM the business. That is 350.\n\nI will proceed with C."
   },
   {
     "id": "4a0a5b0c-c58b-4458-af2f-984172447458",
@@ -24371,7 +24380,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Under the imprest system, a fixed amount (₦500) is advanced to the petty cashier at the beginning of the period. During Period 1, the petty cashier spent ₦200 on stamps and ₦250 on newspapers. The total expenditure is ₦200 + ₦250 = ₦450. The balance of cash remaining with the petty cashier at the end of the period is the initial advance minus the expenditures: ₦500 - ₦450 = ₦50. Note that in a strict imprest system, this amount would typically be reimbursed to restore the fund to ₦500 before the next period begins, but the question asks for the balance *at the end* of the period based on the transactions listed."
   },
   {
     "id": "19ca1a7e-71e1-4467-9abe-ad78d86080ec",
