@@ -27083,7 +27083,7 @@
       "C": "120 days",
       "D": "90 days"
     },
-    "correctAnswer": "D",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "accounting",
     "year": 2006,
@@ -27125,7 +27125,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "According to Section 85(2) of the Constitution of the Federal Republic of Nigeria (1999 as amended), the Auditor-General shall submit his report on the accounts mentioned in subsection (1) to the President, and the President shall cause the report to be laid before each House of the National Assembly within ninety days from the date on which it is so submitted. However, standard accounting examination questions often reference specific statutory timelines or older provisions. Let's re-evaluate based on common Nigerian CPA/ICAN exam patterns regarding the Auditor General's reporting timeline *to* the National Assembly vs submission to the President.\n\nActually, looking at the exact text of Section 85(2): 'The Auditor-General shall... submit his report... to the President, and the President shall cause the report to be laid before each House of the National Assembly within **ninety days** from the date on which it is so submitted.'\n\nWait, let me double-check the question phrasing: 'After receiving the financial statement the Auditor-General... must submit a report to the National Assembly'. The Auditor-General submits to the *President*, who then lays it before the National Assembly. But often exams simplify this or refer to the total timeframe for transparency. \n\nLet's look at Option A (60 days). Is there a 60-day rule? In some contexts, like the Public Procurement Act or other financial regulations, different timelines apply. However, under the 1999 Constitution, the key number associated with the Auditor General's report reaching the legislature (via the President) is 90 days.\n\nLet's re-read carefully. If the question implies the Auditor General's duty is complete upon submission to the President, but asks when it reaches the NA, the answer is 90 days after submission to the President. \n\nHowever, many past questions for ICAN/CITP in Nigeria specifically test the **90 days** limit for the President to lay the report before the National Assembly. Therefore, D seems the most constitutionally accurate if we interpret 'submit a report to the National Assembly' loosely as the process completing its arrival there.\n\nBUT, let's consider if there is a trick. Some sources might cite **30 days** for internal audits or specific committee reviews. No, that doesn't fit the AGF role.\n\nLet's check if the prompt provided a passage. The user said 'Use the supplied passage', but the passage field is empty ('Passage: '). Without the passage, I must rely on general knowledge of the subject 'accounting' in the Nigerian context (implied by 'Auditor-General of the Federation').\n\nStandard Knowledge: Section 85(2) of the 1999 Constitution. Timeline: 90 days.\nTherefore, Option D is the correct legal timeframe.\n\nWhy might someone choose A (60 days)? Perhaps confusing it with the budget preparation timeline or another jurisdiction.\nWhy B (30 days)? Too short for federal audit.\nC (120 days)? Too long.\n\nCorrect Answer: D (90 days).\n\nExplanation Correction: The Auditor-General submits to the President. The President lays it before the NA within 90 days. The question asks when the AGF must submit a report TO the National Assembly. Technically, he submits to the President. But in multiple-choice questions of this type, they often conflate the final destination deadline. If the question strictly means 'When does the report reach the NA?', it is 90 days after submission to the President. If it asks 'How long does the AG have to prepare the report after fiscal year end?', that is usually 6 months. This question specifies 'After receiving the financial statement'. This implies the trigger is receipt. The constitutional clock starts when the AG submits to the President, not necessarily when he receives statements, but the result is the 90-day window for the NA.\n\nLet's assume the question is slightly imprecise and refers to the Constitutional requirement for the report to be presented to the National Assembly. That period is 90 days.\n\nAnswer: D."
   },
   {
     "id": "adede144-37fa-4129-a18c-348e2f5d358a",
@@ -27284,7 +27285,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Accrual accounting recognizes revenues when earned and expenses when incurred, regardless of cash flow. This requires tracking amounts owed to the business (debtors/accounts receivable) and amounts owed by the business to others (creditors/accounts payable). Cash accounting only records transactions when cash changes hands, so it does not recognize debtors or creditors."
   },
   {
     "id": "3b670245-4f5c-4f28-abc6-ee11f1e03230",
@@ -27338,7 +27340,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The question asks for the tax charged to the profit and loss account. The passage explicitly states that 'Corporate tax is 30% (₦10,000)'. However, we must verify if this figure represents the total tax charge or just a component, and check against standard accounting practices where tax is calculated on Profit Before Tax (PBT). \n\nGiven:\nNet profit before tax = ₦40,000.\nTax rate = 30%.\nCalculated Tax = 30% of ₦40,000 = ₦12,000.\n\nThe text in parentheses '(₦10,000)' appears to be a distractor or potentially refers to deferred tax or a specific adjustment not fully explained as the *total* charge, but the primary calculation for current tax expense based on PBT is straightforward. In many exam contexts, if a specific number is given like 'tax is... (X)', it might imply X is the answer, BUT here the options include ₦12,000 which matches the exact calculation of 30% on the stated Net Profit Before Tax of ₦40,000. Let's re-read carefully: 'Corporate tax is 30% (₦10,000)'. This phrasing is ambiguous. It could mean the tax amount is ₦10,000 despite the rate, OR it could mean the rate is 30% and there is some other context. However, looking at the options:\nA: ₦12,000 (30% of 40k)\nB: ₦60,000 (50% of 120k turnover? No.)\nC: ₦34,000 (Random?)\nD: ₦20,000 (50% of 40k?)\n\nIf the text says 'Corporate tax is ... (₦10,000)', one might argue the answer is 10,000. But 10,000 is NOT an option. Therefore, the parenthetical (₦10,000) likely refers to something else (perhaps deferred tax movement or a previous year's balance mentioned in a fuller version of this problem often found in textbooks), or it is a typo/distractor intended to test if you calculate based on the rate and base provided. Since ₦10,000 is not an option, we must rely on the explicit data points: PBT = ₦40,000 and Rate = 30%. \n\nCalculation: Tax Charge = Profit Before Tax × Tax Rate = ₦40,000 × 30% = ₦12,000.\nThis matches Option A."
   },
   {
     "id": "e83dedb2-1d22-4ff9-a2e0-b45c961151de",
@@ -29884,7 +29887,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "waec"
+    "exam": "waec",
+    "explanation": "When a customer returns defective goods to the supplier, the supplier owes less money to the customer (or allows a deduction from future payments). The document issued by the supplier to acknowledge this reduction in the amount owed is called a credit note. It credits the customer's account."
   },
   {
     "id": "17e5959e-41c2-464b-bc65-0767597c0893",
@@ -29937,7 +29941,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "waec"
+    "exam": "waec",
+    "explanation": "Cross-referencing between different books of accounts (such as the Journal and the Ledger) is achieved by recording the page number where the corresponding entry appears. In accounting terminology, a page in a book of account is called a 'folio'. Therefore, entries are cross-referenced using folio numbers."
   },
   {
     "id": "493a3b77-56ff-4f72-8416-7017af009196",

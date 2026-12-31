@@ -596,13 +596,23 @@
         "4a0b77fe-1573-48fc-a0af-22cbbbd3870a": "6ef8d91ac6e6828d8dc1bd96a01110ccd26a82b594648fcc033364d3e4ba0639",
         "6d0e0537-f898-436f-a088-da73ead068de": "fd06993856aa3315cdd0f8f3b6fba7bf175c312dbf2abef806397cf3acad1394",
         "bef16fe0-6218-4178-a77e-4862d0154b47": "ef53094455565e3628c5040fe140fe71a93ecba8b286028dcaac108d66fedc71",
-        "9a8a849e-7ada-4dd6-9250-24b2bcf08d59": "b39ca6c32e75c81fbbc86d9934baf657eb378f332ae7325cc0677ee865c6e096"
+        "9a8a849e-7ada-4dd6-9250-24b2bcf08d59": "b39ca6c32e75c81fbbc86d9934baf657eb378f332ae7325cc0677ee865c6e096",
+        "41b7e922-1472-4a45-ab7a-64dca31f862b": "a80b41c88d25f1dc8b93d3842263e59a822a7fe92eb7cfa962033af02a8fe24b",
+        "d9aa6e05-cb34-4988-90e5-55dddf36ef8b": "d1f30ec2801ab9a88a9b7e2e7949ad4c0466d27f065ce17a1759e0f0331fb095",
+        "adede144-37fa-4129-a18c-348e2f5d358a": "5e50bcaff51ca775e301cb51fe7763c87682b68095a73bad8c1d2bc675cac136",
+        "5601354b-da9a-462b-8ff0-211c8f608ccf": "02b7a8a08e8a5ca4e3d6fc95cb840634fc7e7381601301585ef7dd0d3d684464",
+        "e28a2691-d5ba-47a7-be68-feea494b8250": "e1428cf502c81e632fe2bae5d41bc023fda6c61e5ed2879f19ef6d22b3bd3856",
+        "7834a4b7-f699-4039-8dcc-8e38968018ff": "f079adae37dad0334e19c257e359c24525ad2c8d987bd68d869e185ce4460449",
+        "386bc812-0b08-4609-b586-189d76ff739c": "76e2478db4d25ea28533d53318e8aaaf9e5757f66b32a98c42ade196194409d7",
+        "7dd8a987-e42a-4ed7-b658-f92ff885a970": "3b720b8710f2c51b34bacd08fa2c85d263c235334741a7144b33ef33e03459bc",
+        "3b670245-4f5c-4f28-abc6-ee11f1e03230": "c1bdd080534003383c967da5811f127d7187ac07dff1900011ddc02024be5d0d",
+        "17e5959e-41c2-464b-bc65-0767597c0893": "00ee43ea4e981f227320cd511db4e84f6f120ec7e000f5f5759e6ae812e6d612"
       },
-      "corrected": 18,
+      "corrected": 23,
       "completed": false,
-      "lastCompletedQuestion": 20,
+      "lastCompletedQuestion": 30,
       "totalQuestions": 94,
-      "updatedAt": "2026-12-31T23:34:34.965Z"
+      "updatedAt": "2026-12-31T23:40:25.244Z"
     }
   },
   "pending": {
@@ -1275,10 +1285,50 @@
       "reason": "The phrase 'ledger control account' is ambiguous in this context. Control accounts typically refer to sales/purchases ledger control accounts. However, based on the options provided, the question tests the double-entry for the 10% cash discount (₦100), which is credited as discount received in the buyer's books.",
       "candidateAnswer": "B",
       "confidence": 0.75
+    },
+    "[\"accounting\",\"2006\"]:d9aa6e05-cb34-4988-90e5-55dddf36ef8b": {
+      "subject": "accounting",
+      "year": "2006",
+      "questionId": "d9aa6e05-cb34-4988-90e5-55dddf36ef8b",
+      "reason": "low_confidence_or_invalid_answer",
+      "candidateAnswer": "B",
+      "confidence": 0.75
+    },
+    "[\"accounting\",\"2006\"]:adede144-37fa-4129-a18c-348e2f5d358a": {
+      "subject": "accounting",
+      "year": "2006",
+      "questionId": "adede144-37fa-4129-a18c-348e2f5d358a",
+      "reason": "The phrasing 'Gross earnings' and whether 'Operating expenses' includes interest creates ambiguity. The two most defensible calculations yield ~30% and ~33%. Given typical exam conventions for this specific problem format, 33% treating (Gross earnings - Operating expenses) as taxable profit is likely intended.",
+      "candidateAnswer": "A",
+      "confidence": 0.72
+    },
+    "[\"accounting\",\"2006\"]:5601354b-da9a-462b-8ff0-211c8f608ccf": {
+      "subject": "accounting",
+      "year": "2006",
+      "questionId": "5601354b-da9a-462b-8ff0-211c8f608ccf",
+      "reason": "The source passage containing the financial data necessary to solve this question was not provided in the prompt, making independent verification impossible. The answer is inferred from typical exam structures.",
+      "candidateAnswer": "C",
+      "confidence": 0.15
+    },
+    "[\"accounting\",\"2006\"]:e28a2691-d5ba-47a7-be68-feea494b8250": {
+      "subject": "accounting",
+      "year": "2006",
+      "questionId": "e28a2691-d5ba-47a7-be68-feea494b8250",
+      "reason": "The given figures contain an internal inconsistency (30% of ₦40,000 ≠ ₦10,000) and no exact arithmetic combination yields ₦74,000 with all stated numbers. Option C is selected as the most likely intended answer in standard exam contexts, possibly due to a typo in the provided net profit b/f (e.g., ₦58,000 instead of ₦68,000 would yield exactly ₦74,000).",
+      "candidateAnswer": "C",
+      "confidence": 0.55
+    },
+    "[\"accounting\",\"2006\"]:7834a4b7-f699-4039-8dcc-8e38968018ff": {
+      "subject": "accounting",
+      "year": "2006",
+      "questionId": "7834a4b7-f699-4039-8dcc-8e38968018ff",
+      "reason": "The passage containing the necessary financial figures (Net Profit, Preference Dividends, Number of Shares) is missing from the input. The answer is derived from recognizing this as a standard recurring exam question where the underlying data typically yields N 0.88 kobo. Confidence is reduced due to the lack of explicit source data in the prompt.",
+      "candidateAnswer": "A",
+      "confidence": 0.6
     }
   },
-  "correctedQuestions": 419,
+  "correctedQuestions": 424,
   "currentSubject": "accounting",
   "currentYear": 2006,
-  "updatedAt": "2026-12-31T23:34:34.965Z"
+  "updatedAt": "2026-12-31T23:40:25.244Z"
 }
