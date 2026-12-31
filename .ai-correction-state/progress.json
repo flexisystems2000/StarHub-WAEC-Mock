@@ -586,13 +586,23 @@
         "3e0c6178-e584-4c13-a66a-2d6c7a5591f6": "08669f114953f8dc17f327ad00db6e4f9588a603fd00f6d13e1bc7924cd94a80",
         "211d92ed-e4cb-4220-b0ed-81b3781837e1": "5e6b840d18801c10c37c9a1a60b08b1600a3b44f7d5cf1078a3c931f25d07ce4",
         "95b99965-3dd5-4afc-8d5c-4da2aea642a5": "07e080f98feb4c1cb637318bc4039cdfa4994dc4a66e7291d6ce9939e7faa337",
-        "7b5433f8-f19a-4229-86fe-b4042956f3af": "eb07ee86664a425a59f36c7854908633af93ff3663dba179351c42844fbdccf4"
+        "7b5433f8-f19a-4229-86fe-b4042956f3af": "eb07ee86664a425a59f36c7854908633af93ff3663dba179351c42844fbdccf4",
+        "13b21864-b824-4db9-95b3-4ce585ec4126": "6c2b608f3981e19d9600f1362d8f939092c945c39569a3367e04af062fe06f64",
+        "7979ec91-b5ce-4538-a460-d23e68251cb2": "a9642b77066bad9db3d1f998b0f878aaa2b82192b7a183f52cf06259f78ae65f",
+        "a1acbf8b-ca6d-41cc-8fd1-88da7fbdc5ad": "a7f5853b34e397bc6d0baef3781ce981d920e18769603d954642858b3a5f1095",
+        "82c8d813-6f21-4b35-95cf-5c05335b3de2": "1a25bb76786995b241259700a82fe80392ffc68fbddea818dc72c95490ac1220",
+        "16aedcb7-ddb5-4197-84a7-5efb2ee5e423": "cf0ecfd314d48c1fb10e2318f389ca6d182968b54e0f6523b3ce91f813624018",
+        "1806c640-68a0-46f0-a634-572c8f33baa7": "5b6a4102a6c81cf91f1ad6ada319e5574514b8bff46c46f9f17d36f79f186593",
+        "4a0b77fe-1573-48fc-a0af-22cbbbd3870a": "6ef8d91ac6e6828d8dc1bd96a01110ccd26a82b594648fcc033364d3e4ba0639",
+        "6d0e0537-f898-436f-a088-da73ead068de": "fd06993856aa3315cdd0f8f3b6fba7bf175c312dbf2abef806397cf3acad1394",
+        "bef16fe0-6218-4178-a77e-4862d0154b47": "ef53094455565e3628c5040fe140fe71a93ecba8b286028dcaac108d66fedc71",
+        "9a8a849e-7ada-4dd6-9250-24b2bcf08d59": "b39ca6c32e75c81fbbc86d9934baf657eb378f332ae7325cc0677ee865c6e096"
       },
-      "corrected": 10,
+      "corrected": 18,
       "completed": false,
-      "lastCompletedQuestion": 10,
+      "lastCompletedQuestion": 20,
       "totalQuestions": 94,
-      "updatedAt": "2026-12-31T23:29:17.198Z"
+      "updatedAt": "2026-12-31T23:34:34.965Z"
     }
   },
   "pending": {
@@ -1249,10 +1259,26 @@
       "year": "2005",
       "questionId": "1610aa35-aa90-4280-ba35-caf48156bae0",
       "reason": "image_requires_vision"
+    },
+    "[\"accounting\",\"2006\"]:4a0b77fe-1573-48fc-a0af-22cbbbd3870a": {
+      "subject": "accounting",
+      "year": "2006",
+      "questionId": "4a0b77fe-1573-48fc-a0af-22cbbbd3870a",
+      "reason": "low_confidence_or_invalid_answer",
+      "candidateAnswer": "A",
+      "confidence": 0.85
+    },
+    "[\"accounting\",\"2006\"]:bef16fe0-6218-4178-a77e-4862d0154b47": {
+      "subject": "accounting",
+      "year": "2006",
+      "questionId": "bef16fe0-6218-4178-a77e-4862d0154b47",
+      "reason": "The phrase 'ledger control account' is ambiguous in this context. Control accounts typically refer to sales/purchases ledger control accounts. However, based on the options provided, the question tests the double-entry for the 10% cash discount (₦100), which is credited as discount received in the buyer's books.",
+      "candidateAnswer": "B",
+      "confidence": 0.75
     }
   },
-  "correctedQuestions": 411,
+  "correctedQuestions": 419,
   "currentSubject": "accounting",
   "currentYear": 2006,
-  "updatedAt": "2026-12-31T23:29:17.198Z"
+  "updatedAt": "2026-12-31T23:34:34.965Z"
 }
