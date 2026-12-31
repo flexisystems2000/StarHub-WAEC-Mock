@@ -18562,7 +18562,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Total purchase consideration = ₦3,600,000. Cash portion = 30% × ₦3,600,000 = ₦1,080,000. The remainder paid by shares = ₦3,600,000 − ₦1,080,000 = ₦2,520,000. Each share has a nominal value of 50 kobo (₦0.50). Number of shares issued = ₦2,520,000 ÷ ₦0.50 = 5,040,000 shares. Option D matches this result (the ₦ symbol in the options is used in place of a quantity label)."
   },
   {
     "id": "4b2b1f10-69a4-4dc6-b295-2af62bf14c5d",
@@ -18615,7 +18616,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The consolidated revenue fund balance is calculated as: ₦650,000 opening balance + ₦240,000 issues from the contingency fund − ₦210,000 transferred to the contingency fund = ₦680,000. Therefore, the correct answer is B."
   },
   {
     "id": "ed58cd43-7a02-4f0a-aa77-918253d7c6ac",
@@ -18669,7 +18671,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Goods received from head office were ₦13,400, less returns to head office of ₦118, giving cost of goods purchased of ₦13,282. Cost of goods sold was ₦13,282 + opening stock ₦1,875 − closing stock ₦1,975 = ₦13,182. Therefore, gross profit was sales of ₦16,625 − ₦13,182 = ₦3,443. Deducting rates and insurance ₦188, wages ₦913, rents ₦325, and sundry expenses ₦200 gives total expenses of ₦1,626. Profit realized is ₦3,443 − ₦1,626 = ₦1,817."
   },
   {
     "id": "c8f81272-970a-45bc-9ca5-2044b030d292",
@@ -18723,7 +18726,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Total expenses for the branch include all operating expense items listed. These are: Rates and insurance paid (₦188) + Wages paid (₦913) + Rents paid (₦325) + Sundry expenses (₦200) = ₦1,626. Goods from head office, returns to head office, cash remitted to head office, and stock figures are not classified as expenses in this context."
   },
   {
     "id": "fcb89554-57db-455c-b896-5ce65c6b279f",
@@ -18734,7 +18738,7 @@
       "C": "cash and ordinary share capital accounts",
       "D": "nominal value and ordinary share capital accounts"
     },
-    "correctAnswer": "C",
+    "correctAnswer": "B",
     "examType": "jamb",
     "subject": "accounting",
     "year": 2003,
@@ -18775,7 +18779,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "When ordinary share capital is issued, the company receives funds which are deposited into its bank account, and it must record the corresponding increase in equity. Therefore, the necessary accounts to be opened are the bank account (debited) and the ordinary share capital account (credited). Option C uses 'cash' instead of 'bank'; share capital proceeds are typically deposited directly into a bank account rather than held as physical cash. Options A and D include irrelevant or incorrect accounts."
   },
   {
     "id": "0710fb69-48e8-4d08-8fcb-8669876ec414",
@@ -18828,7 +18833,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "In branch accounting, when goods are sent to a branch at invoice price, the branch stock account is debited with the invoiced amount, and the goods sent to branch account is credited. This records the transfer of inventory to the branch at the invoiced value."
   },
   {
     "id": "d7830def-0dd4-4d06-9aeb-1e0b3f629f52",
@@ -18945,7 +18951,7 @@
       "C": "profit and loss account",
       "D": "income and expenditure account"
     },
-    "correctAnswer": "A",
+    "correctAnswer": "C",
     "examType": "jamb",
     "subject": "accounting",
     "year": 2003,
@@ -18986,7 +18992,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "In branch accounting, the branch adjustment account is used to determine the gross profit of the branch. Once calculated, this gross profit is transferred to the branch profit and loss account, where it is combined with other revenues and expenses to ascertain the net profit or loss of the branch."
   },
   {
     "id": "95ca65f4-2242-456a-b27a-8ed3dd73f06a",
@@ -19039,7 +19046,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The Ordinary Share Capital account records the nominal (par) value of shares issued. The premium amount is recorded separately in a Share Premium account, and calls not yet due are not recognized as capital until received or called. \n\n1. Total shares issued: 20,000.\n2. Nominal value per share: ₦1.50.\n3. However, we must look at what has been 'called up' versus what is simply subscribed. In standard accounting for partly paid shares:\n   - On application: ₦0.40\n   - On allotment: ₦0.20\n   - First call: ₦0.70 (which includes ₦0.50 premium). This means the nominal portion of the first call is ₦0.70 - ₦0.50 = ₦0.20.\n   \nLet's re-evaluate based on the specific question: \"balance of the ordinary share capital account\".\nThe Ordinary Share Capital account typically holds the total nominal value of all shares *issued* if they are fully allotted, but often in these exam contexts involving calls, it refers to the amount *called up*. Let's look at the options relative to the number of shares.\n\nWait, the prompt says \"1500 ordinary shares were fully subscribed for...\". But then asks about the company issuing 20,000 shares. Usually, the Share Capital account reflects the total nominal value of shares *allotted*. If only 1,500 were subscribed/allotted initially? Or does \"issued 20,000\" mean all were allotted?\n\nLet's read carefully: \"Mamza Nigeria Limited issued 20 000 ordinary shares... 1500 ordinary shares were fully subscribed for and their monies received as below\". This phrasing is ambiguous. Does it mean only 1,500 were taken up by shareholders? Or that 1,500 represents a sample calculation?\n\nIf only 1,500 shares were actually allotted/subscribed:\nNominal Value per share = ₦1.50.\nTotal Nominal Value of 1,500 shares = 1,500 * 1.50 = ₦2,250.\nThis is not an option.\n\nLet's look at the amounts received per share regarding the **Capital** component (excluding premium):\n- Application: ₦0.40 (All capital)\n- Allotment: ₦0.20 (All capital)\n- First Call: ₦0.70 total, including ₦0.50 premium. So, Capital part = ₦0.20.\n\nTotal Capital Called Up per share so far = 0.40 + 0.20 + 0.20 = ₦0.80.\nRemaining Uncalled Capital per share = 1.50 - 0.80 = ₦0.70.\n\nIf the question implies the balance of the **Share Capital Account** usually shows the total nominal value of shares issued/allotted, regardless of whether called up or not (with uncalled shown as a debit balance or note), OR it shows the amount *called up*.\n\nLet's test Option C: ₦1,200.\nIf there are 1,500 shares:\n1,500 shares * ₦0.80 (capital called up) = ₦1,200.\nThis matches perfectly.\n\nLet's test Option D: ₦1,950.\n1,500 shares * ₦1.30 (total cash received incl premium?)\nCash received = 0.40 + 0.20 + 0.70 = 1.30.\n1,500 * 1.30 = 1,950. This would be the Cash/Bank debit, or potentially Share Capital + Share Premium combined if incorrectly posted, but Share Capital specifically excludes premium.\n\nLet's test Option B: ₦1,050.\nMaybe just Application + Allotment + Part of Call?\nNo obvious combination.\n\nLet's test Option A: ₦300.\n1,500 * 0.20? No.\n\nTherefore, the logic relies on:\n1. Only 1,500 shares are relevant to the calculation provided in the text block describing the subscription/receipts.\n2. The Ordinary Share Capital account tracks the **nominal value** portion of the money received/called up.\n3. Premium goes to Share Premium account.\n4. Capital components: Application (₦0.40) + Allotment (₦0.20) + First Call Capital Portion (₦0.70 - ₦0.50 premium = ₦0.20).\n5. Total Capital per share = ₦0.80.\n6. Total Balance = 1,500 shares * ₦0.80/share = ₦1,200."
   },
   {
     "id": "105b8f42-ba34-4c75-b9dd-fa632e43aeac",

@@ -400,13 +400,23 @@
         "5528d6cf-3343-4fe7-bbd7-bc468d11f3f3": "0399a50855e6da294a73f73a8aaa190e96ab868deed2ac70119708ea417297af",
         "9aa6bc22-73e1-45ae-b2d7-b6b3449b7797": "8d5d90d8bbe6c5cc242f17ec0d318685aa51580ee6789156bcee97319edd2cd7",
         "5354b0ab-eb64-45b3-9bef-c7f96c407efb": "c90cabc4ee8f46bb4c733714b4cfdd332fa8d0fcc8214d4c151106545261ec33",
-        "a46f253d-de38-4a6c-a6f2-12f6bb039668": "ed4000293fe7869c04da17c01f0e0f45f37a875a8401103825c12e79772f4069"
+        "a46f253d-de38-4a6c-a6f2-12f6bb039668": "ed4000293fe7869c04da17c01f0e0f45f37a875a8401103825c12e79772f4069",
+        "033d4631-6914-4978-aaae-aa3a959661eb": "b4d32a5c557cef31264d62ff287ac0c688e6679019743a677382edb6e27fe58d",
+        "4b2b1f10-69a4-4dc6-b295-2af62bf14c5d": "2b4dce843da3205e1964ff71acf15f4c3a8dc0bcec01e1cadba3e331f17ec6ee",
+        "ed58cd43-7a02-4f0a-aa77-918253d7c6ac": "6ef8d373c66df296dec78ad65c093aae9e093cc52c92dd6aad64059448f942c3",
+        "c8f81272-970a-45bc-9ca5-2044b030d292": "ef658da0e696d1ecfc3e23a0a36c78c27ff2ab8179d0e7d8bb72d970197afa0e",
+        "fcb89554-57db-455c-b896-5ce65c6b279f": "29ab45e2fa2382ba444bf7bd321ec848389bedb209dbdfff7dac1cbc8f4bf567",
+        "0710fb69-48e8-4d08-8fcb-8669876ec414": "cec4e5abf7de04423127501e0e9d8b6bdab89ea4b072d41910fd8de2f7ec3636",
+        "d7830def-0dd4-4d06-9aeb-1e0b3f629f52": "4fabe21c61e002d434fc3c933b86983fbeb527fd7b69e82109fc54900adc03d0",
+        "1fbc70bb-b3d0-4f87-b7ad-f40ddc110a55": "35683c886fc57ec959b7ef9cdae65f8cb9cce8514a7845dc0cc2086af207a67a",
+        "aa23ceeb-6d3d-4b34-bd8b-b4faf118d1ad": "4dd0332ac8e433de42ef59ea411ecfa0a4d37c4e525005d69b8bed1f236cb108",
+        "95ca65f4-2242-456a-b27a-8ed3dd73f06a": "8ba8eed505fb32281133e328f55ea93eb63bb00fc8d33dd0941f834ce377d110"
       },
-      "corrected": 31,
-      "completed": false,
-      "lastCompletedQuestion": 40,
+      "corrected": 39,
+      "completed": true,
+      "lastCompletedQuestion": 50,
       "totalQuestions": 50,
-      "updatedAt": "2026-12-30T19:52:24.900Z"
+      "updatedAt": "2026-12-31T06:33:50.484Z"
     }
   },
   "pending": {
@@ -839,10 +849,22 @@
       "reason": "The classification of 'Salary' as a factory overhead item is necessary to arrive at one of the provided options. Wages are treated as direct labor, while salary (likely indirect factory labor) is grouped with other factory overheads.",
       "candidateAnswer": "A",
       "confidence": 0.92
+    },
+    "[\"accounting\",\"2003\"]:d7830def-0dd4-4d06-9aeb-1e0b3f629f52": {
+      "subject": "accounting",
+      "year": "2003",
+      "questionId": "d7830def-0dd4-4d06-9aeb-1e0b3f629f52",
+      "reason": "image_requires_vision"
+    },
+    "[\"accounting\",\"2003\"]:1fbc70bb-b3d0-4f87-b7ad-f40ddc110a55": {
+      "subject": "accounting",
+      "year": "2003",
+      "questionId": "1fbc70bb-b3d0-4f87-b7ad-f40ddc110a55",
+      "reason": "image_requires_vision"
     }
   },
-  "correctedQuestions": 284,
+  "correctedQuestions": 292,
   "currentSubject": "accounting",
   "currentYear": 2003,
-  "updatedAt": "2026-12-30T19:52:24.900Z"
+  "updatedAt": "2026-12-31T06:33:50.484Z"
 }
