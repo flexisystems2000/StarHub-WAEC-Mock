@@ -19100,7 +19100,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The principle of objectivity requires that accounting records and reports be based on verifiable evidence rather than personal opinions, biases, or arbitrary judgments. This ensures that financial information is reliable and free from manipulation by accountants."
   },
   {
     "id": "63bfd3d3-0762-467f-b922-ec5580413e8f",
@@ -19154,7 +19155,8 @@
       "classificationConfidence": 0.8,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Equipment is classified as a non-current asset. When equipment is lost in a fire, the business suffers a loss (expense). In accounting terms, a loss reduces Owner's Equity (Capital) through the income statement mechanism (Loss -> Reduced Net Income -> Reduced Retained Earnings/Capital). Simultaneously, the asset account 'Equipment' is removed from the balance sheet, resulting in a decrease in total Assets. Therefore, both assets and capital decrease."
   },
   {
     "id": "13e36a4c-75e5-43d7-9176-e5f555c46a23",
@@ -19207,7 +19209,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "In accounting, source documents (also known as supporting documents or vouchers) are the original records that provide evidence of transactions. They serve as the primary basis for recording entries in the books of account. Specifically, invoices, receipts, and purchase orders verify the cost incurred to acquire an asset. Therefore, they are used for verifying the actual cost of an asset. While they also support amounts due to/from creditors/debtors, the fundamental verification provided by a source document like an invoice is the transaction value/cost."
   },
   {
     "id": "d9ca0854-4dce-4257-bfb2-5c59c9a21d38",
@@ -19260,7 +19263,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The fundamental accounting equation is Assets = Liabilities + Equity. Accounts Payable represents money owed by a business to its suppliers or creditors for goods and services received but not yet paid for. Since this is an obligation that will result in the outflow of economic resources (cash) in the future, it is classified as a liability."
   },
   {
     "id": "9b7cbb78-aaa0-4d29-a6c7-3494873134e9",
@@ -19420,7 +19424,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "In accounting, a suspense account is used temporarily when the correct classification of an entry is unknown. A debit balance in any account represents an asset or an expense. When a suspense account carries a debit balance at the time financial statements are prepared, it is presented on the balance sheet as a current asset until the discrepancy is resolved and the amount is properly classified."
   },
   {
     "id": "ec26ddc3-6064-408e-a16e-d6d6895f6ed3",
@@ -19474,7 +19479,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The person whose name appears on a cheque as the intended recipient of the funds is called the payee. The payee is the party who receives the payment. The drawer is the person who writes and signs the cheque, and the drawee is the bank instructed to pay the amount. 'Payer' is a general term for one who pays but is not the specific term used for the named recipient on a cheque."
   },
   {
     "id": "7987a6ba-c606-4266-9a7f-524fa3c0d5ec",
@@ -19528,7 +19534,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "In accounting, the imprest petty cash account is maintained as a subsidiary to the main cash book. The chief cashier periodically reimburses the petty cashier from the main cash book to restore the imprest amount. Therefore, the petty cash book acts as a subsidiary book of original entry that feeds into and relieves the main cash book of numerous small transactions."
   },
   {
     "id": "5d0c4d25-7b3f-46bd-835e-d155bf1b0c18",
@@ -19581,7 +19588,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Opening capital is the total assets introduced at the start: Shop (₦54,000) + Stock (₦7,600) = ₦61,600. Using the accounting equation for closing capital: Closing Capital = Opening Capital + Profit - Drawings. Therefore, Drawings = Opening Capital + Profit - Closing Capital = ₦61,600 + ₦22,100 - ₦73,800 = ₦9,900."
   },
   {
     "id": "8dcfcc6c-7d73-414e-b1f6-bc0f043deff0",
