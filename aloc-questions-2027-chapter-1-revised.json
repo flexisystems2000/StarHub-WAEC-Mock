@@ -21042,7 +21042,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "To determine the balance of the Profit and Loss Account (which represents the net profit available for appropriation), we first calculate the Net Profit by subtracting expenses from Gross Profit. Then, we verify if any adjustments are needed before distribution. \n\n1. Calculate Net Profit:\n   Gross Profit = ₦6,500\n   Less: Miscellaneous Expenses = ₦2,500\n   Net Profit = ₦6,500 - ₦2,500 = ₦4,000.\n\nThe question asks for the 'balance of profit and loss account'. In partnership accounting contexts, this usually refers to the final distributable profit after all operating expenses but *before* partner appropriations (interest, salaries, etc.), unless specified as 'undistributed profit' or similar. However, looking at the options, let's analyze the flow.\n\nIf the question implies the amount remaining *after* interest and salaries are deducted from the Net Profit to find the residual profit for sharing in ratio 3:2:\nTotal Interest on Capital:\nJumoke: 3% of ₦25,000 = ₦750\nKunle: 3% of ₦15,000 = ₦450\nTotal Interest = ₦1,200\n\nTotal Salaries:\nJumoke: ₦1,500\nKunle: ₦1,000\nTotal Salaries = ₦2,500\n\nTotal Appropriations (Interest + Salaries) = ₦1,200 + ₦2,500 = ₦3,700.\n\nResidual Profit (to be shared in 3:2):\nNet Profit (₦4,000) - Total Appropriations (₦3,700) = ₦300.\n\nLet's re-read carefully: \"The balance of profit and loss account will be?\"\nOften, 'Balance of P&L Account' in multiple-choice questions regarding partnerships can refer to the **residual profit** that is left to be distributed according to the profit-sharing ratio after fixed charges (interest and salary) have been accounted for. Alternatively, it could simply mean the Net Profit. Let's check the options.\nOption A is ₦4,000 (Net Profit).\nOption D is ₦300 (Residual Profit).\n\nIn many examination formats, if the question asks for the amount to be shared in the ratio 3:2, it would ask for the share. If it asks for the 'balance', it often refers to the figure resulting from the appropriation account process just before the final split, or sometimes the term is used loosely. However, strictly speaking, the Profit and Loss Account closes with the Net Profit (₦4,000). The Appropriation Account then deducts interest and salaries to arrive at the divisible profit.\n\nLet's look at standard terminology. The 'Profit and Loss Account' calculates Net Profit. The 'Appropriation Account' distributes it. Sometimes these are combined into one statement called 'Profit and Loss Appropriation Account'.\nIf the question means 'What is the profit available for distribution?', it is ₦4,000.\nIf the question means 'What is the remainder after paying interest and salaries?', it is ₦300.\n\nLet's evaluate the likelihood based on typical exam patterns. Questions providing specific ratios for capital interest and salaries usually want you to perform those calculations. If the answer were just Gross Profit minus Expenses (₦4,000), the details about capital, interest rates, and salaries would be irrelevant distractors. While possible, exams rarely provide such complex data solely as distractors when a calculation path exists using them. The presence of Option D (₦300) strongly suggests the question intends for us to calculate the **residual profit** (divisible profit) after appropriating interest and salaries. This residual amount is what gets split 3:2.\n\nTherefore, the calculated value derived from using all provided constraints is ₦300."
   },
   {
     "id": "22e59ef1-a96e-469e-a52a-810aaa9a95e4",
@@ -21095,7 +21096,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Gross profit is ₦6,500. Deduct miscellaneous expenses of ₦2,500, interest on capital of 3% (₦750 on Jumoke's ₦25,000 and ₦450 on Kunle's ₦15,000), and salaries of ₦1,500 and ₦1,000. The remaining profit is ₦6,500 − ₦2,500 − ₦1,200 − ₦2,500 = ₦300. Sharing profits in the ratio 3:2, Kunle receives 2/5 of ₦300, which is ₦120."
   },
   {
     "id": "0175a3a1-43fd-4ca2-9255-4bd9c630807f",
@@ -21148,7 +21150,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "When a new partner is admitted to an existing partnership, the book values of the firm's assets and liabilities often do not reflect their current market values. To ensure that the incoming partner contributes capital based on the true financial position of the business and that profit-sharing ratios are applied fairly to current economic realities, the assets and liabilities must be revalued (or re-appraised) before adjusting the partners' capital accounts. Capital itself is not 'revalued'; rather, it is adjusted as a result of the revaluation gains or losses on the underlying assets and liabilities."
   },
   {
     "id": "177e4077-a130-4062-8131-9ef83b45f212",
@@ -21201,7 +21204,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "When new partners are admitted and bring in cash for their share of goodwill (the 'premium'), the firm receives an asset (Cash). This inflow increases the total equity of the partnership. Since the existing partners earned this goodwill through their past efforts, the credit side of the entry goes to their Capital accounts (or a specific Goodwill Reserve account which is then distributed to them). Therefore, the journal entry is Debit Cash, Credit Old Partners' Capital."
   },
   {
     "id": "de46783b-d52d-48cf-b8da-be220af5fdad",
@@ -21254,7 +21258,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "In accounting, expenses incurred during the formation and promotion of a company are collectively known as preliminary expenses. These include costs related to legal fees, underwriting commissions, brokerage, printing of prospectus, and other miscellaneous expenses necessary to bring the company into existence."
   },
   {
     "id": "89cabaf3-e151-4605-a021-ee234474e61c",
@@ -21466,7 +21471,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Share premium arises when shares are issued at a price higher than their nominal (par) value. This excess amount is credited to the Share Premium Account, which is classified as a capital reserve because it represents funds raised from shareholders rather than profits generated from trading activities. Capital reserves are generally not available for distribution as dividends."
   },
   {
     "id": "a56d1e5c-4e8b-44d6-8e9e-24461c88a0b1",
@@ -21477,7 +21483,7 @@
       "C": "an appropriation bill",
       "D": "a budget proposal"
     },
-    "correctAnswer": "C",
+    "correctAnswer": "D",
     "examType": "jamb",
     "subject": "accounting",
     "year": 2004,
@@ -21519,7 +21525,8 @@
       "classificationConfidence": 0.8,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "In standard public finance and government accounting terminology, the document prepared by the executive branch (such as a President, Governor, or Mayor) and submitted to the legislative body for consideration is technically referred to as the 'budget proposal' or 'executive budget'. It serves as the starting point for legislative debate. An 'appropriation bill' or 'act' is legislation passed by the legislature that authorizes spending. A 'budget bill' is not the standard term for the initial submission; rather, specific appropriation bills are derived from it."
   },
   {
     "id": "3013161f-13da-4911-9631-1251825c02b8",

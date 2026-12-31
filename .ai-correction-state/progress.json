@@ -455,13 +455,23 @@
         "376accdc-64d8-4794-bc12-ba3326c4dcce": "2321bff3d123d245f4ebba4947f6e36027c1565682b1ba44550a78fb335d07ee",
         "d278ddb9-8d71-4e83-967f-b562e2692e88": "c3475f55b0a8c13f945bd81948702aafbc5e20412f9f93d940e8508e202e520d",
         "09579a4c-512a-441f-9298-869b358c536c": "cbf4f1baf2280419a0bfcc6789222e3b0f06e84239b861134e1ccdee327e4fbd",
-        "33ffa6b2-162c-4d83-9030-31bd18e41ffb": "e61943b9ec08af53e3c9fdf07c78d641605714e95b3ff1ebe74fe8ae02dcb389"
+        "33ffa6b2-162c-4d83-9030-31bd18e41ffb": "e61943b9ec08af53e3c9fdf07c78d641605714e95b3ff1ebe74fe8ae02dcb389",
+        "63974571-51a6-4968-9747-160ed69cef61": "af4fef674dc7763139998a0395ca2daf943af9ed53510aa57274298e18b6bc0a",
+        "22e59ef1-a96e-469e-a52a-810aaa9a95e4": "30fd52cfebf15ca048e075575b986e2301f7297a74d3a3688e213f09cafb946a",
+        "0175a3a1-43fd-4ca2-9255-4bd9c630807f": "bfd26764e72f268363ea9bdfd1a7b6f92d738bf14be0b4381888c86d13550225",
+        "177e4077-a130-4062-8131-9ef83b45f212": "2e62c311ad848626112976cd3552aba50edc625d2bec251faaecd9f6bca90598",
+        "de46783b-d52d-48cf-b8da-be220af5fdad": "41d61f7418feb92e45981f5e02dfdcd5789acb54d415d31dd5360af9d01277f1",
+        "89cabaf3-e151-4605-a021-ee234474e61c": "d594f3a421f8f81ea9318f997e1f158185293e7fd34dcc47921883d161c70fb0",
+        "af6d8018-3cc6-43b3-9865-bf04e2e92089": "a6d91f1a5a5074a83574debfee42bd30fed8bc55039c6e63cf632143fc4b8b77",
+        "a800b42c-38c7-4b6d-bef4-0a822b21ab7c": "17950c810e95bc72c5ce0b8684484b6adda3312d1c7446c7f725d67ccb92e672",
+        "7cff8102-00ab-4904-88c9-9630c3a27654": "f568d03ae9560a152c4f11f29aecd16058be9d76fa6e820fd93e8eb1e834433c",
+        "a56d1e5c-4e8b-44d6-8e9e-24461c88a0b1": "a950fe0ac3326bd1b055c52ea42011f8c16c832c551fde06623fb924fbdf3c1f"
       },
-      "corrected": 28,
+      "corrected": 35,
       "completed": false,
-      "lastCompletedQuestion": 36,
+      "lastCompletedQuestion": 46,
       "totalQuestions": 89,
-      "updatedAt": "2026-12-31T10:06:35.492Z"
+      "updatedAt": "2026-12-31T10:11:39.024Z"
     }
   },
   "pending": {
@@ -958,10 +968,30 @@
       "year": "2004",
       "questionId": "376accdc-64d8-4794-bc12-ba3326c4dcce",
       "reason": "image_requires_vision"
+    },
+    "[\"accounting\",\"2004\"]:89cabaf3-e151-4605-a021-ee234474e61c": {
+      "subject": "accounting",
+      "year": "2004",
+      "questionId": "89cabaf3-e151-4605-a021-ee234474e61c",
+      "reason": "No substantive passage was supplied. The wording is somewhat broad because proceeds from a fresh share issue can also be used for debenture redemption under applicable company law, but existing general reserve is the most likely intended single-best answer.",
+      "candidateAnswer": "B",
+      "confidence": 0.78
+    },
+    "[\"accounting\",\"2004\"]:af6d8018-3cc6-43b3-9865-bf04e2e92089": {
+      "subject": "accounting",
+      "year": "2004",
+      "questionId": "af6d8018-3cc6-43b3-9865-bf04e2e92089",
+      "reason": "image_requires_vision"
+    },
+    "[\"accounting\",\"2004\"]:a800b42c-38c7-4b6d-bef4-0a822b21ab7c": {
+      "subject": "accounting",
+      "year": "2004",
+      "questionId": "a800b42c-38c7-4b6d-bef4-0a822b21ab7c",
+      "reason": "image_requires_vision"
     }
   },
-  "correctedQuestions": 320,
+  "correctedQuestions": 327,
   "currentSubject": "accounting",
   "currentYear": 2004,
-  "updatedAt": "2026-12-31T10:06:35.492Z"
+  "updatedAt": "2026-12-31T10:11:39.024Z"
 }
