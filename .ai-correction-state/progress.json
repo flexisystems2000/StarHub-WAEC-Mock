@@ -435,13 +435,23 @@
         "0f4d80a9-bcbe-424b-8547-5b51abafee05": "2b8565b10b282d07c58d06a1c226758fcee6a0057ff5db0afb53bd91de5a8975",
         "731f5b9b-c0bc-4319-ba22-e3dffba640fb": "378122b706851c8c14147def70d113620f708b3e30e138c925a988f19d252a2c",
         "2b9be2f5-135f-4afb-9c93-06191360ac3b": "50005f2c7a0cf01b201440febf300d2c534bc3feb587da21613537d9aac26a8e",
-        "543e87b0-75b1-4ccc-b406-caf73f1150b1": "455b414105fa26f375e7447c93bd86ca26e967a28658e5dd491b1a511c52adc1"
+        "543e87b0-75b1-4ccc-b406-caf73f1150b1": "455b414105fa26f375e7447c93bd86ca26e967a28658e5dd491b1a511c52adc1",
+        "71bb7f90-fd7c-489b-84b5-6b8e01fb2c6c": "5f26e45eab77df4f79aa51cec1238aa6a2d5bf190e6ad14d813de530f969a44a",
+        "6e2b270c-28a7-484f-ad68-e301bcd03b9a": "111e4ff1091654529e291e955b689687b9c0416f6d7bfbb8324d0827849674a3",
+        "dde08d90-4bc2-4130-a683-fc7b8065b5b2": "8f82065592c019b78c21136325758f8468b8cb44b9507820d1e42a1e01e32d54",
+        "cb02a3a6-5824-4b07-9a19-af1aae9a801a": "421ed885404c1bd9b595f9f340e6d3a3203e2666c1be8410f33ed00658462a36",
+        "a31edd44-e2b6-4ba5-9f41-5cd2164b7c66": "e22f19b5618b328cb87421e0cdf25731810ebaec392d0ab3bea1a67482b13d26",
+        "7178a50b-1bda-46d7-8cf9-7ff4f39ae216": "1d44719f23b1a54d188a5429a07094c9f78f9de41874aaac0a8610282f1a9643",
+        "380cd60a-1d83-4fa8-bfee-4ae14c90b99d": "835157ee8720c704bffcc2ae088e4da42cd29f26f2a014d16731bb0666b61d60",
+        "01aa3794-c15b-4dca-9e75-0c18759667b0": "d3867516f8e66c930064cac620218c70d4efb9cddaa6e2085841a4a036671958",
+        "ef7838f8-7277-4c25-8b3b-8465d7719a2d": "7b83ced038c1a93780f72e98fd67fc99e4a370cf0258b1faf24da10925bfb2eb",
+        "26cc9394-a81e-4646-95fd-1698d1b90685": "e8b296fb7806b315ad367e184b411d5f79d26f30139b61671bc09431059d516f"
       },
-      "corrected": 12,
+      "corrected": 21,
       "completed": false,
-      "lastCompletedQuestion": 16,
+      "lastCompletedQuestion": 26,
       "totalQuestions": 89,
-      "updatedAt": "2026-12-31T06:44:55.416Z"
+      "updatedAt": "2026-12-31T10:02:18.084Z"
     }
   },
   "pending": {
@@ -910,10 +920,18 @@
       "year": "2004",
       "questionId": "731f5b9b-c0bc-4319-ba22-e3dffba640fb",
       "reason": "image_requires_vision"
+    },
+    "[\"accounting\",\"2004\"]:71bb7f90-fd7c-489b-84b5-6b8e01fb2c6c": {
+      "subject": "accounting",
+      "year": "2004",
+      "questionId": "71bb7f90-fd7c-489b-84b5-6b8e01fb2c6c",
+      "reason": "Independent calculation confirms the balancing figure is ₦14,478 when only purchases ledger items are used. Returns inwards and cash discount allowed belong to the sales ledger and must be excluded.",
+      "candidateAnswer": "B",
+      "confidence": 0.92
     }
   },
-  "correctedQuestions": 304,
+  "correctedQuestions": 313,
   "currentSubject": "accounting",
   "currentYear": 2004,
-  "updatedAt": "2026-12-31T06:44:55.416Z"
+  "updatedAt": "2026-12-31T10:02:18.084Z"
 }

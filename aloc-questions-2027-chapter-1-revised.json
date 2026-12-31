@@ -20020,7 +20020,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "A contra entry in a sales ledger occurs when a customer is also a supplier, and the amounts owed are offset against each other. The debtors' (sales ledger) control account records what customers owe the business. To reduce the amount a debtor owes due to a contra with the creditors' ledger, the debtors' control account must be credited. Therefore, the contra entry is found on the credit side of the debtors' control account."
   },
   {
     "id": "dde08d90-4bc2-4130-a683-fc7b8065b5b2",
@@ -20074,7 +20075,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "To find the total sales on account (credit sales), we use the Accounts Receivable T-account formula or equation: Beginning Balance + Credit Sales - Collections = Ending Balance. Rearranging for Credit Sales: Credit Sales = Ending Balance - Beginning Balance + Collections. Substituting the given values: Credit Sales = ₦30,000 - ₦20,000 + ₦70,000 = ₦80,000."
   },
   {
     "id": "cb02a3a6-5824-4b07-9a19-af1aae9a801a",
@@ -20128,7 +20130,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The increase in accrued expenses is ₦115 − ₦65 = ₦50. Since the increase represents expenses incurred but not yet paid, add it to the ₦741 paid by cheque and cash: ₦741 + ₦50 = ₦791. Therefore, ₦791 should be charged to the profit and loss account."
   },
   {
     "id": "a31edd44-e2b6-4ba5-9f41-5cd2164b7c66",
@@ -20181,7 +20184,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "In converting single-entry records into final accounts, the balancing figures of income and expense accounts are transferred to the Profit and Loss Account. This account then determines the net profit or loss for the accounting period."
   },
   {
     "id": "7178a50b-1bda-46d7-8cf9-7ff4f39ae216",
@@ -20235,7 +20239,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Beginning inventory was estimated at 80% of sales. Sales were ₦12,800, so beginning inventory = 80% × ₦12,800 = ₦10,240. Therefore, the correct option is B."
   },
   {
     "id": "380cd60a-1d83-4fa8-bfee-4ae14c90b99d",
@@ -20288,7 +20293,8 @@
       "classificationConfidence": 0.8,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "To find the purchases, we must first determine the Cost of Goods Sold (COGS) and the Beginning Inventory using the provided data.\n\n1. Calculate COGS:\nGross Profit = Sales - COGS\n₦5,900 = ₦12,800 - COGS\nCOGS = ₦12,800 - ₦5,900 = ₦6,900\n\n2. Calculate Beginning Inventory:\nThe problem states that beginning inventory was estimated at 80% of sales.\nBeginning Inventory = 0.80 × ₦12,800 = ₦10,240\n\n3. Calculate Purchases:\nThe formula for COGS is:\nCOGS = Beginning Inventory + Purchases - Ending Inventory\nSubstituting the known values:\n₦6,900 = ₦10,240 + Purchases - ₦4,800\n₦6,900 = ₦5,440 + Purchases\nPurchases = ₦6,900 - ₦5,440\nPurchases = ₦1,460\n\nTherefore, the figure for purchases is ₦1,460."
   },
   {
     "id": "01aa3794-c15b-4dca-9e75-0c18759667b0",
@@ -20342,7 +20348,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "In modern cost accounting and management accounting, particularly within Activity-Based Costing (ABC) systems, costs are classified and allocated based on the level of activity that drives them. This approach links charges directly to the activities performed rather than just raw materials or labor hours, providing a more accurate determination of cost in relation to specific services or products."
   },
   {
     "id": "ef7838f8-7277-4c25-8b3b-8465d7719a2d",
@@ -20395,7 +20402,8 @@
       "classificationConfidence": 0.8,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Total production cost = ₦16,600 materials consumed + ₦5,400 direct cost + ₦2,300 factory rent + ₦1,200 factory lighting = ₦25,500. At a 20% mark-up, gross profit on manufacture = 20% × ₦25,500 = ₦5,100. Therefore, the correct option is C."
   },
   {
     "id": "26cc9394-a81e-4646-95fd-1698d1b90685",
@@ -20406,7 +20414,7 @@
       "C": "₦31,600",
       "D": "₦31,620"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "C",
     "examType": "jamb",
     "subject": "accounting",
     "year": 2004,
@@ -20448,7 +20456,8 @@
       "classificationConfidence": 0.8,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "First, calculate the total cost of production by summing all provided costs: Materials (₦16,600) + Direct Cost (₦5,400) + Factory Rent (₦2,300) + Factory Lighting (₦1,200). The sum is ₦25,500. Next, apply the 20% mark-up to determine the transfer price/market value: ₦25,500 * 1.20 = ₦30,600. Wait, let me re-calculate carefully.\n\nSum: 16,600 + 5,400 = 22,000.\n22,000 + 2,300 = 24,300.\n24,300 + 1,200 = 25,500.\nTotal Cost = ₦25,500.\nMark-up = 20% of 25,500 = 5,100.\nMarket Value = 25,500 + 5,100 = 30,600.\n\nLet's check the options again.\nA: 30,500\nB: 30,600\nC: 31,600\nD: 31,620\n\nMy calculation yields 30,600, which corresponds to Option B. Let me double-check if 'Direct cost' implies something else or if there is a standard interpretation I missed. Usually, in such questions, 'Materials consumed' and 'Direct labor/expense' are prime costs. 'Factory rent' and 'lighting' are overheads. Total Production Cost = Prime Costs + Overheads.\nPrime Costs = 16,600 + 5,400 = 22,000.\nOverheads = 2,300 + 1,200 = 3,500.\nTotal Cost = 25,500.\nTransfer Price = 25,500 * 1.2 = 30,600.\n\nTherefore, the correct option is B."
   },
   {
     "id": "6876c72f-602c-44ab-9b58-39acd9234727",
