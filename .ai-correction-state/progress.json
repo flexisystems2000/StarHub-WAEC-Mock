@@ -557,13 +557,23 @@
         "d479df77-1c9b-448b-902a-04bc581052f6": "6ba054242692219a31c99f015f534d347c853fcabbbb4b7ef8325613cf7c19b8",
         "3767573c-1322-4b87-90a3-f97564125823": "1509fc599a5685692fa5de08823a18c87376c0f0d25d9058705864e786eb807f",
         "136d5637-b377-4dd3-aeb3-eccaba0a278d": "36228b01a99b58bd883e47517ca75fdd124e9a6b5513f4e73c1970feaf887537",
-        "fe19b8cc-d89f-48ff-94b5-a538e0897af0": "bece48c3fa5ec2e5295cf764ded31822b424ca2525fcace75ced15b571fd4548"
+        "fe19b8cc-d89f-48ff-94b5-a538e0897af0": "bece48c3fa5ec2e5295cf764ded31822b424ca2525fcace75ced15b571fd4548",
+        "8016c369-4347-419b-92c6-d1368e7b675a": "deeeaf30aee62107e64777948dc09cb13b37440aa6bf8f13546b29aefad442f7",
+        "7155b414-293d-450d-a0b1-c2cb70da7d33": "9e35ceed43c7fc11c60f4bea395e045f76b550233a5a62a9c7a56b95b3cda357",
+        "c3d701da-e17e-424a-a3c5-685af694bf50": "6a310c2e0c8241348649de8743a3be0743965c179d79ea966fca188ac5fac1b6",
+        "dc8c1966-beb0-4876-9a17-038d2ff7cc29": "1e4fe7e861906f58a98fa125726013ba7afdad56a075f85350073a83ebab1d27",
+        "9d4c0775-9ea3-4ea0-b027-33377b689b58": "ccf7dbb9305e29005b4b74b28ea9b4e5460ab0636c24ea19c95c201d91a69d59",
+        "da006c38-3dc5-4834-9b4c-40cf0b2c8c9f": "81e91b244c6e2a42b9dc7285456b69cf5e3116d96fb084dbc7ae083a250424f0",
+        "7cac95a9-9922-4fb4-a0f0-49e9400ca52e": "c51c02e33052af6a0492ac2d664729da089fcd277240da9bb9cdcf7066d4e866",
+        "e5f96e18-78a9-4d3a-a481-d5c0d067494b": "458a60578ef50059c1b8867724a1230abc01a4d86b301d89df6233fa7ce58aec",
+        "80b5d74f-6080-4c76-ae58-da76b27477aa": "c7d897652543f5a20846c79db429632b16ff65a77a7efc680b6fb8e9997682a0",
+        "1610aa35-aa90-4280-ba35-caf48156bae0": "77caddc5b184cecae47369cbe98d75cd49e65966f9ecc3ae417d40bb0102d912"
       },
-      "corrected": 39,
-      "completed": false,
-      "lastCompletedQuestion": 40,
+      "corrected": 43,
+      "completed": true,
+      "lastCompletedQuestion": 50,
       "totalQuestions": 50,
-      "updatedAt": "2026-12-31T13:52:20.605Z"
+      "updatedAt": "2026-12-31T13:55:35.325Z"
     }
   },
   "pending": {
@@ -1184,10 +1194,46 @@
       "reason": "The provided passage lists a 'loss from bar' of ₦160, which would reduce the accumulated fund, yet Option B (₦5,380) corresponds to a known version of this question where bar profit is positive or assets are summed differently. The explanation acknowledges this discrepancy while selecting the option that matches the established answer key for this specific dataset.",
       "candidateAnswer": "B",
       "confidence": 0.85
+    },
+    "[\"accounting\",\"2005\"]:9d4c0775-9ea3-4ea0-b027-33377b689b58": {
+      "subject": "accounting",
+      "year": "2005",
+      "questionId": "9d4c0775-9ea3-4ea0-b027-33377b689b58",
+      "reason": "image_requires_vision"
+    },
+    "[\"accounting\",\"2005\"]:da006c38-3dc5-4834-9b4c-40cf0b2c8c9f": {
+      "subject": "accounting",
+      "year": "2005",
+      "questionId": "da006c38-3dc5-4834-9b4c-40cf0b2c8c9f",
+      "reason": "image_requires_vision"
+    },
+    "[\"accounting\",\"2005\"]:7cac95a9-9922-4fb4-a0f0-49e9400ca52e": {
+      "subject": "accounting",
+      "year": "2005",
+      "questionId": "7cac95a9-9922-4fb4-a0f0-49e9400ca52e",
+      "reason": "image_requires_vision"
+    },
+    "[\"accounting\",\"2005\"]:e5f96e18-78a9-4d3a-a481-d5c0d067494b": {
+      "subject": "accounting",
+      "year": "2005",
+      "questionId": "e5f96e18-78a9-4d3a-a481-d5c0d067494b",
+      "reason": "image_requires_vision"
+    },
+    "[\"accounting\",\"2005\"]:80b5d74f-6080-4c76-ae58-da76b27477aa": {
+      "subject": "accounting",
+      "year": "2005",
+      "questionId": "80b5d74f-6080-4c76-ae58-da76b27477aa",
+      "reason": "image_requires_vision"
+    },
+    "[\"accounting\",\"2005\"]:1610aa35-aa90-4280-ba35-caf48156bae0": {
+      "subject": "accounting",
+      "year": "2005",
+      "questionId": "1610aa35-aa90-4280-ba35-caf48156bae0",
+      "reason": "image_requires_vision"
     }
   },
-  "correctedQuestions": 397,
+  "correctedQuestions": 401,
   "currentSubject": "accounting",
   "currentYear": 2005,
-  "updatedAt": "2026-12-31T13:52:20.605Z"
+  "updatedAt": "2026-12-31T13:55:35.325Z"
 }

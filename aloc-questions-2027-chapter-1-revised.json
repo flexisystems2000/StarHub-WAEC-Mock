@@ -26051,7 +26051,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "During the dissolution of a partnership, when assets are sold (realized), cash is received. The standard accounting entry to record this transaction involves debiting the Cash Account (or Bank Account) because it is an asset increasing due to receipt of money, and crediting the Realization Account. This reflects that the value of the assets has been converted into cash through the realization process."
   },
   {
     "id": "7155b414-293d-450d-a0b1-c2cb70da7d33",
@@ -26103,7 +26104,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "When a company redeems debentures, it is extinguishing a liability. The accounting treatment involves reducing the liability account (Debenture) and reducing the asset account used for payment (Cash). To reduce a liability account, which normally has a credit balance, one must debit it. To reduce an asset account, which normally has a debit balance, one must credit it. Therefore, the entry is to Debit Debenture and Credit Cash."
   },
   {
     "id": "c3d701da-e17e-424a-a3c5-685af694bf50",
@@ -26156,7 +26158,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Accrual accounting is the method where revenues are recognized when they are earned (regardless of when cash is received) and expenses are recognized when they are incurred (regardless of when cash is paid). This matches the definition provided in the question."
   },
   {
     "id": "dc8c1966-beb0-4876-9a17-038d2ff7cc29",
@@ -26167,7 +26170,7 @@
       "C": "local government",
       "D": "municipal government"
     },
-    "correctAnswer": "C",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "accounting",
     "year": 2005,
@@ -26209,7 +26212,8 @@
       "classificationConfidence": 0.8,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "In public sector accounting, particularly within systems derived from British colonial administration (such as in Nigeria), the Federal Government uses a Financial Memorandum. This document outlines the specific rules and regulations governing financial control, budgeting, and expenditure for federal ministries, departments, and agencies. State governments typically operate under their own distinct Financial Regulations or Instructions, while Local Governments have even more localized guidelines. The term 'Financial Memorandum' is specifically associated with the central/federal level of government."
   },
   {
     "id": "9d4c0775-9ea3-4ea0-b027-33377b689b58",
