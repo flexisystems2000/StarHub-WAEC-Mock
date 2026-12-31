@@ -23152,7 +23152,7 @@
       "C": "stock account and a credit to branch bank account",
       "D": "discount account and a credit to branch debtors’ account"
     },
-    "correctAnswer": "A",
+    "correctAnswer": "D",
     "examType": "jamb",
     "subject": "accounting",
     "year": 2004,
@@ -23195,7 +23195,8 @@
       "classificationConfidence": 0.9,
       "needsReview": true
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "In branch accounting, when a discount is allowed to customers of the branch (whether cash or trade discounts that reduce the amount receivable), it represents an expense for the branch. Therefore, the Branch Discount Account (or Allowances/Discounts Allowed) is debited. Since the customer owes less money than originally recorded in sales, the asset representing the amount owed by customers, which is the Branch Debtors' Account, must be reduced. A reduction in an asset is recorded as a credit. Thus, the entry is a debit to the Branch Discount Account and a credit to the Branch Debtors' Account."
   },
   {
     "id": "dfab4acb-5540-44b8-9693-b7a665f67971",
@@ -23247,7 +23248,8 @@
       "classificationConfidence": 0.8,
       "needsReview": true
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "In accounting, when goods are transferred from a head office to branches (or between departments), they are typically recorded at cost plus a mark-up. This practice allows the head office to recognize profit on inter-departmental transfers and helps in evaluating the performance of the branch as if it were an independent entity. While 'cost price' is sometimes used for simplicity, 'cost plus mark-up' is the standard method taught for handling stock reserves and ensuring that the final selling price covers all costs including overheads allocated via the mark-up. Selling price or market price would inflate inventory values unrealistically before sale."
   },
   {
     "id": "4069dfb7-39f2-4d8d-b0bf-54899060f712",
@@ -23299,7 +23301,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "In partnership accounting, upon dissolution, all assets are realized (converted to cash) and liabilities are paid off. The remaining surplus cash is distributed among the partners strictly in accordance with their final capital account balances. While the partnership agreement governs profit/loss sharing ratios during the life of the firm or adjustments prior to final distribution, the actual mechanical step of distributing the final residual cash relies on the ending credit balances in each partner's capital account."
   },
   {
     "id": "5980987a-212f-4df8-a85b-8189422b4f0e",
@@ -23458,7 +23461,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "When a new partner is admitted to a partnership, the assets and liabilities of the business must be revalued to their current fair values. This ensures that any unrealized gains or losses on assets and liabilities are recognized and appropriately allocated to the existing partners' capital accounts before the new partner joins. The new partner should neither benefit from nor bear the burden of changes in asset and liability values that occurred prior to their admission. Capital accounts are adjusted as a result of this revaluation, but it is the assets and liabilities that are actually revalued."
   },
   {
     "id": "0ac5c469-eb93-4fc8-8334-7ac5b12a040c",
@@ -23469,7 +23473,7 @@
       "C": "assets and credit capital",
       "D": "capital and credit assets"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "accounting",
     "year": 2004,
@@ -23511,7 +23515,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "When a new partner is admitted to a partnership and brings in a premium for goodwill, the standard accounting entry is to debit Cash (or Bank) because cash is received, and credit the old partners' capital accounts in their sacrificing ratio. This recognizes that the old partners are being compensated by the new partner for sharing their accumulated goodwill."
   },
   {
     "id": "b2822369-30ed-46c6-8784-1be753b7a335",
@@ -23564,7 +23569,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "In accounting and corporate law, expenses incurred during the formation stage of a company to promote its establishment (such as legal fees, registration costs, stamp duties, and underwriting commissions) are collectively known as preliminary expenses. While 'promoters' expenses' refers specifically to out-of-pocket costs borne by promoters which may be reimbursed or capitalized, the broader category for all expenses related to promoting the formation of the company is classified as preliminary expenses."
   },
   {
     "id": "b474c818-2e30-4711-9509-0a45060d3854",
@@ -23575,7 +23581,7 @@
       "C": "proceeds from new issue of shares",
       "D": "withholding tax."
     },
-    "correctAnswer": "A",
+    "correctAnswer": "C",
     "examType": "jamb",
     "subject": "accounting",
     "year": 2004,
@@ -23617,7 +23623,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "According to the Companies Act (specifically Section 71(5) in the context of Indian Corporate Law, which is standard for this type of accounting question), debentures can be redeemed out of: (i) profits of the company available for payment of dividend; (ii) proceeds of a fresh issue made for the purpose of redemption; or (iii) securities premium account. They cannot be redeemed out of existing reserves like General Reserve or Share Capital Reserve unless those reserves are part of 'profits available for dividend' (which General Reserve usually isn't directly without specific provisions). Withholding tax is a liability deduction, not a source of funds for redemption."
   },
   {
     "id": "b1ea6dcd-2406-4851-b156-7923ca06a3e9",
@@ -23669,7 +23676,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Share premium represents the amount received by a company from issuing shares in excess of their nominal (par) value. In accounting, reserves are categorized into revenue reserves and capital reserves. Revenue reserves arise from profits generated through normal business operations (e.g., retained earnings). Capital reserves arise from non-operational sources, such as share premiums, revaluation surpluses, or profits prior to incorporation. Therefore, share premium is classified as a capital reserve."
   },
   {
     "id": "b4fc9a80-ea6b-4131-80fc-1c4e364708e2",

@@ -495,13 +495,23 @@
         "d92a84da-29b0-40ba-b675-5591737ee04b": "3445f76e555a1cd9ac798b15a52e55c4ec7bf5d701e2d8ed56a43af26056df4b",
         "1cca830b-e9fe-45a2-a031-226e0e694c78": "0827d6c152df833152a612430ae25cb1c71850a24540202dfd44b28410f947e3",
         "7d7b344b-0ca6-42d8-a07e-59f7410b66b3": "05a7e901aba5fcd6108e0376badc4e4194ec7c9bfe1057be36b7b9ce8fda80b9",
-        "d4b38894-df8b-4302-af99-ea83f8f85129": "82a5207497438a3200b5e9c9a0c0c478ae71449de4da2a9a3252a8d7aa24f5bb"
+        "d4b38894-df8b-4302-af99-ea83f8f85129": "82a5207497438a3200b5e9c9a0c0c478ae71449de4da2a9a3252a8d7aa24f5bb",
+        "029b8d49-d7d4-4e66-98b9-e2cfe91880a7": "b66312f8ea086df721000542714ae5d35fd9c44cac27d315e24f940f0fdded71",
+        "dfab4acb-5540-44b8-9693-b7a665f67971": "db0c4b11f0952f5019fb7ff85b6dbbd683f25e7145f84862745043fece6a5e33",
+        "4069dfb7-39f2-4d8d-b0bf-54899060f712": "08a89236658bd74e3a29efaee66122cae8f60518b1864be452d42c7f11b66f7e",
+        "5980987a-212f-4df8-a85b-8189422b4f0e": "c64380b862d2672fa270350cb32ececa248f6f75599398d90d4929d4a5b394d3",
+        "6cceca58-8d59-42e5-83a0-91f6a967be7d": "e27a3f44ad88a6aed0382b4ec0fa482b8eba996ee86a54caf3fb2e710f48941c",
+        "a0ea1168-cfa5-4302-a01d-b3c7d5f52975": "8c8883fc2782002630ab1cb28f269aa3b08b55e17501e895e21123b763eca71f",
+        "0ac5c469-eb93-4fc8-8334-7ac5b12a040c": "69a215b4b1be03e4f0591088e1fa8fc93eea6c83756d960c66d7a51745590e20",
+        "b2822369-30ed-46c6-8784-1be753b7a335": "dc7d81e60eda16207c853b95cfee833103f9af77967d3453e004a45a43142f53",
+        "b474c818-2e30-4711-9509-0a45060d3854": "263706053cded722f21ca28b6f33ceb0afb8d03b42cbefe22cff2fb17ea4cd99",
+        "b1ea6dcd-2406-4851-b156-7923ca06a3e9": "3a9960f53e4d8ca312b189d769ca748924ad9beff0916c181efa3c09373b9a4c"
       },
-      "corrected": 55,
+      "corrected": 63,
       "completed": false,
-      "lastCompletedQuestion": 76,
+      "lastCompletedQuestion": 86,
       "totalQuestions": 89,
-      "updatedAt": "2026-12-31T11:52:27.631Z"
+      "updatedAt": "2026-12-31T12:56:19.195Z"
     }
   },
   "pending": {
@@ -1098,10 +1108,26 @@
       "reason": "The supplied passage is empty of data required to solve the problem definitively. The answer is inferred based on common patterns in accounting exams where 'N 200' is the standard arrears figure when paired with 'N 1,300' received and 'N 1,500' total. Strictly speaking, the question cannot be solved independently without the missing source data.",
       "candidateAnswer": "A",
       "confidence": 0.4
+    },
+    "[\"accounting\",\"2004\"]:5980987a-212f-4df8-a85b-8189422b4f0e": {
+      "subject": "accounting",
+      "year": "2004",
+      "questionId": "5980987a-212f-4df8-a85b-8189422b4f0e",
+      "reason": "The passage contains no financial data or context required to solve this accounting question. The answer cannot be determined from the provided information.",
+      "candidateAnswer": "A",
+      "confidence": 0.1
+    },
+    "[\"accounting\",\"2004\"]:6cceca58-8d59-42e5-83a0-91f6a967be7d": {
+      "subject": "accounting",
+      "year": "2004",
+      "questionId": "6cceca58-8d59-42e5-83a0-91f6a967be7d",
+      "reason": "The passage containing the necessary data (total profit, profit-sharing ratio, or capital contributions) is missing from the user's prompt. The answer is inferred from common variants of this accounting exam question, resulting in low confidence.",
+      "candidateAnswer": "A",
+      "confidence": 0.4
     }
   },
-  "correctedQuestions": 347,
+  "correctedQuestions": 355,
   "currentSubject": "accounting",
   "currentYear": 2004,
-  "updatedAt": "2026-12-31T11:52:27.631Z"
+  "updatedAt": "2026-12-31T12:56:19.195Z"
 }
