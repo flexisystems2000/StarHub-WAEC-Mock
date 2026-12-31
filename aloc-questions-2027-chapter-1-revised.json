@@ -21579,7 +21579,8 @@
       "classificationConfidence": 0.8,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "In public sector accounting, the statement that lists assets and liabilities is structurally equivalent to a balance sheet. It reports the financial position of the government at a specific point in time by detailing what it owns (assets) and what it owes (liabilities). Options A and B relate to flows of resources or budgetary performance over a period, while Option D relates to cash movements."
   },
   {
     "id": "042f9dbc-2b81-4b8a-81ea-b3ebc83366d0",
@@ -21590,7 +21591,7 @@
       "C": "objectivity",
       "D": "realization"
     },
-    "correctAnswer": "A",
+    "correctAnswer": "C",
     "examType": "jamb",
     "subject": "accounting",
     "year": 2004,
@@ -21632,7 +21633,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The objectivity principle (also known as the verifiability or evidence-based principle) requires that financial statements be based on objective evidence, such as invoices and receipts, rather than subjective judgments. This serves as a check against arbitrary actions by accountants because all entries must be supported by external, unbiased documentation."
   },
   {
     "id": "51d1599a-495c-4bab-846f-eb717278dd89",
@@ -21686,7 +21688,8 @@
       "classificationConfidence": 0.8,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Equipment is a non-current asset. When equipment is lost in a fire, the business incurs a loss (expense). In accounting terms, expenses reduce retained earnings, which are part of owner's equity (capital). Simultaneously, the asset account 'Equipment' decreases because the item no longer exists. Therefore, both total assets and capital decrease. Liabilities are unaffected unless there was insurance recovery or debt associated with the specific equipment that remains payable, but the primary effect described by standard accounting principles for an uninsured loss is the reduction of the asset and the corresponding reduction in equity."
   },
   {
     "id": "1c1ae4fb-8e5a-468a-a7a5-3bf786389402",
@@ -21793,7 +21796,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "In the accounting equation (Assets = Liabilities + Equity), accounts payable represents money owed by a business to its suppliers or creditors for goods or services received but not yet paid for. Since this is an obligation to pay in the future, it is classified as a liability."
   },
   {
     "id": "ea21587a-3011-48ba-8d94-c49b6fd02a06",
@@ -21847,7 +21851,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "In double-entry bookkeeping, assets are recorded with debit balances and liabilities/equity with credit balances. A suspense account is used temporarily when trial balance totals do not agree. If the suspense account has a debit balance, it implies that debits exceeded credits in the temporary entry, effectively acting like an asset (or reducing a liability) until corrected. Therefore, on the balance sheet, a debit balance in the suspense account is presented as an asset. Since suspense accounts are typically short-term holding items pending correction, they are classified under current assets if debit."
   },
   {
     "id": "53b5a279-aa37-4572-ab8c-39f0263d597e",
@@ -21858,7 +21863,7 @@
       "C": "drawee",
       "D": "payee"
     },
-    "correctAnswer": "D",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "accounting",
     "year": 2004,
@@ -21900,7 +21905,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "In banking and accounting terminology, the person or entity to whom a cheque is made payable (i.e., whose name appears on the 'Pay' line) is called the payee. The drawer is the person who signs/issues the cheque, and the drawee is typically the bank upon which the cheque is drawn."
   },
   {
     "id": "610a438f-26ef-4ce0-a405-f7f099e1f6b8",
@@ -21953,7 +21959,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The imprest system is a method used specifically for managing petty cash. In this system, the petty cash fund is replenished to its original fixed amount after expenditures are recorded. Therefore, the 'imprest account' (or the mechanism of the imprest system) applies directly to and is subsidiary in function/management to the Petty Cash account. It is not a standard accounting term that an imprest account is 'subsidiary' to the bank or general ledger in a hierarchical structural sense, but rather it describes the operational nature of the Petty Cash control."
   },
   {
     "id": "9dd491f5-980a-46fe-be18-b0c193332196",
@@ -22006,7 +22013,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The primary structural difference between a three-column cash book and a two-column cash book is the inclusion of discount columns. A two-column cash book typically records only Cash and Bank transactions (or sometimes Receipts and Payments within those). A three-column cash book adds specific columns for recording discounts allowed (to customers) and discounts received (from suppliers), allowing these items to be posted directly from the cash book rather than through separate journals."
   },
   {
     "id": "bff1130f-0d0f-4013-ac76-ac22e9926a5b",
@@ -22060,7 +22068,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "To determine the drawings, we first calculate the opening capital. Opening Capital = Cost of Shop + Stock = N 54,000 + N 7,600 = N 61,600. The formula for Closing Capital is: Closing Capital = Opening Capital + Profit - Drawings. Substituting the known values: N 73,800 = N 61,600 + N 22,100 - Drawings. This simplifies to N 73,800 = N 83,700 - Drawings. Therefore, Drawings = N 83,700 - N 73,800 = N 9,900."
   },
   {
     "id": "41e3ecab-4812-4d26-b3bd-b77574b845c9",

@@ -465,13 +465,23 @@
         "af6d8018-3cc6-43b3-9865-bf04e2e92089": "a6d91f1a5a5074a83574debfee42bd30fed8bc55039c6e63cf632143fc4b8b77",
         "a800b42c-38c7-4b6d-bef4-0a822b21ab7c": "17950c810e95bc72c5ce0b8684484b6adda3312d1c7446c7f725d67ccb92e672",
         "7cff8102-00ab-4904-88c9-9630c3a27654": "f568d03ae9560a152c4f11f29aecd16058be9d76fa6e820fd93e8eb1e834433c",
-        "a56d1e5c-4e8b-44d6-8e9e-24461c88a0b1": "a950fe0ac3326bd1b055c52ea42011f8c16c832c551fde06623fb924fbdf3c1f"
+        "a56d1e5c-4e8b-44d6-8e9e-24461c88a0b1": "a950fe0ac3326bd1b055c52ea42011f8c16c832c551fde06623fb924fbdf3c1f",
+        "3013161f-13da-4911-9631-1251825c02b8": "da5a7c31217906ae2c837edede979e74604bee5aa9214f1ab5a58a8fa5c74cce",
+        "042f9dbc-2b81-4b8a-81ea-b3ebc83366d0": "107325a156185ed04710520f54a7c384302c1afb805dd00e8de5df413ceb0951",
+        "51d1599a-495c-4bab-846f-eb717278dd89": "834a92570b6e1787e9a40ee2fd2eff83b75a9023aea7426acf2fb65ca48fba09",
+        "1c1ae4fb-8e5a-468a-a7a5-3bf786389402": "cefb621c020f7f996b1dbfc9df45ba894de6f054d8fde535be03e34bfaebc52f",
+        "f9ab1054-6b0e-4d2b-9f9f-55c64d3f076d": "64af2c35e5f69252306be61cf2d947c26708b396571433f1dc3c99310c5fa6f8",
+        "ea21587a-3011-48ba-8d94-c49b6fd02a06": "5cde2c306b424604f2557d507d360e9fe299775edca7e90b6845ca4bf4b52a7e",
+        "53b5a279-aa37-4572-ab8c-39f0263d597e": "49efad4b72a24f81d7808342f4cb12c0afd002e3b12c106bd334fab7bde5a0d3",
+        "610a438f-26ef-4ce0-a405-f7f099e1f6b8": "64b0b810f3d0384365c4fe48095b70ea83532c33876bfd5af3f2f8d6e66b5b6e",
+        "9dd491f5-980a-46fe-be18-b0c193332196": "30f8edb2329d280ae9909112ede650c0b0d6b4793b8dcd71c6531bec6a180eb6",
+        "bff1130f-0d0f-4013-ac76-ac22e9926a5b": "86a36e360243e80df263270db682191ac645ea4d71427a4d5823087e1f00674b"
       },
-      "corrected": 35,
+      "corrected": 44,
       "completed": false,
-      "lastCompletedQuestion": 46,
+      "lastCompletedQuestion": 56,
       "totalQuestions": 89,
-      "updatedAt": "2026-12-31T10:11:39.024Z"
+      "updatedAt": "2026-12-31T11:42:16.783Z"
     }
   },
   "pending": {
@@ -988,10 +998,18 @@
       "year": "2004",
       "questionId": "a800b42c-38c7-4b6d-bef4-0a822b21ab7c",
       "reason": "image_requires_vision"
+    },
+    "[\"accounting\",\"2004\"]:1c1ae4fb-8e5a-468a-a7a5-3bf786389402": {
+      "subject": "accounting",
+      "year": "2004",
+      "questionId": "1c1ae4fb-8e5a-468a-a7a5-3bf786389402",
+      "reason": "The passage contains only the subject heading and provides no factual support or the name of the source document; the wording appears to omit or imply “sales invoice.”",
+      "candidateAnswer": "D",
+      "confidence": 0.72
     }
   },
-  "correctedQuestions": 327,
+  "correctedQuestions": 336,
   "currentSubject": "accounting",
   "currentYear": 2004,
-  "updatedAt": "2026-12-31T10:11:39.024Z"
+  "updatedAt": "2026-12-31T11:42:16.783Z"
 }
