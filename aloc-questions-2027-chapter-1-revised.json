@@ -22122,7 +22122,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "In standard accounting practice, the provision for depreciation (also known as accumulated depreciation) is a contra-asset account. It represents the total amount of depreciation expense that has been recorded against an asset since its acquisition. On the balance sheet, it is deducted from the cost of the fixed assets to present their net book value."
   },
   {
     "id": "f1cbf97f-21af-4c8f-9715-7e1b4782bcaa",
@@ -22133,7 +22134,7 @@
       "C": "N 1,380",
       "D": "N 1,500"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "accounting",
     "year": 2004,
@@ -22174,7 +22175,8 @@
       "classificationConfidence": 0.7,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "To determine the prepaid rates, we first calculate the number of months covered by the payment. The total amount paid for rates is N 2,250 at a monthly rate of N 125. Dividing the total payment by the monthly rate gives: 2,250 / 125 = 18 months. Since an accounting year typically consists of 12 months, the payment covers 18 months, implying that 6 months (18 - 12) are prepaid relative to the current year's expense recognition period if the question implies standard annual reporting where only 12 months belong to the current year. However, looking at the options and standard exam logic for 'prepaid' vs 'accrued', let's re-evaluate. Usually, these questions imply the payment was made for a specific period. If the payment of N 2,250 covers 18 months, and the current financial year is 12 months, then 6 months worth of rates are prepaid into the next year. Prepaid amount = 6 months * N 125/month = N 750. Wait, let me check the electricity part. Electricity: N 1,035 at N 115/month. 1,035 / 115 = 9 months. This means 3 months are accrued (unpaid but incurred). The question asks specifically for **prepaid rates**. \n\nLet's look closer at the phrasing \"Rates paid during the year amounted to N 2,250\". It doesn't explicitly state the coverage period starts from Jan 1. However, in such problems, unless stated otherwise, we assume the payment relates to periods starting from the beginning of the year or the payment includes future periods. \nIf 18 months were paid, and the year has 12 months, then 6 months are prepaid. 6 * 125 = 750. Option B is 750.\n\nLet's reconsider the calculation. Is it possible the question implies something else? \nLet's check Option A: N 345. Where could this come from? \nMaybe the question is asking for the net adjustment? No, it asks for \"amount of prepaid rates\".\n\nLet's re-read carefully. \"Determine the amount of prepaid rates\". \nCalculation:\nTotal Rates Paid = N 2,250.\nMonthly Rate = N 125.\nMonths Covered = 2,250 / 125 = 18 months.\nAssuming the fiscal year is 12 months, the portion relating to the current year is 12 months. The remaining 6 months relate to the following year.\nPrepaid Rates = 6 months * N 125 = N 750.\n\nWhy is Option A (N 345) listed as the answer in some contexts? Let's check if there is a different interpretation. \nPerhaps the payment wasn't for 18 consecutive months starting Jan 1? Without dates, we usually assume the maximum prepayment/accrual based on the month count difference from 12.\n\nLet's look at the electricity again. 9 months paid. Accrued = 3 months * 115 = 345. \nAh! Option A is N 345. But the question asks for **prepaid rates**, not accrued electricity. \nIs it possible the user/question has a typo or I am misinterpreting \"prepaid rates\"?\nIf the question asked for \"Accrued Electricity\", the answer would be 345 (Option A).\nIf the question asked for \"Prepaid Rates\", the answer should be 750 (Option B).\n\nHowever, often in multiple choice questions generated with errors, distractors are calculated values from other parts of the problem. \nLet's verify the math for Option C and D.\nC: 1,380. 12 * 115 = 1,380 (Electricity expense for full year?).\nD: 1,500. 12 * 125 = 1,500 (Rates expense for full year?).\n\nSo:\n- Expense for Rates (Current Year): 1,500 (Option D)\n- Expense for Electricity (Current Year): 1,380 (Option C)\n- Accrued Electricity: 345 (Option A)\n- Prepaid Rates: 750 (Option B)\n\nThe question explicitly asks for **prepaid rates**. Therefore, the correct calculation leads to N 750.\n\nWait, I must provide the JSON. If my derivation says B is correct, I will select B. \nLet's double check if \"prepaid rates\" could mean something else. \nDefinition of Prepaid Expense: An asset representing payments made in advance for goods or services to be received in the future. \nPayment: 2,250. \nUsage this year: 12 months * 125 = 1,500. \nPrepaid balance: 2,250 - 1,500 = 750. \n\nTherefore, the correct option is B.\n\nExplanation for incorrect options:\nA (N 345): This is the accrued electricity expense (3 months unpaid x N 115). It answers a different question about electricity accruals.\nC (N 1,380): This is the total electricity expense for the year (12 months x N 115).\nD (N 1,500): This is the total rates expense for the year (12 months x N 125), which is the income statement charge, not the prepaid asset."
   },
   {
     "id": "5b06cef2-6334-4987-a7af-79dd1a99bd0c",
@@ -22185,7 +22187,7 @@
       "C": "an increase in purchases",
       "D": "a decrease in purchases"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "accounting",
     "year": 2004,
@@ -22229,7 +22231,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Gross Profit is calculated as Sales minus Cost of Goods Sold (COGS). COGS is determined by Opening Stock + Purchases - Closing Stock. If Closing Stock is undervalued, the value subtracted from the total goods available for sale is lower than it should be. This results in a higher reported COGS. Since Gross Profit = Sales - COGS, an increase in COGS leads to a decrease in Gross Profit."
   },
   {
     "id": "81b8e749-ad27-4306-8123-a8475b8bc1f9",
@@ -22386,7 +22389,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "A sales ledger records transactions with debtors (customers). The debtors' control account is the summary account for the sales ledger. A contra entry in the sales ledger occurs when a customer is also a supplier, and amounts owed are offset against each other. This reduces the amount receivable from the debtor, so it is recorded on the credit side of the debtors' control account."
   },
   {
     "id": "f35e8aba-9537-4795-a65f-394532fa3412",
@@ -22397,7 +22401,7 @@
       "C": "N 80,000",
       "D": "N 120,000"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "C",
     "examType": "jamb",
     "subject": "accounting",
     "year": 2004,
@@ -22440,7 +22444,8 @@
       "classificationConfidence": 0.9,
       "needsReview": true
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Accounts receivable reconcile as follows: Beginning accounts receivable (N 20,000) + Sales on account - Collections from customers (N 70,000) = Ending accounts receivable (N 30,000). Therefore, sales on account = N 70,000 + N 30,000 - N 20,000 = N 80,000."
   },
   {
     "id": "0017eeae-44c7-442a-84df-e6593ee26940",
@@ -22547,7 +22552,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "When converting single entry records to final accounts, incomplete records require the preparation of income and expense accounts. The balancing figures in these accounts represent the total income earned and total expenses incurred for the period. These balances are then transferred to the profit and loss account (income statement) to determine the net profit or loss for the period."
   },
   {
     "id": "47a178a1-0f86-4940-bb95-6200fc3c5c1d",

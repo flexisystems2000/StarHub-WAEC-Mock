@@ -475,13 +475,23 @@
         "53b5a279-aa37-4572-ab8c-39f0263d597e": "49efad4b72a24f81d7808342f4cb12c0afd002e3b12c106bd334fab7bde5a0d3",
         "610a438f-26ef-4ce0-a405-f7f099e1f6b8": "64b0b810f3d0384365c4fe48095b70ea83532c33876bfd5af3f2f8d6e66b5b6e",
         "9dd491f5-980a-46fe-be18-b0c193332196": "30f8edb2329d280ae9909112ede650c0b0d6b4793b8dcd71c6531bec6a180eb6",
-        "bff1130f-0d0f-4013-ac76-ac22e9926a5b": "86a36e360243e80df263270db682191ac645ea4d71427a4d5823087e1f00674b"
+        "bff1130f-0d0f-4013-ac76-ac22e9926a5b": "86a36e360243e80df263270db682191ac645ea4d71427a4d5823087e1f00674b",
+        "41e3ecab-4812-4d26-b3bd-b77574b845c9": "1a2bcb98adf55a873a23fbac2d1028f4b83ffd4ba02ee60647caf0891a89e721",
+        "f1cbf97f-21af-4c8f-9715-7e1b4782bcaa": "1fbdb2f16a570c82914f836cc7232a805062fe16960a0670dcfaaa88f479e780",
+        "5b06cef2-6334-4987-a7af-79dd1a99bd0c": "4d5899012e54e602baace27fd2c24f3996687559fa0f13e6987e380c7c0d7428",
+        "81b8e749-ad27-4306-8123-a8475b8bc1f9": "3bea9a41399a92c363cf28b381c7e61cc63b243acbd8050fc3cbb2a711d2515e",
+        "45553f45-a0db-4398-9c8d-2107b6d2414a": "7f424579b7b87fde92acde5ded5c9d270e7f414d6bfc97cfb0598195df529147",
+        "625176dc-908b-4cfc-87c1-17d17294ebce": "4dbd7537acf2de7404cb856309f6da1545e05c2987e12b49d32779dc205de628",
+        "f35e8aba-9537-4795-a65f-394532fa3412": "1e1ec91059bfe39fd2dda5e4247ce5cf9ee39248ea211712872deeb48963863c",
+        "0017eeae-44c7-442a-84df-e6593ee26940": "02e797f8dc874f9523300e4962c59de6700d2a76da7cf78df0206e7202464e7d",
+        "6174dc29-13ba-452b-ab5c-fd97c8902ba5": "1d3fb0ad9f312569e50d74a0fe846fdc468fb373bdc4dc927e731913c98269cf",
+        "47a178a1-0f86-4940-bb95-6200fc3c5c1d": "5741e258bed396b0c2845d14de8b7aac9ee4d3083c48a00c613ed10a254fc3db"
       },
-      "corrected": 44,
+      "corrected": 50,
       "completed": false,
-      "lastCompletedQuestion": 56,
+      "lastCompletedQuestion": 66,
       "totalQuestions": 89,
-      "updatedAt": "2026-12-31T11:42:16.783Z"
+      "updatedAt": "2026-12-31T11:47:59.401Z"
     }
   },
   "pending": {
@@ -1006,10 +1016,42 @@
       "reason": "The passage contains only the subject heading and provides no factual support or the name of the source document; the wording appears to omit or imply “sales invoice.”",
       "candidateAnswer": "D",
       "confidence": 0.72
+    },
+    "[\"accounting\",\"2004\"]:81b8e749-ad27-4306-8123-a8475b8bc1f9": {
+      "subject": "accounting",
+      "year": "2004",
+      "questionId": "81b8e749-ad27-4306-8123-a8475b8bc1f9",
+      "reason": "The passage containing the base figures for the purchases ledger control account was not provided. The answer is deduced logically based on standard accounting treatment of a debit balance in the purchases ledger and the mathematical relationships between the given options.",
+      "candidateAnswer": "A",
+      "confidence": 0.75
+    },
+    "[\"accounting\",\"2004\"]:45553f45-a0db-4398-9c8d-2107b6d2414a": {
+      "subject": "accounting",
+      "year": "2004",
+      "questionId": "45553f45-a0db-4398-9c8d-2107b6d2414a",
+      "reason": "The passage containing the necessary accounting data was not provided, making independent calculation impossible.",
+      "candidateAnswer": "A",
+      "confidence": 0.1
+    },
+    "[\"accounting\",\"2004\"]:0017eeae-44c7-442a-84df-e6593ee26940": {
+      "subject": "accounting",
+      "year": "2004",
+      "questionId": "0017eeae-44c7-442a-84df-e6593ee26940",
+      "reason": "The supplied passage contains no accounting data, figures, or context needed to solve the question. The answer cannot be determined from the provided information.",
+      "candidateAnswer": "A",
+      "confidence": 0.1
+    },
+    "[\"accounting\",\"2004\"]:47a178a1-0f86-4940-bb95-6200fc3c5c1d": {
+      "subject": "accounting",
+      "year": "2004",
+      "questionId": "47a178a1-0f86-4940-bb95-6200fc3c5c1d",
+      "reason": "The passage is completely empty, making it impossible to calculate or verify the beginning inventory amount.",
+      "candidateAnswer": "A",
+      "confidence": 0.1
     }
   },
-  "correctedQuestions": 336,
+  "correctedQuestions": 342,
   "currentSubject": "accounting",
   "currentYear": 2004,
-  "updatedAt": "2026-12-31T11:42:16.783Z"
+  "updatedAt": "2026-12-31T11:47:59.401Z"
 }
