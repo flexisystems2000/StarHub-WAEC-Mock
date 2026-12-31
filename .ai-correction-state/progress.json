@@ -429,13 +429,19 @@
         "6dc94ad2-4a3e-495e-83bd-aa6e4a37dc0b": "14294cbeeca477ce430c3c228e8aced7b92cadd3fb6978526c3396530c9ed0d5",
         "ec26ddc3-6064-408e-a16e-d6d6895f6ed3": "2632a10a673750de8bbceb48623461209004e04647901a7cb7b71b5d864c3bdd",
         "7987a6ba-c606-4266-9a7f-524fa3c0d5ec": "86bf3d1879cab00d93cc11698d88fbc43b78f2707fb478051ac5151b8d72acc1",
-        "5d0c4d25-7b3f-46bd-835e-d155bf1b0c18": "08bbb1c2eba434475d33403d2282d14cb87161c367f6669ddbed4a34757a9102"
+        "5d0c4d25-7b3f-46bd-835e-d155bf1b0c18": "08bbb1c2eba434475d33403d2282d14cb87161c367f6669ddbed4a34757a9102",
+        "8dcfcc6c-7d73-414e-b1f6-bc0f043deff0": "5c6c4f7266d01413261018574f8ac93e3c0eaf55b38beacc81f1d422b422a09b",
+        "67cf3efe-e63a-4c1b-a6f5-b6dd73a84607": "61ffa18ec4a21ed77b08f8de63b2f695067abb9d7a26e4e5e9dca74a073a81f7",
+        "0f4d80a9-bcbe-424b-8547-5b51abafee05": "2b8565b10b282d07c58d06a1c226758fcee6a0057ff5db0afb53bd91de5a8975",
+        "731f5b9b-c0bc-4319-ba22-e3dffba640fb": "378122b706851c8c14147def70d113620f708b3e30e138c925a988f19d252a2c",
+        "2b9be2f5-135f-4afb-9c93-06191360ac3b": "50005f2c7a0cf01b201440febf300d2c534bc3feb587da21613537d9aac26a8e",
+        "543e87b0-75b1-4ccc-b406-caf73f1150b1": "455b414105fa26f375e7447c93bd86ca26e967a28658e5dd491b1a511c52adc1"
       },
-      "corrected": 8,
+      "corrected": 12,
       "completed": false,
-      "lastCompletedQuestion": 10,
+      "lastCompletedQuestion": 16,
       "totalQuestions": 89,
-      "updatedAt": "2026-12-31T06:37:21.080Z"
+      "updatedAt": "2026-12-31T06:44:55.416Z"
     }
   },
   "pending": {
@@ -892,10 +898,22 @@
       "year": "2004",
       "questionId": "21668d85-8a5e-4292-a5c0-be9bdd9944e7",
       "reason": "image_requires_vision"
+    },
+    "[\"accounting\",\"2004\"]:0f4d80a9-bcbe-424b-8547-5b51abafee05": {
+      "subject": "accounting",
+      "year": "2004",
+      "questionId": "0f4d80a9-bcbe-424b-8547-5b51abafee05",
+      "reason": "image_requires_vision"
+    },
+    "[\"accounting\",\"2004\"]:731f5b9b-c0bc-4319-ba22-e3dffba640fb": {
+      "subject": "accounting",
+      "year": "2004",
+      "questionId": "731f5b9b-c0bc-4319-ba22-e3dffba640fb",
+      "reason": "image_requires_vision"
     }
   },
-  "correctedQuestions": 300,
+  "correctedQuestions": 304,
   "currentSubject": "accounting",
   "currentYear": 2004,
-  "updatedAt": "2026-12-31T06:37:21.080Z"
+  "updatedAt": "2026-12-31T06:44:55.416Z"
 }
