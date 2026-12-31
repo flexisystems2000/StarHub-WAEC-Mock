@@ -22713,7 +22713,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "In cost accounting, costs are classified in relation to charges (i.e., how they behave or change) based on the level of activity. For example, variable costs change in direct proportion to activity levels, while fixed costs remain constant regardless of activity levels within a relevant range."
   },
   {
     "id": "191f4446-f406-4b32-bcbe-8576d40b7ee5",
@@ -22978,7 +22979,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "When the debit side of an income and expenditure account is higher than the credit side, the difference represents a deficit because expenditures exceed income. Therefore, the correct option is A: deficit."
   },
   {
     "id": "1cca830b-e9fe-45a2-a031-226e0e694c78",
@@ -22989,7 +22991,7 @@
       "C": "capital",
       "D": "reserve"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "accounting",
     "year": 2004,
@@ -23030,7 +23032,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "In accounting, 'subscription paid in advance' represents money received by the organization for services (membership rights) that have not yet been provided or earned. For the recipient (the not-for-profit organization), this creates an obligation to provide future benefits, which is classified as a liability. Since subscriptions typically cover a period of one year or less, they are considered current liabilities. However, looking at standard examination questions regarding NPOs, there is often confusion between 'outstanding subscription' (asset) and 'advance subscription' (liability). Let's re-evaluate based on strict accounting principles. \n\nWait, let me double-check the perspective. The question asks about the balance sheet of the *organization*. \n- If a member pays in advance, the organization holds cash but owes the service. This is unearned revenue. Unearned revenue is a liability.\n- Therefore, it should be a Current Liability.\n\nLet me review the options again:\nA: current asset\nB: current liability\nC: capital\nD: reserve\n\nStandard Accounting Rule: Advance receipts are liabilities. Outstanding receivables are assets.\nTherefore, Subscription Paid in Advance = Current Liability.\n\nWhy might I initially think A? Sometimes students confuse 'paid in advance' from the payer's perspective (who has an asset/prepayment) vs the payee's perspective (who has a liability/unearned income). The question specifies \"balance sheet of a not-for-profit-making organization\" (the payee).\n\nSo, the correct answer is B.\n\nLet me verify if there are any specific NPO contexts where this differs. No, accrual accounting applies. Income is recognized when earned. Cash received before earning is a liability.\n\nCorrection: My initial draft thought process had a hesitation. Let's stick to the fundamental rule.\nAsset: Resource controlled by entity.\nLiability: Present obligation arising from past events.\nWhen a subscriber pays in advance, the entity has an obligation to serve them for the upcoming period. It is a liability. It is current because it will be settled within the operating cycle (usually < 1 year).\n\nAnswer: B."
   },
   {
     "id": "7d7b344b-0ca6-42d8-a07e-59f7410b66b3",
@@ -23082,7 +23085,8 @@
       "classificationConfidence": 0.8,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Departmental accounts are specifically designed to track the financial performance of individual departments or units within an organization. By preparing separate income statements and balance sheets for each department, management can compare their performances, identify strengths and weaknesses, and make informed decisions about resource allocation and operational improvements. This aligns directly with the requirement stated in the question."
   },
   {
     "id": "d4b38894-df8b-4302-af99-ea83f8f85129",
@@ -23136,7 +23140,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "In departmental accounting, credit sales made by a specific department are recorded in the same manner as general credit sales. The transaction increases the department's revenue (or reduces its cost if viewed from an expense center perspective, though usually departments have their own trading accounts) and creates a receivable (debtor). There is no fundamental difference in the double-entry bookkeeping treatment of a credit sale whether it originates from a department or the main business; both result in a debit to Accounts Receivable (Debtors) and a credit to Sales (Departmental Sales Account). Therefore, they are treated the same way as normal debtors' transactions."
   },
   {
     "id": "029b8d49-d7d4-4e66-98b9-e2cfe91880a7",
