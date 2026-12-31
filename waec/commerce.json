@@ -1,0 +1,4799 @@
+[
+  {
+    "id": "ab2b13ff-584c-4fbf-8c6d-f3bf076baff2",
+    "text": "The major divisions of Commerce are",
+    "options": {
+      "A": "import, export and transport",
+      "B": "trade, communication and warehousing",
+      "C": "trade and auxiliaries to trade",
+      "D": "exchange, consumption and production"
+    },
+    "correctAnswer": "C",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 1990,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 1,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "7e1112e1-70b2-41de-9271-42449d24284b",
+    "text": "Which of the following statements is not true?",
+    "options": {
+      "A": "Commercial services are the life blood of a country economic system",
+      "B": "There cannot occur commercial services until goods have been produced.",
+      "C": "Without commercial services most goods and services will not be produced",
+      "D": "There is no stage of production that does not employ commercial services."
+    },
+    "correctAnswer": "B",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 1990,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 2,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "d034cfa9-2acf-45d7-88aa-00d9751cd5ee",
+    "text": "The three main divisions of production include industrial",
+    "options": {
+      "A": "commercial and banking services",
+      "B": "commercial and services",
+      "C": "transportation and services",
+      "D": "manufacturing and services"
+    },
+    "correctAnswer": "B",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 1990,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 3,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "3a6d2554-6412-4e23-9953-fb7c9b068f7a",
+    "text": "Which of the following is one of the functions of commerce?",
+    "options": {
+      "A": "Manufacturing",
+      "B": "Growing of tomatoes",
+      "C": "Storage of goods",
+      "D": "Construction of Roads"
+    },
+    "correctAnswer": "C",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 1990,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 4,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "c729207f-1472-49c8-8d6c-4075a9d8419f",
+    "text": "Which of the following does not belong to the extractive industry?",
+    "options": {
+      "A": "Farming",
+      "B": "Insuring",
+      "C": "Mining",
+      "D": "Drilling"
+    },
+    "correctAnswer": "B",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 1990,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 5,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "2e96c56e-20e7-4a56-9a84-151e70adb5ac",
+    "text": "The average stock is",
+    "options": {
+      "A": "N=2000",
+      "B": "N=3000",
+      "C": "N=5000",
+      "D": "N=6000"
+    },
+    "correctAnswer": "C",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 1990,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": "Use the information given  to answer question: Opening stock  [ N=1,000], Closing stock  [ N=9,000 ], Purchases  [N=14,000]",
+    "imageUrl": null,
+    "questionNumber": 6,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "bb097d2b-b947-4e83-a01d-06f704317be3",
+    "text": "The cost of goods sold is",
+    "options": {
+      "A": "N=6000",
+      "B": "N=10000",
+      "C": "N=42000",
+      "D": "N=16000"
+    },
+    "correctAnswer": "A",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 1990,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": "Use the information given  to answer question: Opening stock  [ N=1,000], Closing stock  [ N=9,000 ], Purchases  [N=14,000]",
+    "imageUrl": null,
+    "questionNumber": 7,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "2fab8105-9d68-4bde-91bc-e14945081456",
+    "text": "The oldest and commonest form of business in Nigeria is",
+    "options": {
+      "A": "partnership",
+      "B": "the co-operative society",
+      "C": "sole proprietorship",
+      "D": "joint stock venture"
+    },
+    "correctAnswer": "C",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 1990,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 8,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "0968b0e4-1981-413f-8fc9-ab73b69986ff",
+    "text": "If a retailer Mr. Aigbojie buys goods manufactured by Adefila Limited from wholesaler Mrs. Jumai, who will prepare the delivery note?",
+    "options": {
+      "A": "Mr. Aigbojie",
+      "B": "Adefila Limited",
+      "C": "Mr. Jumai",
+      "D": "Mr. Aigbojie and Adefila Limited"
+    },
+    "correctAnswer": "C",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 1990,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 9,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "62352756-f072-4a41-a8ff-d7429dc64126",
+    "text": "Which of the following is not a factor of production?",
+    "options": {
+      "A": "Capital",
+      "B": "land",
+      "C": "Labour",
+      "D": "Staffing"
+    },
+    "correctAnswer": "D",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 1990,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 10,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "05f78068-743d-491b-b713-5ff2a8276ed1",
+    "text": "In which class of occupation would you place a taxi-driver?",
+    "options": {
+      "A": "Extractive",
+      "B": "Indirect services",
+      "C": "Personal services",
+      "D": "Commercial services"
+    },
+    "correctAnswer": "D",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 1990,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 11,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "67754958-841d-4d66-802d-c64e1df45928",
+    "text": "The purpose of issuing a credit note is to",
+    "options": {
+      "A": "correct errors of overcharging",
+      "B": "correct errors of undercharging",
+      "C": "write off  bad debts",
+      "D": "encourage immediate payment"
+    },
+    "correctAnswer": "A",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 1990,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 12,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "2cba0fd7-3abf-4c13-acf6-2c2fb219167d",
+    "text": "The exchange of goods for other goods in home trade is known as",
+    "options": {
+      "A": "entrepot trade",
+      "B": "home trade",
+      "C": "barter trade",
+      "D": "foreign trade"
+    },
+    "correctAnswer": "C",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 1990,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 13,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "083bce8f-3026-4561-acdf-433ad7401ebf",
+    "text": "Which of the following advertising media combines the advantages of sound and motion?",
+    "options": {
+      "A": "Radio",
+      "B": "Neon signs",
+      "C": "Press",
+      "D": "Television"
+    },
+    "correctAnswer": "D",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 1990,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 14,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "5a9cb155-f2f9-449d-a0a8-8a49a67db691",
+    "text": "Which of the following is a form of sales promotion?",
+    "options": {
+      "A": "Promotion through radio",
+      "B": "Advertising by television",
+      "C": "Distributing printed sales literature",
+      "D": "Offering free samples to customers"
+    },
+    "correctAnswer": "D",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 1990,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 15,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "178b9faa-a866-4e95-b70c-23ba0eca15a6",
+    "text": "Which of the following can be defined as trade and aids to trade?",
+    "options": {
+      "A": "Advertising",
+      "B": "Commerce",
+      "C": "Wholesaling",
+      "D": "Retailing"
+    },
+    "correctAnswer": "B",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 2000,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 1,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "06c7f8e7-5529-4583-adc1-bcb6fe36b67b",
+    "text": "Which of the following is not a source of finance to a sole proprietor?",
+    "options": {
+      "A": "Trade Credit",
+      "B": "Overdrafts",
+      "C": "Debentures",
+      "D": "Leasing of equipment"
+    },
+    "correctAnswer": "D",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 2000,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 2,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "47b2d13f-79d8-4ade-a76b-7cc43ea7ab24",
+    "text": "Partners who allow their names to be used in a partnership but do not take part in the management of the business are",
+    "options": {
+      "A": "active partners",
+      "B": "limited partners",
+      "C": "general partners",
+      "D": "nominal partners"
+    },
+    "correctAnswer": "D",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 2000,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 3,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "1a3167d8-b501-46e0-a79f-3da38c18d487",
+    "text": "A private company is one which",
+    "options": {
+      "A": "must publish its audited account",
+      "B": "floats its shares on the stock exchange market",
+      "C": "restricts the rights to transfer its shares",
+      "D": "is owned by a maximum of twenty members merger"
+    },
+    "correctAnswer": "C",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 2000,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 4,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "6a464b98-97ed-4188-bedf-e3d038faeffc",
+    "text": "The coming together of two or more firms at different stages of production is",
+    "options": {
+      "A": "horizontal merger",
+      "B": "vertical merger",
+      "C": "amalgamation",
+      "D": "cartel"
+    },
+    "correctAnswer": "B",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 2000,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 5,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "46fa1f28-7a10-49b8-8fe9-fcfa0c14e5d5",
+    "text": "The total value of fixed and current assets is?",
+    "options": {
+      "A": "working capital",
+      "B": "capital employed",
+      "C": "Fixed capital",
+      "D": "capital owned"
+    },
+    "correctAnswer": "B",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 2000,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 6,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "586c4192-6504-4c35-98e2-955ccc1ea32f",
+    "text": "What is P in the above equation?",
+    "options": {
+      "A": "Purchases returns",
+      "B": "Net Profit",
+      "C": "Sales",
+      "D": "Carriage outwards"
+    },
+    "correctAnswer": "C",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 2000,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": "Use the following equation to answer question   Gross Profit=(Closing stock + P) less (Opening stock + G)",
+    "imageUrl": null,
+    "questionNumber": 7,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "5e0a1b37-d95f-4615-bd92-c483aaa02229",
+    "text": "What is G in the above equation?",
+    "options": {
+      "A": "Sales returns",
+      "B": "Carriage inwards",
+      "C": "Purchases",
+      "D": "Sales"
+    },
+    "correctAnswer": "C",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 2000,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": "Use the following equation to answer question  Gross Profit=(Closing stock + P) less (Opening stock + G)",
+    "imageUrl": null,
+    "questionNumber": 8,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "81346153-44b3-4540-8b81-ea08466d5186",
+    "text": "Which of the following is true about cumulative preference shares?",
+    "options": {
+      "A": "Unpaid dividends are carried forward",
+      "B": "Shareholders can secure capital refund on demand",
+      "C": "Shareholders are entitled to further share of profit",
+      "D": "Dividends are paid into a special account"
+    },
+    "correctAnswer": "A",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 2000,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 9,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "ea3fab64-ee7e-4d49-a1a1-f5a4af0703ac",
+    "text": "A debenture is mortgaged when it is",
+    "options": {
+      "A": "not secured on the assets of a company",
+      "B": "secured on the assets of a company",
+      "C": "irredeemable",
+      "D": "redeemable"
+    },
+    "correctAnswer": "B",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 2000,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 10,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "890bc497-6d65-4a6a-9d26-3a0a70668f3a",
+    "text": "A retail outlet which sells a fairly narrow range of goods with a number of branches in different towns is a",
+    "options": {
+      "A": "supermarket",
+      "B": "mail-order shop",
+      "C": "mobile shop",
+      "D": "multiple shop"
+    },
+    "correctAnswer": "A",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 2000,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 11,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "c24ef09b-3070-41ea-92a0-5e3c751b1e38",
+    "text": "A consignment note is used when",
+    "options": {
+      "A": "goods are wrapped and labeled for easy identification",
+      "B": "goods are dispatched to agents through transporters",
+      "C": "damaged goods are being returned",
+      "D": "there is over-invoicing"
+    },
+    "correctAnswer": "B",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 2000,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 12,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "2c673140-8e5a-4a19-8d10-d4034a34aa0c",
+    "text": "Which of the following is not contained in an advice note?",
+    "options": {
+      "A": "Type of goods",
+      "B": "Price of goods",
+      "C": "Date of dispatch",
+      "D": "Means of dispatch"
+    },
+    "correctAnswer": "D",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 2000,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 13,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "3c568d82-3023-413f-90ba-c28fec4813a7",
+    "text": "A refund of the duty collected on goods imported and processed for re- export is",
+    "options": {
+      "A": "excise duty",
+      "B": "excise draw back",
+      "C": "preferential duty",
+      "D": "value added tax"
+    },
+    "correctAnswer": "B",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 2000,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 14,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "46f1d8ab-542d-4fda-9a10-8e186ac81199",
+    "text": "When a country’s total visible and invisible exports are more than its visible and invisible imports, it has",
+    "options": {
+      "A": "favourable balance of payments",
+      "B": "favourable balance of trade",
+      "C": "unfavourable balance of trade",
+      "D": "unfavourable balance of payments"
+    },
+    "correctAnswer": "A",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 2000,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 15,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "813666ad-f801-4064-a693-4dd58dfaa69d",
+    "text": "Efforts geared towards establishing and maintaining good image for a company is termed",
+    "options": {
+      "A": "human relations",
+      "B": "professional relations",
+      "C": "public relations",
+      "D": "trade relations"
+    },
+    "correctAnswer": "C",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 1990,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 16,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "metadata": {
+      "topic": "marketing-and-advertising",
+      "subtopic": "public-relations",
+      "difficultyScore": 2,
+      "estimatedTime": 20,
+      "tags": [
+        "commerce",
+        "marketing-and-advertising",
+        "public-relations",
+        "marketing-mix",
+        "market-research",
+        "advertising",
+        "sales-promotion",
+        "consumer-protection",
+        "e-commerce"
+      ],
+      "learningObjectives": [
+        "understanding of the structure and functioning of economic institutions – commercial, agricultural, industrial and financial institutions"
+      ],
+      "curriculumAlignment": "COMMERCE-MARKETING-AND-ADVERTISING",
+      "classificationConfidence": 0.9,
+      "needsReview": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "b271f4ca-b91e-465f-beba-677fe133fe86",
+    "text": "Which of the following is sent as a reply to an inquiry?",
+    "options": {
+      "A": "Tender",
+      "B": "Estimate",
+      "C": "Statement",
+      "D": "Quotation"
+    },
+    "correctAnswer": "D",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 1990,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 17,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "metadata": {
+      "topic": "financial-economics",
+      "subtopic": "banking",
+      "difficultyScore": 2,
+      "estimatedTime": 20,
+      "tags": [
+        "commerce",
+        "financial-economics",
+        "banking",
+        "privatization-commercialization"
+      ],
+      "learningObjectives": [
+        "understanding of the structure and functioning of economic institutions – commercial, agricultural, industrial and financial institutions"
+      ],
+      "curriculumAlignment": "WAEC-SS3-ECONOMICS-FINANCIAL-ECONOMICS",
+      "classificationConfidence": 0.5,
+      "needsReview": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "283d3157-25e4-451c-afee-d85c7cf2a53c",
+    "text": "Which of the following statements best describes net profit? The excess of",
+    "options": {
+      "A": "total revenue over total expenditure",
+      "B": "total capital income over expenditure",
+      "C": "sales over purchases",
+      "D": "total capital formation over capital consumption"
+    },
+    "correctAnswer": "A",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 1990,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 18,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "metadata": {
+      "topic": "financial-economics",
+      "subtopic": "public-finance",
+      "difficultyScore": 1,
+      "estimatedTime": 20,
+      "tags": [
+        "commerce",
+        "financial-economics",
+        "public-finance",
+        "privatization-commercialization"
+      ],
+      "learningObjectives": [
+        "understanding of the structure and functioning of economic institutions – commercial, agricultural, industrial and financial institutions"
+      ],
+      "curriculumAlignment": "WAEC-SS3-ECONOMICS-FINANCIAL-ECONOMICS",
+      "classificationConfidence": 0.7,
+      "needsReview": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "6d9075f0-f438-49cb-8d31-99ae13cc3ce7",
+    "text": "A business is in existence primarily to",
+    "options": {
+      "A": "make profit",
+      "B": "provide goods and services",
+      "C": "provide employment",
+      "D": "compete with others in business"
+    },
+    "correctAnswer": "A",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 1990,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 19,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "metadata": {
+      "topic": "business-units",
+      "subtopic": "sole-proprietorship",
+      "difficultyScore": 1,
+      "estimatedTime": 10,
+      "tags": [
+        "commerce",
+        "business-units",
+        "sole-proprietorship",
+        "partnership",
+        "limited-liability-companies",
+        "cooperative-societies",
+        "public-enterprises",
+        "trade-associations",
+        "mergers-and-acquisitions",
+        "privatization-commercialization"
+      ],
+      "learningObjectives": [
+        "understanding of the basis for rational economic decisions"
+      ],
+      "curriculumAlignment": "COMMERCE-BUSINESS-UNITS",
+      "classificationConfidence": 0.7,
+      "needsReview": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "cb5f9d43-e506-410c-a418-9f1fc1e228ad",
+    "text": "A number of shops under one roof is the feature of a",
+    "options": {
+      "A": "supermarket",
+      "B": "chain store",
+      "C": "department store",
+      "D": "mail order business"
+    },
+    "correctAnswer": "C",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 1990,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 20,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "metadata": {
+      "topic": "trade",
+      "subtopic": "retail-trade",
+      "difficultyScore": 1,
+      "estimatedTime": 20,
+      "tags": [
+        "commerce",
+        "trade",
+        "retail-trade",
+        "home-trade",
+        "wholesale-trade",
+        "foreign-trade",
+        "international-trade",
+        "balance-of-trade",
+        "balance-of-payments",
+        "tariffs-quotas",
+        "export-import-procedures",
+        "commodity-exchange"
+      ],
+      "learningObjectives": [
+        "understanding of the basis for rational economic decisions"
+      ],
+      "curriculumAlignment": "COMMERCE-TRADE",
+      "classificationConfidence": 0.9,
+      "needsReview": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "d541af58-e01e-4d44-a0a1-a3a2294f36b0",
+    "text": "An agreement between two parties which will give rise to enforceable rights and obligation is known as",
+    "options": {
+      "A": "a warrant",
+      "B": "a contract",
+      "C": "a consideration",
+      "D": "an offer"
+    },
+    "correctAnswer": "B",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 1990,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 21,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "metadata": {
+      "topic": "political-concepts",
+      "subtopic": null,
+      "difficultyScore": 1,
+      "estimatedTime": 15,
+      "tags": [],
+      "learningObjectives": [],
+      "curriculumAlignment": null,
+      "classificationConfidence": 0.3,
+      "needsReview": true
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "57c5c64d-3f85-40d4-b101-19cb6dee936d",
+    "text": "Auctions and Tenders become binding when they are",
+    "options": {
+      "A": "accepted",
+      "B": "offered",
+      "C": "received",
+      "D": "advertised"
+    },
+    "correctAnswer": "A",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 1990,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 22,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "metadata": {
+      "topic": "microeconomics",
+      "subtopic": "market-structures",
+      "difficultyScore": 1,
+      "estimatedTime": 20,
+      "tags": [
+        "commerce",
+        "microeconomics",
+        "market-structures",
+        "wage-interest-profit-theories"
+      ],
+      "learningObjectives": [
+        "understanding of the basis for rational economic decisions"
+      ],
+      "curriculumAlignment": "WAEC-SS3-ECONOMICS-MICROECONOMICS",
+      "classificationConfidence": 0.7,
+      "needsReview": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "2ce20ae1-f5f4-4d5b-8549-2dc030068396",
+    "text": "The organized efforts of consumers to protect themselves against the unfair practices of businessmen is called",
+    "options": {
+      "A": "strike",
+      "B": "consumerism",
+      "C": "amalgamation",
+      "D": "propaganda"
+    },
+    "correctAnswer": "D",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 1990,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 23,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "metadata": {
+      "topic": "marketing-and-advertising",
+      "subtopic": "consumer-protection",
+      "difficultyScore": 2,
+      "estimatedTime": 20,
+      "tags": [
+        "commerce",
+        "marketing-and-advertising",
+        "consumer-protection",
+        "marketing-mix",
+        "market-research",
+        "advertising",
+        "sales-promotion",
+        "public-relations",
+        "e-commerce"
+      ],
+      "learningObjectives": [
+        "understanding of the basis for rational economic decisions"
+      ],
+      "curriculumAlignment": "COMMERCE-MARKETING-AND-ADVERTISING",
+      "classificationConfidence": 0.9,
+      "needsReview": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "b9634990-8165-4657-880e-04a58b0e116e",
+    "text": "Which of the following is the most suitable means of \ttransporting bulky goods from Lagos to Kaduna? By",
+    "options": {
+      "A": "Train",
+      "B": "Airplane",
+      "C": "Ship",
+      "D": "Lorry"
+    },
+    "correctAnswer": "A",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 1990,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 24,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "metadata": {
+      "topic": "human-geography",
+      "subtopic": null,
+      "difficultyScore": 1,
+      "estimatedTime": 20,
+      "tags": [],
+      "learningObjectives": [],
+      "curriculumAlignment": null,
+      "classificationConfidence": 0.8,
+      "needsReview": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "4b10da17-3090-4571-b449-485c6abb3dcd",
+    "text": "Which of the following is the quickest and accurate means of communication?",
+    "options": {
+      "A": "Telegram",
+      "B": "Express mail",
+      "C": "Courier services",
+      "D": "Telex"
+    },
+    "correctAnswer": "D",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 1990,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 25,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "metadata": {
+      "topic": "transport-and-communications",
+      "subtopic": "communication-services",
+      "difficultyScore": 2,
+      "estimatedTime": 20,
+      "tags": [
+        "commerce",
+        "transport-and-communications",
+        "communication-services",
+        "land-transport",
+        "water-transport",
+        "air-transport",
+        "pipeline-transport",
+        "warehousing",
+        "postal-and-telecommunications",
+        "courier-services"
+      ],
+      "learningObjectives": [
+        "understanding of the basis for rational economic decisions"
+      ],
+      "curriculumAlignment": "COMMERCE-TRANSPORT-AND-COMMUNICATIONS",
+      "classificationConfidence": 0.9,
+      "needsReview": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "fa55205a-50b1-487a-a09c-69629d8e5599",
+    "text": "Which of the following is the safest means of sending a postal order from Lagos to a friend in Jos?",
+    "options": {
+      "A": "Special delivery",
+      "B": "Recorded delivery",
+      "C": "Registered letter",
+      "D": "First class mail"
+    },
+    "correctAnswer": "B",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 1990,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 26,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "metadata": {
+      "topic": "transport-and-communications",
+      "subtopic": "postal-and-telecommunications",
+      "difficultyScore": 2,
+      "estimatedTime": 30,
+      "tags": [
+        "commerce",
+        "transport-and-communications",
+        "postal-and-telecommunications",
+        "land-transport",
+        "water-transport",
+        "air-transport",
+        "pipeline-transport",
+        "warehousing",
+        "communication-services",
+        "courier-services"
+      ],
+      "learningObjectives": [
+        "understanding of the structure and functioning of economic institutions – commercial, agricultural, industrial and financial institutions"
+      ],
+      "curriculumAlignment": "COMMERCE-TRANSPORT-AND-COMMUNICATIONS",
+      "classificationConfidence": 0.9,
+      "needsReview": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "e6576711-cae1-44e3-b8cf-c5597814ced2",
+    "text": "One of the objectives of the indigenization programme of the Federal Government of Nigeria is to",
+    "options": {
+      "A": "encourage the use of local raw materials",
+      "B": "expel all foreigners from Nigeria",
+      "C": "make Nigerian businessmen very rich",
+      "D": "maximize local retention of profits"
+    },
+    "correctAnswer": "D",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 1990,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 27,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "metadata": {
+      "topic": "development-economics",
+      "subtopic": "nigeria-economy",
+      "difficultyScore": 2,
+      "estimatedTime": 30,
+      "tags": [
+        "commerce",
+        "development-economics",
+        "nigeria-economy",
+        "oil-and-non-oil-sectors"
+      ],
+      "learningObjectives": [
+        "ability to explain the basis and structure of the West African economy, including the roles of agriculture, industry and mining and their contributions to the national income"
+      ],
+      "curriculumAlignment": "WAEC-SS3-ECONOMICS-DEVELOPMENT-ECONOMICS",
+      "classificationConfidence": 0.8,
+      "needsReview": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "33199e0c-894f-4f35-a429-b7c1b35b8566",
+    "text": "The law which stipulates that labels should give an accurate account of a product is the",
+    "options": {
+      "A": "price control act",
+      "B": "consumer credit act",
+      "C": "trade description act",
+      "D": "hire purchase act"
+    },
+    "correctAnswer": "C",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 1990,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 28,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "metadata": {
+      "topic": "business-law-and-environment",
+      "subtopic": "contract-law",
+      "difficultyScore": 1,
+      "estimatedTime": 20,
+      "tags": [
+        "commerce",
+        "business-law-and-environment",
+        "contract-law",
+        "agency",
+        "sale-of-goods",
+        "hire-purchase",
+        "intellectual-property",
+        "business-regulation",
+        "social-responsibility",
+        "national-economic-grouping",
+        "ecowas"
+      ],
+      "learningObjectives": [
+        "understanding of the basis for rational economic decisions"
+      ],
+      "curriculumAlignment": "COMMERCE-BUSINESS-LAW-AND-ENVIRONMENT",
+      "classificationConfidence": 0.8,
+      "needsReview": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "6f1cb971-2ac9-42ec-acb5-55264592ba11",
+    "text": "Which of the following is not an essential of a contract?",
+    "options": {
+      "A": "Offer and acceptance",
+      "B": "Intention to create legal relations",
+      "C": "All contracts written out",
+      "D": "Legality of object"
+    },
+    "correctAnswer": "C",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 1990,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 29,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "metadata": {
+      "topic": "political-concepts",
+      "subtopic": null,
+      "difficultyScore": 2,
+      "estimatedTime": 30,
+      "tags": [],
+      "learningObjectives": [],
+      "curriculumAlignment": null,
+      "classificationConfidence": 0.2,
+      "needsReview": true
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "5c8a5a20-67d1-4b85-93d6-87411235fbbc",
+    "text": "One advantage of personal selling is",
+    "options": {
+      "A": "low cost",
+      "B": "immediate feedback",
+      "C": "the appeal to many people at a time",
+      "D": "self service"
+    },
+    "correctAnswer": "B",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 1990,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 30,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "metadata": {
+      "topic": "microeconomics",
+      "subtopic": "consumer-theory",
+      "difficultyScore": 1,
+      "estimatedTime": 20,
+      "tags": [
+        "commerce",
+        "microeconomics",
+        "consumer-theory",
+        "wage-interest-profit-theories"
+      ],
+      "learningObjectives": [
+        "understanding of the basis for rational economic decisions"
+      ],
+      "curriculumAlignment": "WAEC-SS3-ECONOMICS-MICROECONOMICS",
+      "classificationConfidence": 0.7,
+      "needsReview": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "d075bcb5-9990-422a-96a0-85d3d0be58cc",
+    "text": "Charges paid by a ship for staying at a port beyond agreed sailing time is called",
+    "options": {
+      "A": "profit",
+      "B": "interest",
+      "C": "holding",
+      "D": "demurrage"
+    },
+    "correctAnswer": "D",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 1990,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 31,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "metadata": {
+      "topic": "transport-and-communications",
+      "subtopic": "water-transport",
+      "difficultyScore": 1,
+      "estimatedTime": 15,
+      "tags": [
+        "commerce",
+        "transport-and-communications",
+        "water-transport",
+        "land-transport",
+        "air-transport",
+        "pipeline-transport",
+        "warehousing",
+        "communication-services",
+        "postal-and-telecommunications",
+        "courier-services"
+      ],
+      "learningObjectives": [
+        "understanding of the basis for rational economic decisions"
+      ],
+      "curriculumAlignment": "COMMERCE-TRANSPORT-AND-COMMUNICATIONS",
+      "classificationConfidence": 0.9,
+      "needsReview": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "bab9cb5f-5a1d-465a-9b51-1c2233087f96",
+    "text": "Entrepot Trade refers to",
+    "options": {
+      "A": "importing for domestic consumption",
+      "B": "importing for industrial use",
+      "C": "importing for government concerns",
+      "D": "importing for re-export"
+    },
+    "correctAnswer": "D",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 1990,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 32,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "metadata": {
+      "topic": "international-trade",
+      "subtopic": "trade-theories",
+      "difficultyScore": 1,
+      "estimatedTime": 20,
+      "tags": [
+        "commerce",
+        "international-trade",
+        "trade-theories",
+        "international-economic-organizations"
+      ],
+      "learningObjectives": [
+        "ability to follow the role and status of the West African countries in international economic relationships"
+      ],
+      "curriculumAlignment": "WAEC-SS3-ECONOMICS-INTERNATIONAL-TRADE",
+      "classificationConfidence": 0.8,
+      "needsReview": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "1418a02c-ced4-4917-954b-815fbf6086f4",
+    "text": "Which of the following could account for a favourable balance of payment?",
+    "options": {
+      "A": "High capital repayments",
+      "B": "high debt service repayment",
+      "C": "higher imports than exports",
+      "D": "Higher exports than imports"
+    },
+    "correctAnswer": "D",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 1990,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 33,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "metadata": {
+      "topic": "trade",
+      "subtopic": "balance-of-payments",
+      "difficultyScore": 3,
+      "estimatedTime": 60,
+      "tags": [
+        "commerce",
+        "trade",
+        "balance-of-payments",
+        "home-trade",
+        "retail-trade",
+        "wholesale-trade",
+        "foreign-trade",
+        "international-trade",
+        "balance-of-trade",
+        "tariffs-quotas",
+        "export-import-procedures",
+        "commodity-exchange"
+      ],
+      "learningObjectives": [
+        "ability to follow the role and status of the West African countries in international economic relationships"
+      ],
+      "curriculumAlignment": "COMMERCE-TRADE",
+      "classificationConfidence": 0.9,
+      "needsReview": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "805d48f0-7542-48db-9d9b-db416ce07632",
+    "text": "Which of the following is not part of the facilities provided by the Nigerian Ports Authority?",
+    "options": {
+      "A": "Dredging",
+      "B": "Warehousing",
+      "C": "Collection of customs duties",
+      "D": "Loading and off-loading of cargoes"
+    },
+    "correctAnswer": "C",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 1990,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 34,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "metadata": {
+      "topic": "international-trade",
+      "subtopic": "nigeria-geography",
+      "difficultyScore": 2,
+      "estimatedTime": 20,
+      "tags": [
+        "commerce",
+        "international-trade",
+        "nigeria-geography",
+        "international-economic-organizations"
+      ],
+      "learningObjectives": [
+        "ability to follow the role and status of the West African countries in international economic relationships"
+      ],
+      "curriculumAlignment": "WAEC-SS3-ECONOMICS-INTERNATIONAL-TRADE",
+      "classificationConfidence": 0.6,
+      "needsReview": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "ee2dbe98-e99f-41c7-89e4-3c4105173869",
+    "text": "The main purpose of branding is to",
+    "options": {
+      "A": "increase the quantity of goods demanded",
+      "B": "differentiate goods from other similar goods made by other producers",
+      "C": "increase the selling price of goods",
+      "D": "enhance turnover of goods"
+    },
+    "correctAnswer": "B",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 1990,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 35,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "metadata": {
+      "topic": "marketing-and-advertising",
+      "subtopic": "branding",
+      "difficultyScore": 2,
+      "estimatedTime": 30,
+      "tags": [
+        "commerce",
+        "marketing-and-advertising",
+        "branding",
+        "marketing-mix",
+        "market-research",
+        "advertising",
+        "sales-promotion",
+        "consumer-protection",
+        "public-relations",
+        "e-commerce"
+      ],
+      "learningObjectives": [
+        "understanding of the basis for rational economic decisions"
+      ],
+      "curriculumAlignment": "COMMERCE-MARKETING-AND-ADVERTISING",
+      "classificationConfidence": 0.9,
+      "needsReview": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "e52e8532-03b2-44e2-b78e-fcf772791d36",
+    "text": "An individual who makes the final use of goods and services provided by a firm is the",
+    "options": {
+      "A": "manufacturer",
+      "B": "wholesaler",
+      "C": "consumer",
+      "D": "retailer"
+    },
+    "correctAnswer": "C",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 1990,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 36,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "metadata": {
+      "topic": "microeconomics",
+      "subtopic": "consumer-theory",
+      "difficultyScore": 1,
+      "estimatedTime": 10,
+      "tags": [
+        "commerce",
+        "microeconomics",
+        "consumer-theory",
+        "wage-interest-profit-theories"
+      ],
+      "learningObjectives": [
+        "understanding of the basis for rational economic decisions"
+      ],
+      "curriculumAlignment": "WAEC-SS3-ECONOMICS-MICROECONOMICS",
+      "classificationConfidence": 0.9,
+      "needsReview": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "4c979072-3283-44bd-8a9e-6d967334e8d9",
+    "text": "The Organization of Petroleum Exporting Countries (OPEC) is an example of a",
+    "options": {
+      "A": "cartel",
+      "B": "trust",
+      "C": "holding company",
+      "D": "consortium"
+    },
+    "correctAnswer": "A",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 1990,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 37,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "metadata": {
+      "topic": "international-trade",
+      "subtopic": "trade-theories",
+      "difficultyScore": 1,
+      "estimatedTime": 15,
+      "tags": [
+        "commerce",
+        "international-trade",
+        "trade-theories",
+        "international-economic-organizations"
+      ],
+      "learningObjectives": [
+        "ability to follow the role and status of the West African countries in international economic relationships"
+      ],
+      "curriculumAlignment": "WAEC-SS3-ECONOMICS-INTERNATIONAL-TRADE",
+      "classificationConfidence": 0.8,
+      "needsReview": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "065f08d3-ca58-4201-ac9a-717b46d0e34e",
+    "text": "When a business is insolvent it may result in",
+    "options": {
+      "A": "incorporation",
+      "B": "recuperation",
+      "C": "liquidation",
+      "D": "restoration"
+    },
+    "correctAnswer": "C",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 1990,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 38,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "metadata": {
+      "topic": "financial-economics",
+      "subtopic": "banking",
+      "difficultyScore": 1,
+      "estimatedTime": 20,
+      "tags": [
+        "commerce",
+        "financial-economics",
+        "banking",
+        "privatization-commercialization"
+      ],
+      "learningObjectives": [
+        "understanding of the structure and functioning of economic institutions – commercial, agricultural, industrial and financial institutions"
+      ],
+      "curriculumAlignment": "WAEC-SS3-ECONOMICS-FINANCIAL-ECONOMICS",
+      "classificationConfidence": 0.6,
+      "needsReview": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "d5283770-9d8e-4e75-b324-fcd59db5bf84",
+    "text": "In insurance the term Uberrimaefidei stands for",
+    "options": {
+      "A": "utmost good faith",
+      "B": "subrogation",
+      "C": "insurable interest",
+      "D": "indemnity against loss"
+    },
+    "correctAnswer": "A",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 1990,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 39,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "metadata": {
+      "topic": "financial-economics",
+      "subtopic": "insurance",
+      "difficultyScore": 1,
+      "estimatedTime": 15,
+      "tags": [
+        "commerce",
+        "financial-economics",
+        "insurance",
+        "privatization-commercialization"
+      ],
+      "learningObjectives": [
+        "understanding of the structure and functioning of economic institutions – commercial, agricultural, industrial and financial institutions"
+      ],
+      "curriculumAlignment": "WAEC-SS3-ECONOMICS-FINANCIAL-ECONOMICS",
+      "classificationConfidence": 0.9,
+      "needsReview": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "564313c8-d20c-4f1a-be3d-33c390fa7651",
+    "text": "Fidelity guarantee is an insurance cover against loss arising from",
+    "options": {
+      "A": "trade debts",
+      "B": "personal accidents",
+      "C": "dishonest staff",
+      "D": "fire disaster"
+    },
+    "correctAnswer": "C",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 1990,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 40,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "metadata": {
+      "topic": "financial-economics",
+      "subtopic": "insurance",
+      "difficultyScore": 2,
+      "estimatedTime": 20,
+      "tags": [
+        "commerce",
+        "financial-economics",
+        "insurance",
+        "privatization-commercialization"
+      ],
+      "learningObjectives": [
+        "understanding of the structure and functioning of economic institutions – commercial, agricultural, industrial and financial institutions"
+      ],
+      "curriculumAlignment": "WAEC-SS3-ECONOMICS-FINANCIAL-ECONOMICS",
+      "classificationConfidence": 0.8,
+      "needsReview": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "535baee0-30d3-434f-918b-f069b960cd33",
+    "text": "Which of the following is a type of marine insurance?",
+    "options": {
+      "A": "Endowment",
+      "B": "Freight",
+      "C": "Accident",
+      "D": "Fidelity"
+    },
+    "correctAnswer": "B",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 1990,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 41,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "metadata": {
+      "topic": "financial-economics",
+      "subtopic": "insurance",
+      "difficultyScore": 1,
+      "estimatedTime": 15,
+      "tags": [
+        "commerce",
+        "financial-economics",
+        "insurance",
+        "privatization-commercialization"
+      ],
+      "learningObjectives": [
+        "understanding of the structure and functioning of economic institutions – commercial, agricultural, industrial and financial institutions"
+      ],
+      "curriculumAlignment": "WAEC-SS3-ECONOMICS-FINANCIAL-ECONOMICS",
+      "classificationConfidence": 0.9,
+      "needsReview": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "43931f70-0de1-4021-985f-3a361024e8d8",
+    "text": "The word Ltd written after the name of a company means that",
+    "options": {
+      "A": "the individual member’s capital is limited",
+      "B": "the total sum of the company’s capital is limited",
+      "C": "members are liable to the extent of their holding",
+      "D": "company’s location is limited"
+    },
+    "correctAnswer": "C",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 1990,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 42,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "metadata": {
+      "topic": "business-units",
+      "subtopic": "limited-liability-companies",
+      "difficultyScore": 2,
+      "estimatedTime": 20,
+      "tags": [
+        "commerce",
+        "business-units",
+        "limited-liability-companies",
+        "sole-proprietorship",
+        "partnership",
+        "cooperative-societies",
+        "public-enterprises",
+        "trade-associations",
+        "mergers-and-acquisitions",
+        "privatization-commercialization"
+      ],
+      "learningObjectives": [
+        "Final accounts of company for internal use only and interpretation of accounts using simple ratios."
+      ],
+      "curriculumAlignment": "COMMERCE-BUSINESS-UNITS",
+      "classificationConfidence": 0.9,
+      "needsReview": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "bb2f8ce8-66fb-457a-b306-7345e3fe7e96",
+    "text": "Which of the following is a public corporation? The",
+    "options": {
+      "A": "Nigeria Breweries Limited",
+      "B": "Nigerian Ports Authority",
+      "C": "Lagos Chamber of Commerce",
+      "D": "Nigerian Bottling Company"
+    },
+    "correctAnswer": "B",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 1990,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 43,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "metadata": {
+      "topic": "business-units",
+      "subtopic": "public-enterprises",
+      "difficultyScore": 1,
+      "estimatedTime": 20,
+      "tags": [
+        "commerce",
+        "business-units",
+        "public-enterprises",
+        "sole-proprietorship",
+        "partnership",
+        "limited-liability-companies",
+        "cooperative-societies",
+        "trade-associations",
+        "mergers-and-acquisitions",
+        "privatization-commercialization"
+      ],
+      "learningObjectives": [
+        "understanding of the basis for rational economic decisions"
+      ],
+      "curriculumAlignment": "COMMERCE-BUSINESS-UNITS",
+      "classificationConfidence": 0.9,
+      "needsReview": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "d96e4556-0288-4982-8f59-50532eb3e9c0",
+    "text": "Which of the following is not required in a Memorandum of Association? The",
+    "options": {
+      "A": "name of the company",
+      "B": "location of the company",
+      "C": "names of the Board of Directors",
+      "D": "limitation of member’s liability"
+    },
+    "correctAnswer": "C",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 1990,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 44,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "metadata": {
+      "topic": "company-accounts",
+      "subtopic": "limited-liability",
+      "difficultyScore": 2,
+      "estimatedTime": 20,
+      "tags": [
+        "commerce",
+        "company-accounts",
+        "limited-liability",
+        "published-accounts"
+      ],
+      "learningObjectives": [
+        "Final accounts of company for internal use only and interpretation of accounts using simple ratios."
+      ],
+      "curriculumAlignment": "WAEC-SS3-ACCOUNTING-COMPANY-ACCOUNTS",
+      "classificationConfidence": 0.9,
+      "needsReview": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "9501d6ca-25a9-4c92-a338-132f65e2b0c0",
+    "text": "The amount paid by the insurance company to the insured upon giving up his policy is called",
+    "options": {
+      "A": "Surrender value",
+      "B": "cash bonus",
+      "C": "assured sum",
+      "D": "dividend"
+    },
+    "correctAnswer": "A",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 1990,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 45,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "metadata": {
+      "topic": "financial-economics",
+      "subtopic": "insurance",
+      "difficultyScore": 1,
+      "estimatedTime": 15,
+      "tags": [
+        "commerce",
+        "financial-economics",
+        "insurance",
+        "privatization-commercialization"
+      ],
+      "learningObjectives": [
+        "understanding of the structure and functioning of economic institutions – commercial, agricultural, industrial and financial institutions"
+      ],
+      "curriculumAlignment": "WAEC-SS3-ECONOMICS-FINANCIAL-ECONOMICS",
+      "classificationConfidence": 0.9,
+      "needsReview": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "f1d212e8-00f5-4d04-aeed-0cca8d68d2ca",
+    "text": "The amount paid by the assured to the insurer is called",
+    "options": {
+      "A": "interest",
+      "B": "premium",
+      "C": "dividend",
+      "D": "indemnity"
+    },
+    "correctAnswer": "B",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 1990,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 46,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "metadata": {
+      "topic": "financial-economics",
+      "subtopic": "insurance",
+      "difficultyScore": 1,
+      "estimatedTime": 10,
+      "tags": [
+        "commerce",
+        "financial-economics",
+        "insurance",
+        "privatization-commercialization"
+      ],
+      "learningObjectives": [
+        "understanding of the structure and functioning of economic institutions – commercial, agricultural, industrial and financial institutions"
+      ],
+      "curriculumAlignment": "WAEC-SS3-ECONOMICS-FINANCIAL-ECONOMICS",
+      "classificationConfidence": 0.9,
+      "needsReview": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "75ec1938-9556-412f-8084-e1b4f866ead1",
+    "text": "With the exception of life assurance and personal accident insurance, contracts of insurance are contracts of",
+    "options": {
+      "A": "premium",
+      "B": "indemnity",
+      "C": "proximate cause",
+      "D": "utmost good faith"
+    },
+    "correctAnswer": "B",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 1990,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 47,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "metadata": {
+      "topic": "financial-economics",
+      "subtopic": "insurance",
+      "difficultyScore": 1,
+      "estimatedTime": 20,
+      "tags": [
+        "commerce",
+        "financial-economics",
+        "insurance",
+        "privatization-commercialization"
+      ],
+      "learningObjectives": [
+        "understanding of the structure and functioning of economic institutions – commercial, agricultural, industrial and financial institutions"
+      ],
+      "curriculumAlignment": "WAEC-SS3-ECONOMICS-FINANCIAL-ECONOMICS",
+      "classificationConfidence": 0.9,
+      "needsReview": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "0621191a-4f49-471b-a0f6-b4f475d86253",
+    "text": "An author’s exclusive right to published and unpublished works is known as",
+    "options": {
+      "A": "patent right",
+      "B": "fundamental human right",
+      "C": "copyright",
+      "D": "authorship"
+    },
+    "correctAnswer": "C",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 1990,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 48,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "metadata": {
+      "topic": "business-law-and-environment",
+      "subtopic": "intellectual-property",
+      "difficultyScore": 1,
+      "estimatedTime": 15,
+      "tags": [
+        "commerce",
+        "business-law-and-environment",
+        "intellectual-property",
+        "contract-law",
+        "agency",
+        "sale-of-goods",
+        "hire-purchase",
+        "business-regulation",
+        "social-responsibility",
+        "national-economic-grouping",
+        "ecowas"
+      ],
+      "learningObjectives": [
+        "understanding of the structure and functioning of economic institutions – commercial, agricultural, industrial and financial institutions"
+      ],
+      "curriculumAlignment": "COMMERCE-BUSINESS-LAW-AND-ENVIRONMENT",
+      "classificationConfidence": 0.9,
+      "needsReview": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "31b345b2-01e8-4b85-abe0-d40e9589df8b",
+    "text": "Which of the following is not a function of a retailer?",
+    "options": {
+      "A": "Supplying goods to final consumers",
+      "B": "Bulk breaking",
+      "C": "Giving information to the wholesaler",
+      "D": "Branding and packaging of goods"
+    },
+    "correctAnswer": "D",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 2000,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 16,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "metadata": {
+      "topic": "microeconomics",
+      "subtopic": "consumer-theory",
+      "difficultyScore": 2,
+      "estimatedTime": 30,
+      "tags": [
+        "commerce",
+        "microeconomics",
+        "consumer-theory",
+        "wage-interest-profit-theories"
+      ],
+      "learningObjectives": [
+        "understanding of the basis for rational economic decisions"
+      ],
+      "curriculumAlignment": "WAEC-SS3-ECONOMICS-MICROECONOMICS",
+      "classificationConfidence": 0.7,
+      "needsReview": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "d5a47a08-5fc6-467a-b3bd-2ca9381522e7",
+    "text": "A merchant who wishes to order goods from a foreign country sends",
+    "options": {
+      "A": "an invoice",
+      "B": "an indent",
+      "C": "an advice note",
+      "D": "a credit note"
+    },
+    "correctAnswer": "B",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 2000,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 17,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "metadata": {
+      "topic": "international-trade",
+      "subtopic": "trade-theories",
+      "difficultyScore": 1,
+      "estimatedTime": 20,
+      "tags": [
+        "commerce",
+        "international-trade",
+        "trade-theories",
+        "international-economic-organizations"
+      ],
+      "learningObjectives": [
+        "ability to follow the role and status of the West African countries in international economic relationships"
+      ],
+      "curriculumAlignment": "WAEC-SS3-ECONOMICS-INTERNATIONAL-TRADE",
+      "classificationConfidence": 0.6,
+      "needsReview": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "7b8a5325-381e-4875-896e-6b67f457bc37",
+    "text": "The production of goods in anticipation of demand is \tpossible because of the existence of",
+    "options": {
+      "A": "Packaging",
+      "B": "advertising",
+      "C": "warehousing",
+      "D": "branding"
+    },
+    "correctAnswer": "C",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 2000,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 18,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "metadata": {
+      "topic": "transport-and-communications",
+      "subtopic": "warehousing",
+      "difficultyScore": 2,
+      "estimatedTime": 20,
+      "tags": [
+        "commerce",
+        "transport-and-communications",
+        "warehousing",
+        "land-transport",
+        "water-transport",
+        "air-transport",
+        "pipeline-transport",
+        "communication-services",
+        "postal-and-telecommunications",
+        "courier-services"
+      ],
+      "learningObjectives": [
+        "understanding of the basis for rational economic decisions"
+      ],
+      "curriculumAlignment": "COMMERCE-TRANSPORT-AND-COMMUNICATIONS",
+      "classificationConfidence": 0.9,
+      "needsReview": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "0e929ede-05b5-4d2e-b8ab-6ba364049308",
+    "text": "Which of the following is sent in reply to a letter of enquiry?",
+    "options": {
+      "A": "Quotation",
+      "B": "Order",
+      "C": "Consumer invoice",
+      "D": "Advice note"
+    },
+    "correctAnswer": "B",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 2000,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 19,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "metadata": {
+      "topic": "financial-economics",
+      "subtopic": "banking",
+      "difficultyScore": 2,
+      "estimatedTime": 20,
+      "tags": [
+        "commerce",
+        "financial-economics",
+        "banking",
+        "privatization-commercialization"
+      ],
+      "learningObjectives": [
+        "understanding of the structure and functioning of economic institutions – commercial, agricultural, industrial and financial institutions"
+      ],
+      "curriculumAlignment": "WAEC-SS3-ECONOMICS-FINANCIAL-ECONOMICS",
+      "classificationConfidence": 0.4,
+      "needsReview": true
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "6e64aaf1-03a0-4abd-ada0-4c7c9f7a1a8c",
+    "text": "The abbreviated phrase E & OE is usually printed on",
+    "options": {
+      "A": "an invoice",
+      "B": "a cheque",
+      "C": "a delivery note",
+      "D": "a debit note"
+    },
+    "correctAnswer": "A",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 2000,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 20,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "metadata": {
+      "topic": "financial-economics",
+      "subtopic": "banking",
+      "difficultyScore": 1,
+      "estimatedTime": 20,
+      "tags": [
+        "commerce",
+        "financial-economics",
+        "banking",
+        "privatization-commercialization"
+      ],
+      "learningObjectives": [
+        "understanding of the structure and functioning of economic institutions – commercial, agricultural, industrial and financial institutions"
+      ],
+      "curriculumAlignment": "WAEC-SS3-ECONOMICS-FINANCIAL-ECONOMICS",
+      "classificationConfidence": 0.4,
+      "needsReview": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "a4da5dd2-711f-472e-866c-a5fefb8af2a7",
+    "text": "Which of the following refers to a price reduction based on the size of order?",
+    "options": {
+      "A": "Cash discount",
+      "B": "Trade discount",
+      "C": "Seasonal discount",
+      "D": "Cash on delivery"
+    },
+    "correctAnswer": "B",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 2000,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 21,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "metadata": {
+      "topic": "marketing-and-advertising",
+      "subtopic": null,
+      "difficultyScore": 2,
+      "estimatedTime": 20,
+      "tags": [
+        "commerce",
+        "marketing-and-advertising",
+        "marketing-mix",
+        "market-research",
+        "advertising",
+        "sales-promotion",
+        "consumer-protection",
+        "public-relations",
+        "e-commerce"
+      ],
+      "learningObjectives": [
+        "understanding of the basis for rational economic decisions"
+      ],
+      "curriculumAlignment": "COMMERCE-MARKETING-AND-ADVERTISING",
+      "classificationConfidence": 0.8,
+      "needsReview": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "392a6d22-70e9-4e8d-b906-47831ed2b24b",
+    "text": "Which of the following is not a means of payment in foreign trade?",
+    "options": {
+      "A": "Telegraphic money order",
+      "B": "Specially crossed cheque",
+      "C": "Letters of credit",
+      "D": "Debit transfer"
+    },
+    "correctAnswer": "B",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 2000,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 22,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "metadata": {
+      "topic": "international-trade",
+      "subtopic": "trade-theories",
+      "difficultyScore": 2,
+      "estimatedTime": 20,
+      "tags": [
+        "commerce",
+        "international-trade",
+        "trade-theories",
+        "international-economic-organizations"
+      ],
+      "learningObjectives": [
+        "ability to follow the role and status of the West African countries in international economic relationships"
+      ],
+      "curriculumAlignment": "WAEC-SS3-ECONOMICS-INTERNATIONAL-TRADE",
+      "classificationConfidence": 0.7,
+      "needsReview": true
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "16a420c8-0e0a-4dc0-ba3a-690acb600964",
+    "text": "A bill of exchange on maturity is allowed",
+    "options": {
+      "A": "seven days of grace",
+      "B": "five days of grace",
+      "C": "four days of grace",
+      "D": "three days of grace"
+    },
+    "correctAnswer": "A",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 2000,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 23,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "metadata": {
+      "topic": "financial-economics",
+      "subtopic": "banking",
+      "difficultyScore": 1,
+      "estimatedTime": 20,
+      "tags": [
+        "commerce",
+        "financial-economics",
+        "banking",
+        "privatization-commercialization"
+      ],
+      "learningObjectives": [
+        "understanding of the structure and functioning of economic institutions – commercial, agricultural, industrial and financial institutions"
+      ],
+      "curriculumAlignment": "WAEC-SS3-ECONOMICS-FINANCIAL-ECONOMICS",
+      "classificationConfidence": 0.7,
+      "needsReview": true
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "d8cdfd39-6fe5-4887-ad59-f41b716501c1",
+    "text": "Which of the following is not a financial institution?",
+    "options": {
+      "A": "Commodity Board",
+      "B": "Insurance company",
+      "C": "Clearing house",
+      "D": "Stock exchange"
+    },
+    "correctAnswer": "A",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 2000,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 24,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "metadata": {
+      "topic": "financial-economics",
+      "subtopic": "banking",
+      "difficultyScore": 1,
+      "estimatedTime": 20,
+      "tags": [
+        "commerce",
+        "financial-economics",
+        "banking",
+        "privatization-commercialization"
+      ],
+      "learningObjectives": [
+        "understanding of the structure and functioning of economic institutions – commercial, agricultural, industrial and financial institutions"
+      ],
+      "curriculumAlignment": "WAEC-SS3-ECONOMICS-FINANCIAL-ECONOMICS",
+      "classificationConfidence": 0.8,
+      "needsReview": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "f661c2bc-b101-4699-8930-6fd311818448",
+    "text": "When a customer writes a cheque in his own name and withdraws cash with it from his account he is both the",
+    "options": {
+      "A": "drawee and the payee",
+      "B": "drawer and the payer",
+      "C": "drawee and the drawer",
+      "D": "drawer and the payee"
+    },
+    "correctAnswer": "C",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 2000,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 25,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "metadata": {
+      "topic": "finance-and-banking",
+      "subtopic": "banking",
+      "difficultyScore": 2,
+      "estimatedTime": 30,
+      "tags": [
+        "commerce",
+        "finance-and-banking",
+        "banking",
+        "money",
+        "central-bank",
+        "commercial-banks",
+        "capital-market",
+        "stock-exchange",
+        "money-market",
+        "credit",
+        "financial-institutions"
+      ],
+      "learningObjectives": [
+        "Bank Reconciliation Statements."
+      ],
+      "curriculumAlignment": "COMMERCE-FINANCE-AND-BANKING",
+      "classificationConfidence": 0.9,
+      "needsReview": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "2666bdd5-ee7c-4ea5-92c1-3efda5c947ca",
+    "text": "Which of the following is a means of payment through the post office?",
+    "options": {
+      "A": "Standing Order",
+      "B": "Promissory note",
+      "C": "Money order",
+      "D": "Telegraphic transfer"
+    },
+    "correctAnswer": "C",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 2000,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 26,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "metadata": {
+      "topic": "transport-and-communications",
+      "subtopic": "postal-and-telecommunications",
+      "difficultyScore": 1,
+      "estimatedTime": 20,
+      "tags": [
+        "commerce",
+        "transport-and-communications",
+        "postal-and-telecommunications",
+        "land-transport",
+        "water-transport",
+        "air-transport",
+        "pipeline-transport",
+        "warehousing",
+        "communication-services",
+        "courier-services"
+      ],
+      "learningObjectives": [
+        "understanding of the structure and functioning of economic institutions – commercial, agricultural, industrial and financial institutions"
+      ],
+      "curriculumAlignment": "COMMERCE-TRANSPORT-AND-COMMUNICATIONS",
+      "classificationConfidence": 0.9,
+      "needsReview": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "6b138a36-4424-4064-97d7-dc18c3c37b23",
+    "text": "Which of the following encourages people to save towards owning a house?",
+    "options": {
+      "A": "Merchant bank",
+      "B": "Development bank",
+      "C": "Mortgage bank",
+      "D": "Commercial bank"
+    },
+    "correctAnswer": "C",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 2000,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 27,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "metadata": {
+      "topic": "financial-economics",
+      "subtopic": "banking",
+      "difficultyScore": 2,
+      "estimatedTime": 20,
+      "tags": [
+        "commerce",
+        "financial-economics",
+        "banking",
+        "privatization-commercialization"
+      ],
+      "learningObjectives": [
+        "understanding of the structure and functioning of economic institutions – commercial, agricultural, industrial and financial institutions"
+      ],
+      "curriculumAlignment": "WAEC-SS3-ECONOMICS-FINANCIAL-ECONOMICS",
+      "classificationConfidence": 0.8,
+      "needsReview": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "1ddff19b-008c-4aff-a20a-71bbb4f8165c",
+    "text": "Which of the following services is not rendered by commercial banks?",
+    "options": {
+      "A": "Business advice",
+      "B": "Currency notes issue",
+      "C": "Accepting deposits",
+      "D": "Credit transfer"
+    },
+    "correctAnswer": "B",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 2000,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 28,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "metadata": {
+      "topic": "financial-economics",
+      "subtopic": "banking",
+      "difficultyScore": 1,
+      "estimatedTime": 20,
+      "tags": [
+        "commerce",
+        "financial-economics",
+        "banking",
+        "privatization-commercialization"
+      ],
+      "learningObjectives": [
+        "understanding of the structure and functioning of economic institutions – commercial, agricultural, industrial and financial institutions"
+      ],
+      "curriculumAlignment": "WAEC-SS3-ECONOMICS-FINANCIAL-ECONOMICS",
+      "classificationConfidence": 0.9,
+      "needsReview": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "92501e66-df7f-409c-93f0-333d287785da",
+    "text": "A retirement insurance policy which enables the assured to receive income for a specific period is",
+    "options": {
+      "A": "annuity",
+      "B": "endowment",
+      "C": "whole life",
+      "D": "fidelity guarantee"
+    },
+    "correctAnswer": "A",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 2000,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 29,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "metadata": {
+      "topic": "financial-economics",
+      "subtopic": "insurance",
+      "difficultyScore": 1,
+      "estimatedTime": 20,
+      "tags": [
+        "commerce",
+        "financial-economics",
+        "insurance",
+        "privatization-commercialization"
+      ],
+      "learningObjectives": [
+        "understanding of the structure and functioning of economic institutions – commercial, agricultural, industrial and financial institutions"
+      ],
+      "curriculumAlignment": "WAEC-SS3-ECONOMICS-FINANCIAL-ECONOMICS",
+      "classificationConfidence": 0.9,
+      "needsReview": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "deead210-f784-411a-b9dd-06230b534aa6",
+    "text": "A house worth  N50.000 was insured against fire for  N30,000. Fire destroyed and caused damages worth N20.000 on the house. Under which insurance principle will the owner be entitled to a compensation of  N20,000?",
+    "options": {
+      "A": "Contribution",
+      "B": "Subrogation",
+      "C": "Indemnity",
+      "D": "Uberrimaefidei"
+    },
+    "correctAnswer": "C",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 2000,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 30,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "metadata": {
+      "topic": "financial-economics",
+      "subtopic": "insurance",
+      "difficultyScore": 4,
+      "estimatedTime": 60,
+      "tags": [
+        "commerce",
+        "financial-economics",
+        "insurance",
+        "privatization-commercialization"
+      ],
+      "learningObjectives": [
+        "understanding of the structure and functioning of economic institutions – commercial, agricultural, industrial and financial institutions"
+      ],
+      "curriculumAlignment": "WAEC-SS3-ECONOMICS-FINANCIAL-ECONOMICS",
+      "classificationConfidence": 0.9,
+      "needsReview": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "8b9f2cb7-f91b-4c2a-8e07-708e46b60090",
+    "text": "When an insurance company indemnifies the insured and takes over his rights, this is known as",
+    "options": {
+      "A": "abandonment",
+      "B": "subrogation",
+      "C": "proximate cause",
+      "D": "contribution"
+    },
+    "correctAnswer": "B",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 2000,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 31,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "metadata": {
+      "topic": "financial-economics",
+      "subtopic": "insurance",
+      "difficultyScore": 2,
+      "estimatedTime": 30,
+      "tags": [
+        "commerce",
+        "financial-economics",
+        "insurance",
+        "privatization-commercialization"
+      ],
+      "learningObjectives": [
+        "understanding of the structure and functioning of economic institutions – commercial, agricultural, industrial and financial institutions"
+      ],
+      "curriculumAlignment": "WAEC-SS3-ECONOMICS-FINANCIAL-ECONOMICS",
+      "classificationConfidence": 0.9,
+      "needsReview": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "6b45e5cc-95d1-431b-9b5d-06d9d97fe7a4",
+    "text": "In Public Limited Liability Companies, equities are referred to as",
+    "options": {
+      "A": "preference shares",
+      "B": "authorized capital",
+      "C": "ordinary shares",
+      "D": "called-up capital"
+    },
+    "correctAnswer": "C",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 2000,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 32,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "metadata": {
+      "topic": "company-accounts",
+      "subtopic": "shares",
+      "difficultyScore": 2,
+      "estimatedTime": 20,
+      "tags": [
+        "commerce",
+        "company-accounts",
+        "shares",
+        "published-accounts"
+      ],
+      "learningObjectives": [
+        "Final accounts of company for internal use only and interpretation of accounts using simple ratios."
+      ],
+      "curriculumAlignment": "WAEC-SS3-ACCOUNTING-COMPANY-ACCOUNTS",
+      "classificationConfidence": 0.9,
+      "needsReview": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "eef1ad6d-c9e1-4d28-b636-2f16e691f8e9",
+    "text": "The method of sending messages by the teleprinter is",
+    "options": {
+      "A": "telephone",
+      "B": "cablegram",
+      "C": "telex",
+      "D": "railex"
+    },
+    "correctAnswer": "C",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 2000,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 33,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "metadata": {
+      "topic": "international-trade",
+      "subtopic": "trade-theories",
+      "difficultyScore": 1,
+      "estimatedTime": 20,
+      "tags": [
+        "commerce",
+        "international-trade",
+        "trade-theories",
+        "international-economic-organizations"
+      ],
+      "learningObjectives": [
+        "ability to follow the role and status of the West African countries in international economic relationships"
+      ],
+      "curriculumAlignment": "WAEC-SS3-ECONOMICS-INTERNATIONAL-TRADE",
+      "classificationConfidence": 0.3,
+      "needsReview": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "56339a01-e5bd-453e-b3e4-f64e3f652417",
+    "text": "The information on terms of carriage of mails is found in",
+    "options": {
+      "A": "business journal",
+      "B": "post office guide",
+      "C": "trade directory",
+      "D": "service manual"
+    },
+    "correctAnswer": "B",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 2000,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 34,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "metadata": {
+      "topic": "transport-and-communications",
+      "subtopic": "postal-and-telecommunications",
+      "difficultyScore": 2,
+      "estimatedTime": 20,
+      "tags": [
+        "commerce",
+        "transport-and-communications",
+        "postal-and-telecommunications",
+        "land-transport",
+        "water-transport",
+        "air-transport",
+        "pipeline-transport",
+        "warehousing",
+        "communication-services",
+        "courier-services"
+      ],
+      "learningObjectives": [
+        "understanding of the basis for rational economic decisions"
+      ],
+      "curriculumAlignment": "COMMERCE-TRANSPORT-AND-COMMUNICATIONS",
+      "classificationConfidence": 0.9,
+      "needsReview": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "8f297173-652e-45bb-920e-1a48eea95204",
+    "text": "Rail transport is less flexible than road transport because",
+    "options": {
+      "A": "rail lines run between specific terminals",
+      "B": "train is slow over long distances",
+      "C": "only bulky goods are carried by rail",
+      "D": "road transport is suitable for short distances"
+    },
+    "correctAnswer": "A",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 2000,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 35,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "metadata": {
+      "topic": "transport-and-communications",
+      "subtopic": "land-transport",
+      "difficultyScore": 2,
+      "estimatedTime": 30,
+      "tags": [
+        "commerce",
+        "transport-and-communications",
+        "land-transport",
+        "water-transport",
+        "air-transport",
+        "pipeline-transport",
+        "warehousing",
+        "communication-services",
+        "postal-and-telecommunications",
+        "courier-services"
+      ],
+      "learningObjectives": [
+        "understanding of the basis for rational economic decisions"
+      ],
+      "curriculumAlignment": "COMMERCE-TRANSPORT-AND-COMMUNICATIONS",
+      "classificationConfidence": 0.9,
+      "needsReview": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "4de7f5e7-b60d-4ce4-9cd5-845de43121ba",
+    "text": "Which of the following is used for moving only goods from one seaport to another?",
+    "options": {
+      "A": "Ocean liner",
+      "B": "Cargo liner",
+      "C": "Ferry",
+      "D": "Coaster"
+    },
+    "correctAnswer": "B",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 2000,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 36,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "metadata": {
+      "topic": "international-trade",
+      "subtopic": "transportation",
+      "difficultyScore": 1,
+      "estimatedTime": 20,
+      "tags": [
+        "commerce",
+        "international-trade",
+        "transportation",
+        "international-economic-organizations"
+      ],
+      "learningObjectives": [
+        "ability to follow the role and status of the West African countries in international economic relationships"
+      ],
+      "curriculumAlignment": "WAEC-SS3-ECONOMICS-INTERNATIONAL-TRADE",
+      "classificationConfidence": 0.7,
+      "needsReview": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "77c56c88-ea87-478a-b2fb-6d580fa61364",
+    "text": "The marketing activity that stimulates immediate demand for a product is",
+    "options": {
+      "A": "sales promotion",
+      "B": "publicity",
+      "C": "consumer relations",
+      "D": "personal selling"
+    },
+    "correctAnswer": "A",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 2000,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 37,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "metadata": {
+      "topic": "microeconomics",
+      "subtopic": "consumer-theory",
+      "difficultyScore": 2,
+      "estimatedTime": 20,
+      "tags": [
+        "commerce",
+        "microeconomics",
+        "consumer-theory",
+        "wage-interest-profit-theories"
+      ],
+      "learningObjectives": [
+        "understanding of the basis for rational economic decisions"
+      ],
+      "curriculumAlignment": "WAEC-SS3-ECONOMICS-MICROECONOMICS",
+      "classificationConfidence": 0.7,
+      "needsReview": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "6b6c4241-1c3f-40a6-9570-9efd3b515a22",
+    "text": "Which of these is not a basic marketing function?",
+    "options": {
+      "A": "Exchange",
+      "B": "Production",
+      "C": "Facilitation",
+      "D": "Information"
+    },
+    "correctAnswer": "B",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 2000,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 38,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "metadata": {
+      "topic": "marketing-and-advertising",
+      "subtopic": "marketing-mix",
+      "difficultyScore": 1,
+      "estimatedTime": 20,
+      "tags": [
+        "commerce",
+        "marketing-and-advertising",
+        "marketing-mix",
+        "market-research",
+        "advertising",
+        "sales-promotion",
+        "consumer-protection",
+        "public-relations",
+        "e-commerce"
+      ],
+      "learningObjectives": [
+        "understanding of the basis for rational economic decisions"
+      ],
+      "curriculumAlignment": "COMMERCE-MARKETING-AND-ADVERTISING",
+      "classificationConfidence": 0.9,
+      "needsReview": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "3b85895c-6f87-41ad-a1ce-5fe58a5d78dc",
+    "text": "Branding is a tool for",
+    "options": {
+      "A": "competitive advertising",
+      "B": "consumerism",
+      "C": "marketing research",
+      "D": "pricing policy"
+    },
+    "correctAnswer": "A",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 2000,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 39,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "metadata": {
+      "topic": "marketing-and-advertising",
+      "subtopic": "advertising",
+      "difficultyScore": 1,
+      "estimatedTime": 20,
+      "tags": [
+        "commerce",
+        "marketing-and-advertising",
+        "advertising",
+        "marketing-mix",
+        "market-research",
+        "sales-promotion",
+        "consumer-protection",
+        "public-relations",
+        "e-commerce"
+      ],
+      "learningObjectives": [
+        "understanding of the basis for rational economic decisions"
+      ],
+      "curriculumAlignment": "COMMERCE-MARKETING-AND-ADVERTISING",
+      "classificationConfidence": 0.8,
+      "needsReview": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "99ae273d-ef63-4238-844e-f59d11a96d84",
+    "text": "Firms wishing to defend established products as well as launch new ones will make use of",
+    "options": {
+      "A": "franchising",
+      "B": "product differentiation",
+      "C": "branding",
+      "D": "advertising"
+    },
+    "correctAnswer": "D",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 2000,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 40,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "metadata": {
+      "topic": "microeconomics",
+      "subtopic": "consumer-theory",
+      "difficultyScore": 3,
+      "estimatedTime": 60,
+      "tags": [
+        "commerce",
+        "microeconomics",
+        "consumer-theory",
+        "wage-interest-profit-theories"
+      ],
+      "learningObjectives": [
+        "understanding of the basis for rational economic decisions"
+      ],
+      "curriculumAlignment": "WAEC-SS3-ECONOMICS-MICROECONOMICS",
+      "classificationConfidence": 0.8,
+      "needsReview": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "e2d259ca-392b-4d40-afd5-2d07044fda91",
+    "text": "Which of the following is a method of sales promotion?",
+    "options": {
+      "A": "Radio giggles",
+      "B": "Poster display",
+      "C": "Trade fair",
+      "D": "Television broadcast"
+    },
+    "correctAnswer": "C",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 2000,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 41,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "metadata": {
+      "topic": "marketing-and-advertising",
+      "subtopic": "sales-promotion",
+      "difficultyScore": 1,
+      "estimatedTime": 20,
+      "tags": [
+        "commerce",
+        "marketing-and-advertising",
+        "sales-promotion",
+        "marketing-mix",
+        "market-research",
+        "advertising",
+        "consumer-protection",
+        "public-relations",
+        "e-commerce"
+      ],
+      "learningObjectives": [
+        "understanding of the basis for rational economic decisions"
+      ],
+      "curriculumAlignment": "COMMERCE-MARKETING-AND-ADVERTISING",
+      "classificationConfidence": 0.9,
+      "needsReview": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "a0631d37-37df-4b50-89b5-141295b3aabb",
+    "text": "The deliberate and sustained efforts to maintain a good image of a company is known as",
+    "options": {
+      "A": "personal relations",
+      "B": "public relations",
+      "C": "professional relations",
+      "D": "industrial relations"
+    },
+    "correctAnswer": "B",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 2000,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 42,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "metadata": {
+      "topic": "marketing-and-advertising",
+      "subtopic": "public-relations",
+      "difficultyScore": 1,
+      "estimatedTime": 20,
+      "tags": [
+        "commerce",
+        "marketing-and-advertising",
+        "public-relations",
+        "marketing-mix",
+        "market-research",
+        "advertising",
+        "sales-promotion",
+        "consumer-protection",
+        "e-commerce"
+      ],
+      "learningObjectives": [
+        "understanding of the structure and functioning of economic institutions – commercial, agricultural, industrial and financial institutions"
+      ],
+      "curriculumAlignment": "COMMERCE-MARKETING-AND-ADVERTISING",
+      "classificationConfidence": 0.9,
+      "needsReview": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "93de13bd-ce7e-4a27-995c-652abecb3cd7",
+    "text": "A contract of sale where ownership passes to the buyer on the payment of the first instalment is known as",
+    "options": {
+      "A": "hire purchase",
+      "B": "lease",
+      "C": "cash on delivery",
+      "D": "credit sale"
+    },
+    "correctAnswer": "D",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 2000,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 43,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "metadata": {
+      "topic": "business-law-and-environment",
+      "subtopic": "hire-purchase",
+      "difficultyScore": 1,
+      "estimatedTime": 20,
+      "tags": [
+        "commerce",
+        "business-law-and-environment",
+        "hire-purchase",
+        "contract-law",
+        "agency",
+        "sale-of-goods",
+        "intellectual-property",
+        "business-regulation",
+        "social-responsibility",
+        "national-economic-grouping",
+        "ecowas"
+      ],
+      "learningObjectives": [
+        "understanding of the basis for rational economic decisions"
+      ],
+      "curriculumAlignment": "COMMERCE-BUSINESS-LAW-AND-ENVIRONMENT",
+      "classificationConfidence": 0.9,
+      "needsReview": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "d598d273-fa9b-4926-9c38-054a36374188",
+    "text": "Which of the following agents guarantees payment transactions entered into on behalf of the principal?",
+    "options": {
+      "A": "Auctioneer",
+      "B": "Factor",
+      "C": "Broker",
+      "D": "Del credere"
+    },
+    "correctAnswer": "D",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 2000,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 44,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "metadata": {
+      "topic": "financial-economics",
+      "subtopic": "banking",
+      "difficultyScore": 4,
+      "estimatedTime": 60,
+      "tags": [
+        "commerce",
+        "financial-economics",
+        "banking",
+        "privatization-commercialization"
+      ],
+      "learningObjectives": [
+        "understanding of the structure and functioning of economic institutions – commercial, agricultural, industrial and financial institutions"
+      ],
+      "curriculumAlignment": "WAEC-SS3-ECONOMICS-FINANCIAL-ECONOMICS",
+      "classificationConfidence": 0.7,
+      "needsReview": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "252414b6-84a2-480c-a04d-1b4eed007814",
+    "text": "Which of the following is not a means of consumer protection?",
+    "options": {
+      "A": "Price control",
+      "B": "Sale of Goods Act",
+      "C": "Trade Description Act",
+      "D": "Tax laws"
+    },
+    "correctAnswer": "D",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 2000,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 45,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "metadata": {
+      "topic": "business-law-and-environment",
+      "subtopic": "consumer-protection",
+      "difficultyScore": 2,
+      "estimatedTime": 20,
+      "tags": [
+        "commerce",
+        "business-law-and-environment",
+        "consumer-protection",
+        "contract-law",
+        "agency",
+        "sale-of-goods",
+        "hire-purchase",
+        "intellectual-property",
+        "business-regulation",
+        "social-responsibility",
+        "national-economic-grouping",
+        "ecowas"
+      ],
+      "learningObjectives": [
+        "understanding of the basis for rational economic decisions"
+      ],
+      "curriculumAlignment": "COMMERCE-BUSINESS-LAW-AND-ENVIRONMENT",
+      "classificationConfidence": 0.9,
+      "needsReview": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "8b698dc9-a132-40e7-878b-08f584cbcddb",
+    "text": "Which of the following is a basic requirement for a valid contract?",
+    "options": {
+      "A": "Representation",
+      "B": "Consideration",
+      "C": "Interest",
+      "D": "Performance"
+    },
+    "correctAnswer": "B",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 2000,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 46,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "metadata": {
+      "topic": "financial-economics",
+      "subtopic": "banking",
+      "difficultyScore": 1,
+      "estimatedTime": 20,
+      "tags": [
+        "commerce",
+        "financial-economics",
+        "banking",
+        "privatization-commercialization"
+      ],
+      "learningObjectives": [
+        "understanding of the structure and functioning of economic institutions – commercial, agricultural, industrial and financial institutions"
+      ],
+      "curriculumAlignment": "WAEC-SS3-ECONOMICS-FINANCIAL-ECONOMICS",
+      "classificationConfidence": 0.4,
+      "needsReview": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "8d0835cb-dcb3-4396-9b64-00d242c88fc0",
+    "text": "A counter-offer in a contract is regarded as",
+    "options": {
+      "A": "an acceptance",
+      "B": "an invitation to treat",
+      "C": "a rejection",
+      "D": "a consideration"
+    },
+    "correctAnswer": "C",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 2000,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 47,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "metadata": {
+      "topic": "political-concepts",
+      "subtopic": null,
+      "difficultyScore": 2,
+      "estimatedTime": 30,
+      "tags": [],
+      "learningObjectives": [],
+      "curriculumAlignment": null,
+      "classificationConfidence": 0.4,
+      "needsReview": true
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "44a88a80-98d2-4052-a88b-1e6b4862382b",
+    "text": "Which of the following is not a right of the consumer?",
+    "options": {
+      "A": "Safety",
+      "B": "Choice",
+      "C": "Discount",
+      "D": "Value"
+    },
+    "correctAnswer": "C",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 2000,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 48,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "metadata": {
+      "topic": "marketing-and-advertising",
+      "subtopic": "consumer-protection",
+      "difficultyScore": 1,
+      "estimatedTime": 20,
+      "tags": [
+        "commerce",
+        "marketing-and-advertising",
+        "consumer-protection",
+        "marketing-mix",
+        "market-research",
+        "advertising",
+        "sales-promotion",
+        "public-relations",
+        "e-commerce"
+      ],
+      "learningObjectives": [
+        "understanding of the basis for rational economic decisions"
+      ],
+      "curriculumAlignment": "COMMERCE-MARKETING-AND-ADVERTISING",
+      "classificationConfidence": 0.9,
+      "needsReview": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "cf5b5984-4ca8-4dd1-a12c-9af2e8929eef",
+    "text": "Which of the following is an agreement to transport goods but not a document of title?",
+    "options": {
+      "A": "Air-waybill",
+      "B": "Bill of lading",
+      "C": "Charter party",
+      "D": "Freight note"
+    },
+    "correctAnswer": "C",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 2000,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 49,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "metadata": {
+      "topic": "transport-and-communications",
+      "subtopic": "air-transport",
+      "difficultyScore": 3,
+      "estimatedTime": 60,
+      "tags": [
+        "commerce",
+        "transport-and-communications",
+        "air-transport",
+        "land-transport",
+        "water-transport",
+        "pipeline-transport",
+        "warehousing",
+        "communication-services",
+        "postal-and-telecommunications",
+        "courier-services"
+      ],
+      "learningObjectives": [
+        "ability to follow the role and status of the West African countries in international economic relationships"
+      ],
+      "curriculumAlignment": "COMMERCE-TRANSPORT-AND-COMMUNICATIONS",
+      "classificationConfidence": 0.8,
+      "needsReview": false
+    },
+    "exam": "waec"
+  },
+  {
+    "id": "96b9ea5a-cc3d-4733-adfd-10ee236529fc",
+    "text": "In which of the following classes of occupation would you place a doctor?",
+    "options": {
+      "A": "Extractive",
+      "B": "Commercial",
+      "C": "Direct services",
+      "D": "Indirect services"
+    },
+    "correctAnswer": "C",
+    "examType": "waec",
+    "subject": "commerce",
+    "year": 2000,
+    "educationLevel": "senior_secondary",
+    "classLevel": null,
+    "section": null,
+    "imageUrl": null,
+    "questionNumber": 50,
+    "country": "NG",
+    "category": "others",
+    "institution": null,
+    "state": null,
+    "provenance": {
+      "contentSource": "historical",
+      "licenseType": null,
+      "isLicensed": false,
+      "validationScore": null,
+      "generatorVersion": null,
+      "batchRequestId": null,
+      "reviewStatus": "approved",
+      "curriculumMapping": null,
+      "isGapFill": false
+    },
+    "metadata": {
+      "topic": "business-law-and-environment",
+      "subtopic": "social-responsibility",
+      "difficultyScore": 1,
+      "estimatedTime": 20,
+      "tags": [
+        "commerce",
+        "business-law-and-environment",
+        "social-responsibility",
+        "contract-law",
+        "agency",
+        "sale-of-goods",
+        "hire-purchase",
+        "intellectual-property",
+        "business-regulation",
+        "national-economic-grouping",
+        "ecowas"
+      ],
+      "learningObjectives": [
+        "understanding of the basis for rational economic decisions"
+      ],
+      "curriculumAlignment": "COMMERCE-BUSINESS-LAW-AND-ENVIRONMENT",
+      "classificationConfidence": 0.6,
+      "needsReview": true
+    },
+    "exam": "waec"
+  }
+]
