@@ -26549,7 +26549,7 @@
       "C": "profit and loss account and credit drawings account",
       "D": "stock account and credit drawings account"
     },
-    "correctAnswer": "D",
+    "correctAnswer": "B",
     "examType": "jamb",
     "subject": "accounting",
     "year": 2006,
@@ -26591,7 +26591,8 @@
       "classificationConfidence": 0.7,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "When an owner withdraws goods from the business for personal use, it is treated as a drawing. The value of the goods is removed from the business's inventory (Stock), so the Stock account is credited. Simultaneously, the amount owed by the owner to the business increases, which is recorded in the Drawings account. Since Drawings is a contra-equity account that reduces capital, it has a debit balance when increased. Therefore, the entry is Debit Drawings Account and Credit Stock Account."
   },
   {
     "id": "fc1a042d-5ddb-4ba1-8ce3-b73e2dbed52b",
@@ -26645,7 +26646,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The straight-line depreciation method calculates annual expense by subtracting the residual value from the cost of the asset and dividing by its useful life. The formula is: (Cost - Residual Value) / Useful Life. Here, Cost = ₦56,000, Residual Value = ₦1,000, and Useful Life = 5 years. Therefore, Depreciable Amount = ₦56,000 - ₦1,000 = ₦55,000. Annual Depreciation Expense = ₦55,000 / 5 = ₦11,000."
   },
   {
     "id": "5af0b78a-7eca-4152-b0b9-0ceca4ee4e28",
@@ -26699,7 +26701,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The straight-line depreciation method is implied by the phrase 'yearly depreciation expense' being constant (or simply calculating the base rate before applying to the book value, though standard exam questions of this type usually refer to the straight-line percentage or the reducing balance rate if specified. However, looking at the options and the data: Cost = 56,000, Residual = 1,000, Life = 5 years. \n\nIf using Straight-Line Method:\nAnnual Depreciation Expense = (Cost - Residual Value) / Useful Life\n= (56,000 - 1,000) / 5\n= 55,000 / 5\n= 11,000 per year.\n\nThe question asks for the 'rate'. In accounting contexts without specifying 'reducing balance', 'rate' often refers to the percentage of the depreciable amount or sometimes the cost. Let's check the percentages relative to the Cost (56,000):\nRate = Annual Depreciation / Cost = 11,000 / 56,000 ≈ 19.64%. This is close to 20%.\n\nLet's check if it implies Reducing Balance Method. If the rate was R, then Book Value after n years = Cost * (1-R)^n. \nResidual = 56,000 * (1-R)^5 = 1,000.\n(1-R)^5 = 1,000/56,000 = 1/56 ≈ 0.0178.\n1-R = (0.0178)^(1/5) ≈ 0.44.\nR ≈ 56%. Not an option.\n\nLet's re-read carefully: \"The rate of the yearly depreciation expense\". Often in simplified exams, if they don't specify the method, but provide a residual value and life, they might be testing the **Straight Line Rate** calculated on the **Depreciable Base** or just asking for the fraction of life. \nHowever, there is another common interpretation: The **Straight-Line Percentage Rate** based on useful life is 1/5 = 20%. Even though the residual value exists, the *rate* applied to the depreciable asset base in some contexts is discussed as 20% per annum. \n\nLet's look at Option D: 20%. \n1/5 years = 20% per year. This is the standard straight-line rate derived from the useful life. While the exact dollar amount depends on the residual value, the 'rate' associated with a 5-year life in straight-line terms is typically cited as 20%. \n\nAlternatively, could it be Sum-of-Years-Digits? No, that varies yearly. \nCould it be Double Declining Balance? Rate = 2 * (1/5) = 40%. But DB ignores residual value until the end. If we use 40%, let's see. Year 1 dep = 56,000 * 40% = 22,400. BV = 33,600. Year 2 = 13,440. BV = 20,160. Year 3 = 8,064. BV = 12,096. Year 4 = 4,838. BV = 7,258. Year 5 = 2,903. BV = 4,355. This does not hit 1,000 exactly, nor is it asked to verify the final value, just the rate. But the prompt gives specific numbers (56k, 1k). Usually, specific numbers imply a calculation. \n\nCalculation for Straight Line Rate on Cost: 11,000 / 56,000 = 19.64%. Rounds to 20%?\nCalculation for Straight Line Rate on Depreciable Amount: 11,000 / 55,000 = 20%. \nThis is the most precise fit. The annual depreciation is 20% of the total depreciable amount (55,000). Or simply, the reciprocal of the useful life (1/5) is 20%. In many introductory accounting examinations, the 'depreciation rate' for straight-line is defined as 1/useful life, expressed as a percentage. Thus, 1/5 = 20%."
   },
   {
     "id": "3e0c6178-e584-4c13-a66a-2d6c7a5591f6",
@@ -26751,7 +26754,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The purchase ledger control account (also known as the creditors control account) summarizes the transactions with suppliers. Its primary purpose is to reconcile the total balance of individual supplier accounts in the purchase ledger with the general ledger. The main entries affecting this account are credit purchases (which increase liabilities), payments to suppliers, returns outwards, and discounts received. Therefore, it establishes the aggregate figure for credit purchases owed to suppliers. It does not determine net or gross profit (which require revenue and cost of sales data from other ledgers) nor total purchases (which includes cash purchases that do not go through the purchase ledger)."
   },
   {
     "id": "95b99965-3dd5-4afc-8d5c-4da2aea642a5",
@@ -26805,7 +26809,8 @@
       "classificationConfidence": 0.9,
       "needsReview": true
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The primary purpose of preparing a Trading Account is to determine the Gross Profit or Loss for a specific period. It calculates the difference between Net Sales and Cost of Goods Sold."
   },
   {
     "id": "13b21864-b824-4db9-95b3-4ce585ec4126",
@@ -29186,7 +29191,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "waec"
+    "exam": "waec",
+    "explanation": "Financial accounting is traditionally defined as the process of identifying, measuring, recording, and communicating economic information to permit informed judgments and decisions by users of the information. The specific phrasing 'collecting, recording, presenting and interpreting' aligns with standard definitions of financial accounting (or simply 'accounting') in introductory textbooks. Cost accounting focuses on internal cost determination; management accounting focuses on providing information for internal decision-making; data processing is a technical operation, not an art of interpretation."
   },
   {
     "id": "02fe69ce-726b-46fb-a87c-a021111b858a",
@@ -29238,7 +29244,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "waec"
+    "exam": "waec",
+    "explanation": "The sum of the years' digits (SYD) method is an accelerated depreciation technique. In this method, the depreciable base is multiplied by a fraction where the numerator represents the remaining useful life at the beginning of the year and the denominator is the sum of all digits representing the useful life years. For example, for a 5-year asset, the fractions are 5/15, 4/15, 3/15, 2/15, and 1/15. This allocation follows a reverse order of the years of useful life (starting with the highest number down to the lowest), resulting in higher depreciation expenses in earlier years."
   },
   {
     "id": "2f4cbcfc-cbaf-44a5-90e8-1f2928f0da95",
@@ -29290,7 +29297,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "waec"
+    "exam": "waec",
+    "explanation": "The imprest system is a method of controlling petty cash where a fixed amount is set aside for small payments. When the fund runs low, it is reimbursed back to the original fixed amount based on receipts submitted. This creates a separate record (often called a petty cash book) distinct from the main cash book."
   },
   {
     "id": "211d92ed-e4cb-4220-b0ed-81b3781837e1",
@@ -29343,7 +29351,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "waec"
+    "exam": "waec",
+    "explanation": "Public sector accounting refers to the financial reporting and management systems used by government entities, including central governments, local authorities, state-owned enterprises (in some contexts), and other public institutions. Its primary goal is accountability for public funds rather than profit maximization. Therefore, it is practiced in government organizations."
   },
   {
     "id": "7b5433f8-f19a-4229-86fe-b4042956f3af",
@@ -29396,7 +29405,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "waec"
+    "exam": "waec",
+    "explanation": "In accounting, the ledger (or general ledger) is the principal book of accounts that contains all the individual account titles and their balances. It summarizes the financial transactions recorded in the journal by posting them to specific accounts. The journal is used for chronological recording, while the ledger organizes data by account."
   },
   {
     "id": "7979ec91-b5ce-4538-a460-d23e68251cb2",
