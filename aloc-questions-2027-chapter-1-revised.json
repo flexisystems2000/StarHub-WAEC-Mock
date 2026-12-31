@@ -24434,7 +24434,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "In a three-column cash book, the columns are typically Cash, Bank, and Discount. The 'Discount Allowed' column records discounts given by the business to its debtors (customers) when they pay early. Since giving a discount reduces the amount of money received but is treated as an expense for the business, it is recorded on the debit side of the cash book alongside the actual cash/bank receipts. Specifically, the total of the Discount Allowed column is posted to the Debit side of the Discounts Allowed Account in the ledger."
   },
   {
     "id": "a3ee352c-7811-432b-b8c4-3758e3055f46",
@@ -24445,7 +24446,7 @@
       "C": "net profit",
       "D": "total revenue"
     },
-    "correctAnswer": "A",
+    "correctAnswer": "C",
     "examType": "jamb",
     "subject": "accounting",
     "year": 2005,
@@ -24487,7 +24488,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "In accounting, income derived from activities other than the primary trading operations (such as rent received from sub-letting business premises) is classified as 'Other Income'. This income is added after the calculation of Gross Profit. Specifically, it is included in the computation of Net Profit (Profit for the period), which is calculated by taking Gross Profit plus Other Income minus Operating Expenses. It is not part of Gross Profit because it does not arise from the sale of goods or services central to the trading activity."
   },
   {
     "id": "75d2d7b5-1905-4d40-a1c3-26d681c095b8",
@@ -24541,7 +24543,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "In a three-column cash book (which includes columns for Cash, Bank, and Discount), the debit side records receipts. When a business allows a discount to a debtor for early payment, that amount is recorded as 'Discount Allowed' on the debit side of the cash book because it represents an expense or reduction in income associated with receiving cash/bank deposits. The credit side records payments made by the business."
   },
   {
     "id": "50458597-5e29-4a31-9188-a427acace143",
@@ -24552,7 +24555,7 @@
       "C": "₦1800",
       "D": "₦2000"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "accounting",
     "year": 2005,
@@ -24593,7 +24596,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "To determine the amount charged to the profit and loss account, we must calculate the required closing provision for bad debts after adjusting for write-offs, and then compare it with the opening provision.\n\n1. **Calculate Net Debtors:**\nThe initial debtors balance is ₦20,000. Bad debts of ₦2,000 are written off.\nNet Debtors = ₦20,000 - ₦2,000 = ₦18,000.\n\n2. **Calculate Required Closing Provision:**\nThe problem states the provision stands at 10% of debtors (implying net debtors after write-off).\nRequired Closing Provision = 10% of ₦18,000 = ₦1,800.\n\n3. **Determine Change in Provision:**\nOpening Provision (Jan 2003) = ₦1,000.\nClosing Provision (Dec 2003) = ₦1,800.\nIncrease in Provision = Closing - Opening = ₦1,800 - ₦1,000 = ₦800.\n\nAn increase in the provision for bad debts is an expense charged to the Profit and Loss Account. Therefore, ₦800 is charged."
   },
   {
     "id": "7095cb56-912c-4901-a511-4d3aedae63e2",
@@ -24604,7 +24608,7 @@
       "C": "sales",
       "D": "capital"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "accounting",
     "year": 2005,
@@ -24647,7 +24651,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "When goods are withdrawn from the business for personal use by the owner, it is treated as a reduction in equity (Drawings). The journal entry involves debiting the Drawings account and crediting the Purchases account (if using periodic inventory system) or Inventory/Stock account (if using perpetual system). However, standard accounting questions often simplify this to asking what account reflects the withdrawal. Wait, let's re-read carefully. 'Goods withdraw... are credited to?'.\n\nLet's look at the double-entry:\n1. Debit: Drawings Account (increasing drawings expense/equity reduction)\n2. Credit: Purchases Account (reducing cost of goods available) OR Stock/Inventory Account.\n\nThe options are A: drawings, B: purchases, C: sales, D: capital.\n\nIf the question asks what is **credited**, we credit the asset source. In many introductory contexts using the Periodic Inventory System, withdrawing goods reduces the 'Purchases' figure because those goods were bought but not sold. So, you Credit Purchases.\n\nHowever, if the system is Perpetual, you Credit Inventory.\n\nLet's evaluate the options based on common exam patterns.\nOption A (Drawings): This is DEBITED.\nOption B (Purchases): This is CREDITED (in periodic systems).\nOption C (Sales): Not involved in withdrawals for private use.\nOption D (Capital): Sometimes directly credited if no separate drawings account exists, but usually Drawings is used first.\n\nTherefore, the item being **credited** is Purchases (assuming periodic method which is common in such multiple-choice questions when 'Inventory' isn't an option). If 'Inventory' was an option, it would be ambiguous without specifying the system. Since 'Inventory' is absent and 'Purchases' is present, 'Purchases' is the intended answer for the credit side.\n\nWait, let me double-check. Is it possible the question implies the *account representing the transaction*? No, it specifically says 'credited to'.\nDebit Drawings, Credit Purchases.\nSo the answer is B."
   },
   {
     "id": "db7f1109-9063-4f96-aa63-c2776dcd5fd7",
@@ -24700,7 +24705,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The asset was purchased on 1/1/1996 and sold on 30/6/1999. The depreciation method is straight-line at 20% per annum on the cost of ₦120,000.\n\n1. Calculate annual depreciation: 20% of ₦120,000 = ₦24,000 per year.\n2. Determine the period of ownership:\n   - Year 1 (1/1/1996 to 31/12/1996): Full year -> ₦24,000\n   - Year 2 (1/1/1997 to 31/12/1997): Full year -> ₦24,000\n   - Year 3 (1/1/1998 to 31/12/1998): Full year -> ₦24,000\n   - Part Year 4 (1/1/1999 to 30/6/1999): 6 months (half a year) -> ₦24,000 / 2 = ₦12,000\n3. Total accumulated depreciation = ₦24,000 + ₦24,000 + ₦24,000 + ₦12,000 = ₦84,000."
   },
   {
     "id": "5063022a-eab4-46f5-96fc-a9f9928bc4ed",
@@ -24753,7 +24759,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The equipment was purchased on 1/1/1996 for ₦120,000. Depreciation is calculated using the straight-line method at 20% per annum. Annual depreciation = 20% of ₦120,000 = ₦24,000.\n\nThe asset was sold on 30/6/1999. We need to calculate the total depreciation charged up to the date of sale:\n1. Year ended 31/12/1996: Full year (₦24,000)\n2. Year ended 31/12/1997: Full year (₦24,000)\n3. Year ended 31/12/1998: Full year (₦24,000)\n4. Period from 1/1/1999 to 30/6/1999: Half year (6 months). Depreciation = ₦24,000 * (6/12) = ₦12,000.\n\nTotal Accumulated Depreciation = ₦24,000 + ₦24,000 + ₦24,000 + ₦12,000 = ₦84,000.\n\nNet Book Value (NBV) at time of sale = Cost - Total Accumulated Depreciation\nNBV = ₦120,000 - ₦84,000 = ₦36,000."
   },
   {
     "id": "3373e689-3ddd-4e77-81ac-7848d47173bb",
@@ -24805,7 +24812,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The Purchases Ledger Control Account (also known as the Creditors' Control Account) records transactions relating to credit suppliers. Debits include payments made, discounts received, and returns outwards (purchase returns). Credits include purchases on credit and dishonoured cheques from customers if applicable in specific contexts, but primarily it tracks what is owed to suppliers. Therefore, items like discount received, returns outwards, and purchases are central to this account."
   },
   {
     "id": "7321add8-350c-46ed-8fbd-247e23dc8990",
@@ -24816,7 +24824,7 @@
       "C": "₦9590",
       "D": "₦9010"
     },
-    "correctAnswer": "D",
+    "correctAnswer": "B",
     "examType": "jamb",
     "subject": "accounting",
     "year": 2005,
@@ -24859,7 +24867,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The purchases ledger control account is a liability (credit balance) account. The opening balance and purchases increase the amount owed to suppliers, while payments, returns outwards, discounts received, and cash refunds decrease it.\n\nCalculation:\nOpening balance: ₦4,000\nAdd Purchases: +₦50,000\nLess Cheques paid to suppliers: -₦42,300\nLess Returns outwards: -₦2,000\nLess Discount received: -₦400\nLess Cash refunded by suppliers: -₦290\n\nClosing balance = 4,000 + 50,000 - 42,300 - 2,000 - 400 - 290 = ₦10,010 - 2,900 - 400 - 290 = ₦9,990."
   },
   {
     "id": "8d01a6bc-c762-45be-911f-1669a260af13",
@@ -24870,7 +24879,7 @@
       "C": "Credit sals",
       "D": "Bills receivable"
     },
-    "correctAnswer": "D",
+    "correctAnswer": "B",
     "examType": "jamb",
     "subject": "accounting",
     "year": 2005,
@@ -24912,7 +24921,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The Sales Ledger Control Account (SLCA) summarizes transactions with customers. The debit side records increases in amounts owed by customers (e.g., Credit Sales, Dishonoured Cheques). The credit side records decreases in amounts owed (e.g., Cash/Bank receipts, Discount Allowed, Returns Inward, Bills Receivable accepted as settlement). \n\nLet's analyze the options:\n- A: 'Discount received' relates to purchases and is recorded in the Purchase Ledger Control Account, not the Sales Ledger.\n- B: 'Dishonoured cheques' occur when a customer pays by cheque but the bank rejects it. This reverses the payment entry, increasing the amount the customer owes. Therefore, it is debited to the SLCA.\n- C: 'Credit sales' increase the amount customers owe, so they are debited to the SLCA.\n- D: 'Bills receivable' represents a promise to pay later, replacing an immediate debt or settling one. When a bill is drawn up against a debtor, the debtor's balance reduces because the specific invoice liability is settled by the note. Thus, Bills Receivable are credited to the SLCA (and debited to the Bills Receivable account).\n\nWait, let me re-evaluate standard double-entry for SLCA.\nDebit Side of SLCA:\n1. Opening Balance b/d\n2. Credit Sales\n3. Dishonoured Cheques (reinstating debt)\n4. Interest charged on overdue accounts\n\nCredit Side of SLCA:\n1. Bank/Cash (receipts from debtors)\n2. Discount Allowed\n3. Returns Inward (Sales Returns)\n4. Bad Debts written off\n5. Bills Receivable (when a debtor settles via a bill of exchange, their ledger account is credited to reduce the trade receivable balance, while Bills Receivable asset account is debited).\n\nTherefore:\n- Option A (Discount received): Incorrect ledger.\n- Option B (Dishonoured cheques): Debit side.\n- Option C (Credit sales): Debit side.\n- Option D (Bills receivable): Credit side.\n\nThe question asks what is found on the **credit** side. The correct answer is D."
   },
   {
     "id": "d3666352-1b8f-476c-a61f-23b02e9571e6",
