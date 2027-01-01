@@ -728,6 +728,25 @@
       "lastCompletedQuestion": 42,
       "totalQuestions": 42,
       "updatedAt": "2027-01-01T17:06:25.289Z"
+    },
+    "[\"accounting\",\"2008\"]": {
+      "done": {
+        "9d7f8482-bc2d-4ea9-8d4b-210cc180fd77": "19f48e4cf659c4c80900e3009cfb1675b7d7895f3cfb48b205cc859825eb4e8c",
+        "d4786947-ac3f-4cc5-878e-fb328f77275b": "92cddf680050dc3fd4d459d06e1a3903e317989edaf967b7597046908b94f18b",
+        "5f3a3bce-30d2-4b5c-be7d-aa301eb72a5e": "3c6b0673f473ff92bddbd53c437c4823b68f70c357d22721e2e60b289d4ab5f5",
+        "e38fcc74-efb8-48c6-ad86-2667dfebc0b9": "214c7c4dd936cc40372a65e7112b896a8b085f87ecc98311e7f55e0906b85e0b",
+        "ffe596d6-245f-4155-9f9d-0558b8e2e50f": "7d36252524cfdfe4966dd58b9b8e1f6c9ff9a2181ed88821eeb5f36c5a3c2ecd",
+        "74ad3a19-d8b3-439c-9f32-cbab5f69ae36": "fecf545008cf69d7fbf175f4a977b3c95d07191ec69b33b336bcde24ef2d48ff",
+        "ec40dd98-e678-443b-a78f-b3541bf49471": "96460e2b855eb3026f83e84eb5c562245ccd111f9827ba211a5421cc95469a9e",
+        "92986c29-32e0-4c44-8437-e5c4c8c2bec5": "8362167eb2804e606c785db51c8ab74dbaaf5ca8ecfc8610f65f1d514132f71c",
+        "5e1e491f-2cc6-46b0-85e8-100535d67617": "fcfb7bdfcad44acda42b6b4ff528fdb58eee9493ff286076eb6a9b7a8a2d2956",
+        "fb3c402f-303f-4692-8312-5db09734fecc": "fa6418f7a3f28156568bd3faed4c2ed7ede4f49302acbf2253282f9486e148c2"
+      },
+      "corrected": 8,
+      "completed": false,
+      "lastCompletedQuestion": 10,
+      "totalQuestions": 50,
+      "updatedAt": "2027-01-01T17:12:00.441Z"
     }
   },
   "pending": {
@@ -1806,10 +1825,26 @@
       "reason": "The passage is empty, so the trial balance total cannot be computed. The answer is a guess.",
       "candidateAnswer": "A",
       "confidence": 0.1
+    },
+    "[\"accounting\",\"2008\"]:ffe596d6-245f-4155-9f9d-0558b8e2e50f": {
+      "subject": "accounting",
+      "year": "2008",
+      "questionId": "ffe596d6-245f-4155-9f9d-0558b8e2e50f",
+      "reason": "The provided data contains an inconsistency: treating Sales as a debit gives total debits of ₦24,300 and credits of ₦19,300; treating Sales as a credit gives debits of ₦20,300 and credits of ₦23,300. Neither yields a balanced trial balance. Option D matches the credit-side total when Sales is correctly classified as a credit, making it the most likely intended answer despite the data discrepancy.",
+      "candidateAnswer": "D",
+      "confidence": 0.7
+    },
+    "[\"accounting\",\"2008\"]:5e1e491f-2cc6-46b0-85e8-100535d67617": {
+      "subject": "accounting",
+      "year": "2008",
+      "questionId": "5e1e491f-2cc6-46b0-85e8-100535d67617",
+      "reason": "The numerical result is definitively 12,750. The label 'credit' in Option A contradicts standard double-entry bookkeeping for an asset account (which carries a debit balance), but since no other option has the correct value, A is the intended answer.",
+      "candidateAnswer": "A",
+      "confidence": 0.85
     }
   },
-  "correctedQuestions": 481,
+  "correctedQuestions": 489,
   "currentSubject": "accounting",
-  "currentYear": 2007,
-  "updatedAt": "2027-01-01T17:06:25.289Z"
+  "currentYear": 2008,
+  "updatedAt": "2027-01-01T17:12:00.441Z"
 }

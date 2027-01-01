@@ -33870,7 +33870,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Bookkeeping is the systematic recording of financial transactions. A fundamental characteristic of this process is the creation of a permanent, chronological record (often in journals and ledgers) that serves as the basis for preparing financial statements. This ensures accountability and provides an audit trail."
   },
   {
     "id": "d4786947-ac3f-4cc5-878e-fb328f77275b",
@@ -33923,7 +33924,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The accounting convention described is Conservatism (also known as Prudence). This principle dictates that when there is uncertainty in financial reporting, accountants should choose methods that do not overstate assets or income and do not understate liabilities or expenses. Essentially, it favors anticipating losses but not gains, leading to a valuation that understates rather than overstates results."
   },
   {
     "id": "5f3a3bce-30d2-4b5c-be7d-aa301eb72a5e",
@@ -33976,7 +33978,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The primary purpose of accounting information for a financial analyst is to facilitate decision-making regarding the management and strategic direction of the business. While understanding transaction mechanics (Option B) and recording methods (Option D) are technical skills required by accountants, they are not the ultimate goal for an analyst using the data. Maintaining production sections (Option A) is an operational task typically handled by managers or engineers, not financial analysts."
   },
   {
     "id": "e38fcc74-efb8-48c6-ad86-2667dfebc0b9",
@@ -34029,7 +34032,8 @@
       "classificationConfidence": 0.8,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The fundamental principle of double-entry bookkeeping is that every financial transaction affects at least two accounts, with a corresponding debit entry in one account and a credit entry in another (or others). This ensures the accounting equation (Assets = Liabilities + Equity) remains balanced. Option D correctly identifies this requirement of 'corresponding' debit and credit entries."
   },
   {
     "id": "ffe596d6-245f-4155-9f9d-0558b8e2e50f",
@@ -34137,7 +34141,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Stationery is an expense. When Bariga buys stationery for cash, the stationery expense account increases and must be debited. Cash is an asset that decreases when paid out, so the cash account must be credited. The 'Purchases' account is reserved for goods bought for resale, not for consumables like stationery."
   },
   {
     "id": "ec40dd98-e678-443b-a78f-b3541bf49471",
@@ -34191,7 +34196,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Fixed assets are long-term tangible assets used in the operations of a business and not intended for sale. From the list, premises (iii) and land (iv) are fixed assets. Cash at bank (i) and cash in hand (ii) are current assets. Creditors (v) and loans from friends/bank (vi) are liabilities."
   },
   {
     "id": "92986c29-32e0-4c44-8437-e5c4c8c2bec5",
@@ -34246,7 +34252,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Current assets are resources owned by a business that are expected to be converted into cash, sold, or consumed within one year. Cash at bank (i) and Cash in hand (ii) are the most liquid forms of current assets. Premises (iii) and Land (iv) are non-current (fixed) assets because they are held for long-term use. Creditors (v) represent liabilities (amounts owed to others), not assets."
   },
   {
     "id": "5e1e491f-2cc6-46b0-85e8-100535d67617",
@@ -34353,7 +34360,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "A contra entry is recorded when there is a movement of funds between two cash-like accounts, specifically between the 'Cash' account and the 'Bank' account. In a double-column (or three-column) cash book, transactions such as depositing cash into the bank or withdrawing cash from the bank for office use affect both sides of the same book. To avoid double counting in the ledger, these entries are marked with 'C' or 'Contra' to indicate that they offset each other within the cash book itself."
   },
   {
     "id": "80fc23f9-5bfc-4dd9-81d7-fe342b36bd39",
