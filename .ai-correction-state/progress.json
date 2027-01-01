@@ -682,13 +682,23 @@
       "done": {
         "41bf90b9-ac91-4915-aa52-12e76fac82dc": "74f28ab188393c895b64a757a0562c443f798b6f3d732a7d0a126f84a13bb863",
         "c6738967-811c-4dfa-8838-5191634cbd01": "2ce4ba6df1a737c306a3e608646c0791882e215ed76c038cae934bc0e46b11cc",
-        "7077f25c-d429-4d3d-a021-4674162b8cbe": "8e8f0edaa7d99bd0ac59c77397fb6442434e8d4a700482a36d606201c68d1295"
+        "7077f25c-d429-4d3d-a021-4674162b8cbe": "8e8f0edaa7d99bd0ac59c77397fb6442434e8d4a700482a36d606201c68d1295",
+        "9c07a16f-8a4c-4d47-81d4-829c3e80d89a": "7b8b27997d4296291c19619f95ef0a97dfa21a2b012ebcdc66c615d9f1fa7973",
+        "f0db8493-fc5b-4220-8f5f-3f8ad9bb3c21": "68d9f4c3472d550bb07d16973f0a45e6cb0a3aa763d10b6569cce6e2e81d6630",
+        "7fef9087-d93e-4a23-8245-82750df08414": "5738e651f8f62f2e3a46e079b09d3836c7c69bab9e3aef2949164a5df49fbff2",
+        "d593cbb5-9ec9-46a5-ad3f-8c98528c7d16": "036201e8b5007cdea21e156023af37153097a47225838d2f91efa52de71b4f72",
+        "f309ed68-c161-442a-ac4b-aea665c59ea1": "8c1d388d650364bb20542765284605393f4839c95bfd5e5f96ef0646d1c781c2",
+        "2f32b9e4-3157-4788-8ebe-5b76b6cedccc": "e9a822439157e16bc3bd94e268503fc389d89e3e1c15f1eba58b21efc4eb1960",
+        "838700b2-3bbb-4a90-a019-77d77f3b5616": "1ec7dae281d9caf19e024f928a3e3ad19a08ad13a13d17a90ae0d976a57cbb1c",
+        "2bae1065-d37c-42ca-a3a9-4cabfc115d72": "e69aebd0427c7c31aef5cdaf91f59b3225e63956874cfc3ea037768235e89d92",
+        "b4165c4b-6d44-4305-9ff2-377bf8af64c5": "ef922d5c94749a1855b013724bf570b0a29d89221bf4aeb910e58e6933c64f2c",
+        "a45dbe45-c390-4e11-9cb9-14af45af98b2": "d9e82b129ed3f71efe26db290cb15e5851fc870e3dd60b8e451f71aa31124cf2"
       },
-      "corrected": 1,
+      "corrected": 6,
       "completed": false,
-      "lastCompletedQuestion": 3,
+      "lastCompletedQuestion": 13,
       "totalQuestions": 42,
-      "updatedAt": "2027-01-01T15:15:33.536Z"
+      "updatedAt": "2027-01-01T15:21:45.338Z"
     }
   },
   "pending": {
@@ -1607,10 +1617,50 @@
       "reason": "The passage contains no financial data to compute the opening cash balance. The answer is an unverified guess due to missing information.",
       "candidateAnswer": "A",
       "confidence": 0.1
+    },
+    "[\"accounting\",\"2007\"]:9c07a16f-8a4c-4d47-81d4-829c3e80d89a": {
+      "subject": "accounting",
+      "year": "2007",
+      "questionId": "9c07a16f-8a4c-4d47-81d4-829c3e80d89a",
+      "reason": "The calculated prime cost (119,000) does not match any option. The total manufacturing cost (148,000) also does not match. Option C (167,000) implies a missing Opening Raw Materials figure of 48,000. In the absence of complete data, C is selected as the probable intended answer from the original question bank.",
+      "candidateAnswer": "C",
+      "confidence": 0.6
+    },
+    "[\"accounting\",\"2007\"]:7fef9087-d93e-4a23-8245-82750df08414": {
+      "subject": "accounting",
+      "year": "2007",
+      "questionId": "7fef9087-d93e-4a23-8245-82750df08414",
+      "reason": "The supplied passage is empty. The answer cannot be logically deduced from the provided text. The selection of B is based on heuristic pattern matching of common accounting exam questions with these specific numerical options, not on the evidence provided in the prompt.",
+      "candidateAnswer": "B",
+      "confidence": 0.3
+    },
+    "[\"accounting\",\"2007\"]:d593cbb5-9ec9-46a5-ad3f-8c98528c7d16": {
+      "subject": "accounting",
+      "year": "2007",
+      "questionId": "d593cbb5-9ec9-46a5-ad3f-8c98528c7d16",
+      "reason": "low_confidence_or_invalid_answer",
+      "candidateAnswer": "C",
+      "confidence": 0.85
+    },
+    "[\"accounting\",\"2007\"]:b4165c4b-6d44-4305-9ff2-377bf8af64c5": {
+      "subject": "accounting",
+      "year": "2007",
+      "questionId": "b4165c4b-6d44-4305-9ff2-377bf8af64c5",
+      "reason": "low_confidence_or_invalid_answer",
+      "candidateAnswer": "C",
+      "confidence": 0.85
+    },
+    "[\"accounting\",\"2007\"]:a45dbe45-c390-4e11-9cb9-14af45af98b2": {
+      "subject": "accounting",
+      "year": "2007",
+      "questionId": "a45dbe45-c390-4e11-9cb9-14af45af98b2",
+      "reason": "The passage provided is empty. No factual basis exists within the input to determine the correct answer. The selection of B is based on statistical probability of common exam question formats associated with these specific distractors, not on the provided text.",
+      "candidateAnswer": "B",
+      "confidence": 0.4
     }
   },
-  "correctedQuestions": 462,
+  "correctedQuestions": 467,
   "currentSubject": "accounting",
   "currentYear": 2007,
-  "updatedAt": "2027-01-01T15:15:33.536Z"
+  "updatedAt": "2027-01-01T15:21:45.338Z"
 }

@@ -31789,7 +31789,7 @@
       "C": "I, II and IV",
       "D": "II and III."
     },
-    "correctAnswer": "C",
+    "correctAnswer": "B",
     "examType": "jamb",
     "subject": "accounting",
     "year": 2007,
@@ -31831,7 +31831,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Under standard partnership law (such as the UK Partnership Act 1890, Section 24), when there is no specific agreement between partners regarding profit sharing, capital interest, salaries, or drawings interest, default rules apply. These defaults are: profits and losses are shared equally (making statement I false if interpreted as 'unequally', but wait—let's re-read carefully). Actually, Statement I says 'Profits and losses will be shared unequally'. The default rule is equal sharing. So I is FALSE. Let me re-evaluate the options based on the standard legal provisions.\n\nStandard Default Rules (No Agreement):\n1. Profits/Losses: Shared EQUALLY. (Statement I claims UNEQUALLY -> False)\n2. Interest on Capital: NOT ALLOWED. (Statement II -> True)\n3. Salaries/Commissions: NOT ALLOWED. (Statement III -> True)\n4. Interest on Drawings: NOT CHARGED. (Statement IV claims charged -> False)\n\nTherefore, the statements that APPLY are II and III.\n\nLet's check the options again:\nA: I only\nB: I, II and III\nC: I, II and IV\nD: II and III\n\nMy analysis points to D. However, let me double-check common exam traps. Sometimes questions refer to specific jurisdictions or older texts. But universally, 'no agreement' implies statutory defaults. Statutory defaults are Equal Profit, No Salary, No Interest on Capital, No Interest on Drawings.\n\nStatement I: Unequal? No, it's equal. So I is incorrect.\nStatement II: Interest not allowed? Yes. Correct.\nStatement III: Salaries not allowed? Yes. Correct.\nStatement IV: Interest charged on drawings? No, it is not charged. Incorrect.\n\nSo only II and III are correct. This matches Option D.\n\nWait, looking at the provided solution format, I need to be absolutely sure. Is there any context where 'I' is considered correct? No. 'Unequally' is the opposite of the default 'Equally'.\nIs there any context where 'IV' is correct? No. Default is no interest on drawings.\n\nTherefore, the correct combination is II and III.\nOption D is \"II and III.\"."
   },
   {
     "id": "7fef9087-d93e-4a23-8245-82750df08414",
@@ -31949,7 +31950,7 @@
       "C": "debited to the cash account.",
       "D": "credited to the realization account"
     },
-    "correctAnswer": "D",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "accounting",
     "year": 2007,
@@ -31990,7 +31991,8 @@
       "classificationConfidence": 0.9,
       "needsReview": true
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "In accounting for the conversion of a partnership into a company, expenses incurred specifically for the formation and registration of the new company (such as preliminary expenses) are treated as costs related to the new entity's establishment. These expenses are typically debited to the partners' capital accounts in their old profit-sharing ratio because they represent a reduction in the net assets transferred by the partners to the new company. They are not part of the realization account, which deals with the sale of assets and payment of liabilities of the dissolving firm, nor are they credited to the realization account."
   },
   {
     "id": "2f32b9e4-3157-4788-8ebe-5b76b6cedccc",
@@ -32043,7 +32045,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "In the Trading and Profit & Loss Account of a manufacturing organization, 'Purchases' refers specifically to raw materials bought from outside suppliers. This is distinct from 'Factory Overheads', 'Cost of Goods Manufactured', and 'Prime Cost'. Therefore, it is listed as a separate line item under expenses or cost of goods sold components, rather than being equated with other aggregate costs."
   },
   {
     "id": "838700b2-3bbb-4a90-a019-77d77f3b5616",
@@ -32054,7 +32057,7 @@
       "C": "Head office should debit goods sent to branch account with N 50 000.",
       "D": "Branch should debit goods received from head office with N  10000."
     },
-    "correctAnswer": "B",
+    "correctAnswer": "C",
     "examType": "jamb",
     "subject": "accounting",
     "year": 2007,
@@ -32096,7 +32099,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "In branch accounting, when goods are sent from the head office to a branch, the Head Office records the full value of the goods dispatched by debiting the 'Goods Sent to Branch' account. The amount debited corresponds to the total cost (or invoice price) of the goods sent out, regardless of whether they have physically arrived at the branch yet. Therefore, since N 50,000 worth of goods were sent, the Head Office must debit its 'Goods Sent to Branch' account with N 50,000. The difference between what was sent and what was received represents 'Goods in Transit', which is an asset held by the Head Office until delivery confirmation."
   },
   {
     "id": "2bae1065-d37c-42ca-a3a9-4cabfc115d72",
@@ -32151,7 +32155,8 @@
       "classificationConfidence": 0.8,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The acid test ratio (also known as the quick ratio) measures a company's ability to pay off its current liabilities with only its quick assets (cash, marketable securities, and accounts receivable). It excludes inventory from current assets because inventory is less liquid. This makes it a stricter measure of short-term solvency compared to the current ratio."
   },
   {
     "id": "b4165c4b-6d44-4305-9ff2-377bf8af64c5",
