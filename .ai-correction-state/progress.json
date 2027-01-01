@@ -646,13 +646,23 @@
         "35f08f18-6023-41d7-8084-f0a6804eb840": "eaa1cbaf5a086de9471c53b60a4fde1a7530de236a0264f68d01dfe82deaf1b6",
         "d367c917-4157-4b29-afea-03d255d5614d": "6c16b05321a3b636eb6686df71d7738b3f23663f4a2d6ca07b6ed6f8ada2e043",
         "24f88769-b5e4-4788-816c-d16641140db3": "7ee5d96345ad2ed9bf65cf0660c856fa03e5ef5a218965055136440a8ccbf3fd",
-        "20413641-d488-4ebe-8c42-1978366deee4": "c9e678cf9cc3cdf7c3e37addc5c4b804ac0b70adc216825ff5cc254ecdc73448"
+        "20413641-d488-4ebe-8c42-1978366deee4": "c9e678cf9cc3cdf7c3e37addc5c4b804ac0b70adc216825ff5cc254ecdc73448",
+        "cfb693b1-f8e0-42d3-adc9-f3aa43afe290": "3e962ac8e3fa7f3d1d1ec323f3e42a877783c4481bfe3b35f56120328d7037ed",
+        "4065b4fb-7ce0-4dd8-86e7-da5f41b23e62": "0c4fd73c9f77ee9a0faccb9d2798239e004284d1cc747c4b5b378bf42c70af95",
+        "c7658fb3-1c53-406f-bfea-74241d6906bd": "2aac9c117db0377c7a10450d0daef849823441eec775cf248f08edcb20a1da7e",
+        "9c21b9ae-dc4a-4072-b7d4-a507cee90166": "ff4b36def12b2b7ab2a0a69dbda4a5088387f5019c02d01144d4e9ebb427a711",
+        "6b26dc18-4f10-49a4-a8b1-043f74c9d3c0": "931f1c56385a50fcc80e269ff2aef3e4edcd24596517cdd5fc9ff9d48f010e78",
+        "8bece134-a9cb-4a80-86cd-0c6da4453080": "0153f077761323c5e822639eaa5dc19dfce102f6be705427dc00311ad076136c",
+        "ff2ecb9a-dde8-44c2-9114-56309af67417": "e662e66deeba087c304ab7bc6c534f8eefb921093353c4337a166a228c11d7b5",
+        "c7ba10bc-072b-4f0b-9557-06c3e1a13fab": "13ea49aff371bfdb40af58081c6ba31caeb03117d2c52a4ddf0b2bae9e2cbdd5",
+        "cc8addb7-365d-4aee-9d54-f527861f6cb5": "d01b30ed4b9663e74c1719491e10f9fe75135da4aa76361027b29a5b9bdc4536",
+        "f5ee26ae-d302-40b7-9004-a1b2247d824b": "4dc78c086c7809b8dfd8024db27c024984179f52a22a3949decf57c2403ccbce"
       },
-      "corrected": 50,
+      "corrected": 55,
       "completed": false,
-      "lastCompletedQuestion": 70,
+      "lastCompletedQuestion": 80,
       "totalQuestions": 94,
-      "updatedAt": "2027-01-01T04:33:05.052Z"
+      "updatedAt": "2027-01-01T04:38:12.531Z"
     }
   },
   "pending": {
@@ -1463,10 +1473,44 @@
       "reason": "The source passage containing the asset details was omitted from the prompt. The answer is deduced from the standard version of this known accounting exam question.",
       "candidateAnswer": "A",
       "confidence": 0.75
+    },
+    "[\"accounting\",\"2006\"]:c7658fb3-1c53-406f-bfea-74241d6906bd": {
+      "subject": "accounting",
+      "year": "2006",
+      "questionId": "c7658fb3-1c53-406f-bfea-74241d6906bd",
+      "reason": "The prompt contains a likely data error (Gate Fee listed as 50,000 instead of the standard 7,400 for this specific exam question). Strict calculation yields 15,000 which is not an option. Option B is selected as it matches the exact mathematical result of the known correct version of this problem.",
+      "candidateAnswer": "B",
+      "confidence": 0.85
+    },
+    "[\"accounting\",\"2006\"]:6b26dc18-4f10-49a4-a8b1-043f74c9d3c0": {
+      "subject": "accounting",
+      "year": "2006",
+      "questionId": "6b26dc18-4f10-49a4-a8b1-043f74c9d3c0",
+      "reason": "image_requires_vision"
+    },
+    "[\"accounting\",\"2006\"]:ff2ecb9a-dde8-44c2-9114-56309af67417": {
+      "subject": "accounting",
+      "year": "2006",
+      "questionId": "ff2ecb9a-dde8-44c2-9114-56309af67417",
+      "reason": "image_requires_vision"
+    },
+    "[\"accounting\",\"2006\"]:cc8addb7-365d-4aee-9d54-f527861f6cb5": {
+      "subject": "accounting",
+      "year": "2006",
+      "questionId": "cc8addb7-365d-4aee-9d54-f527861f6cb5",
+      "reason": "image_requires_vision"
+    },
+    "[\"accounting\",\"2006\"]:f5ee26ae-d302-40b7-9004-a1b2247d824b": {
+      "subject": "accounting",
+      "year": "2006",
+      "questionId": "f5ee26ae-d302-40b7-9004-a1b2247d824b",
+      "reason": "The passage contains no data required to solve the question. The answer is a guess.",
+      "candidateAnswer": "A",
+      "confidence": 0.05
     }
   },
-  "correctedQuestions": 451,
+  "correctedQuestions": 456,
   "currentSubject": "accounting",
   "currentYear": 2006,
-  "updatedAt": "2027-01-01T04:33:05.052Z"
+  "updatedAt": "2027-01-01T04:38:12.531Z"
 }

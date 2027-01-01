@@ -28468,7 +28468,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "In accounting, when assets are revalued downwards (a loss on revaluation), the asset account is credited to reduce its book value. The corresponding debit entry records the decrease in equity or capital. This specific adjustment for gains and losses arising from the revaluation of assets and liabilities during the conversion of a sole proprietorship into a partnership is recorded in a temporary nominal account called the 'Revaluation Account' (also known as Profit and Loss Adjustment Account). Therefore, a loss is debited to the Revaluation Account."
   },
   {
     "id": "c7658fb3-1c53-406f-bfea-74241d6906bd",
@@ -31081,7 +31082,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "waec"
+    "exam": "waec",
+    "explanation": "Revenue expenditures are costs incurred in the ordinary course of business to maintain existing assets or generate current period revenue. They are expensed immediately against income. Capital expenditures are funds used by a company to acquire, upgrade, and maintain physical assets such as property, plants, buildings, technology, or equipment. These are capitalized on the balance sheet and depreciated over their useful life."
   },
   {
     "id": "9c21b9ae-dc4a-4072-b7d4-a507cee90166",
@@ -31133,7 +31135,8 @@
       "classificationConfidence": 0.8,
       "needsReview": false
     },
-    "exam": "waec"
+    "exam": "waec",
+    "explanation": "A trade discount is defined as a deduction from the list price (or cost price) of goods offered by the seller to the buyer, typically to stimulate patronage, encourage bulk buying, or maintain competitive pricing. It is not recorded in the books of accounts but affects the invoice value directly."
   },
   {
     "id": "8bece134-a9cb-4a80-86cd-0c6da4453080",
@@ -31144,7 +31147,7 @@
       "C": "General journal",
       "D": "Purchases journal"
     },
-    "correctAnswer": "C",
+    "correctAnswer": "B",
     "examType": "waec",
     "subject": "accounting",
     "year": 2006,
@@ -31186,7 +31189,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "waec"
+    "exam": "waec",
+    "explanation": "In double-entry bookkeeping, most subsidiary books (journals) serve only as a record of transactions before posting to the ledger. However, the Cash Book is unique because it serves two purposes: it records all cash and bank receipts and payments (acting as a journal/prime entry book) AND it acts as the Cash Account in the Ledger, showing the balance of cash held by the business. Therefore, it is both a journal and an account."
   },
   {
     "id": "c7ba10bc-072b-4f0b-9557-06c3e1a13fab",
@@ -31197,7 +31201,7 @@
       "C": "II and III only",
       "D": "ll and IV only."
     },
-    "correctAnswer": "D",
+    "correctAnswer": "A",
     "examType": "waec",
     "subject": "accounting",
     "year": 2006,
@@ -31239,7 +31243,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "waec"
+    "exam": "waec",
+    "explanation": "In a three-column cash book, the standard columns are Cash, Bank, and Discount. The Cash and Bank columns record actual movements of money (receipts and payments) and affect the entity's financial position directly. The Discount Allowed and Discount Received columns do not involve any real movement of cash; they are used solely to record discounts taken or given on credit transactions for convenience in maintaining double-entry records. Therefore, these two discount columns are considered memorandum entries."
   },
   {
     "id": "f5ee26ae-d302-40b7-9004-a1b2247d824b",
