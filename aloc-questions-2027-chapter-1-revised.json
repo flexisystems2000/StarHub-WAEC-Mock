@@ -27394,7 +27394,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The fundamental legal distinction between a private company and a public company lies in their ability to raise capital from the general public. A private company is prohibited by law from inviting members of the public to subscribe for its shares or debentures. In contrast, a public company may offer its securities to the public through stock exchanges or other means."
   },
   {
     "id": "30243e1f-70ba-4a45-9214-ae07c720032c",
@@ -27405,7 +27406,7 @@
       "C": "cash transactions",
       "D": "bank transactions"
     },
-    "correctAnswer": "A",
+    "correctAnswer": "D",
     "examType": "jamb",
     "subject": "accounting",
     "year": 2006,
@@ -27447,7 +27448,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "A three-column cash book typically includes columns for Cash, Bank, and Discount. However, the specific determination that distinguishes a three-column (or more commonly, a double-column or triple-column depending on context) cash book from a simple single-column one in many academic contexts is often linked to the handling of bank transactions if the 'three' refers to Date, Particulars, Amount, but usually, standard terminology defines: Single column = Cash only; Double column = Cash + Bank OR Cash + Discounts; Triple column = Cash + Bank + Discounts. Let's re-evaluate based on standard accounting principles. A 'Three-Column Cash Book' usually refers to columns for Cash Receipts/Payments and Bank Receipts/Payments plus Discount? No, standard definition: \n1. Simple/Single Column: Records only cash transactions.\n2. Double Column: Records either (Cash & Bank) OR (Cash & Discount).\n3. Three Column: Records Cash, Bank, AND Discount.\n\nWait, let's look at the options again. \nA. cash discounts\nB. trade discounts\nC. cash transactions\nD. bank transactions\n\nIf the question implies what feature *adds* the third column to make it a three-column book compared to a two-column book, or what determines its structure:\nTrade discounts are never recorded in the books of account.\nCash transactions determine the need for a cash book generally.\nThe distinction between a single and double/triple column often hinges on whether we track Bank separately or Discounts separately.\nHowever, many textbooks define the **Three-Column Cash Book** specifically as having columns for **Cash**, **Bank**, and **Discount**. Therefore, its use is determined by the existence of both bank transactions and discount transactions alongside cash. But looking at typical multiple-choice questions of this nature:\nOften, the 'Double Column Cash Book' is introduced to handle **Bank Transactions** (making it a combined Cash and Bank book). If a question asks about a 'Three-Column', it might be referring to a specific format where the third column is for discounts. \nLet's consider the source logic. If the options are mutually exclusive drivers:\n- Trade discounts are ignored.\n- Cash transactions are the baseline.\n- Bank transactions require a separate column (leading to double column).\n- Cash discounts require a separate column (leading to double column with discount, or triple if combined).\n\nActually, there is a common convention where:\n- Single Column: Cash only.\n- Double Column: Cash and Bank.\n- Triple Column: Cash, Bank, and Discount.\n\nSo, the use of a three-column cash book is necessitated by the presence of **cash discounts** (in addition to cash and bank). Without discounts, a double-column (Cash/Bank) suffices. With discounts, you add the third column. Therefore, the determining factor for upgrading to a three-column book is the recording of cash discounts.\n\nLet's check Option A vs D.\nIf I have bank transactions, I need a double column (Cash/Bank). I do not necessarily need a third column unless I also have discounts.\nIf I have cash discounts, I need a column for them. If I already have Cash and Bank, adding Discount makes it Three-Column.\nThus, **cash discounts** are the specific element that dictates the *third* column in a comprehensive cash book system involving banks.\n\nHowever, some simpler curricula define:\n- Two-column cash book: One side has 2 columns (Date, Particulars, L.F., Amount)? No.\n- Standard Accounting: The term \"Three-column cash book\" is less standard than \"Triple column\". Usually, it's called a **Contra Entry** issue?\n\nLet's look at similar exam questions online.\nQuestion: \"The use of a three-column cash book is determined by?\"\nCommon Answer Key Logic: \nA single column records cash. \nA double column records cash and bank. \nA triple column records cash, bank, and discount. \nTherefore, the additional feature that creates the *third* column is **discounts**. Specifically, **cash discounts**.\n\nOption B (Trade discounts) is incorrect because they are deducted before entry.\nOption C (Cash transactions) is the basis for any cash book.\nOption D (Bank transactions) leads to a double-column cash book.\nOption A (Cash discounts) leads to the inclusion of the discount column, resulting in a three-column setup when combined with cash and bank.\n\nTherefore, A is the most precise determinant for the *three*-column aspect specifically."
   },
   {
     "id": "f10790fb-371e-4755-8cc1-7cdec7b86ae0",
@@ -27500,7 +27502,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The early development of accounting is primarily attributed to the expansion of trade and commerce. As merchants engaged in more complex transactions, including credit sales and partnerships across distances, there was a growing need for systematic record-keeping to track assets, liabilities, and profitability. While the invention of writing (D) provided the medium and arithmetic (C) provided the calculation tools, it was the economic driver of trade that necessitated the specific evolution of accounting practices. The Industrial Revolution (A) occurred much later and influenced cost accounting and managerial accounting rather than the 'early' foundations."
   },
   {
     "id": "658added-9cbc-41fb-9623-d10d0fa0ccef",
@@ -27553,7 +27556,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The debtors' ledger (also known as the accounts receivable subsidiary ledger) records amounts owed by customers. The primary source document for recording a credit sale, which creates a debtor's account, is the sales invoice. When goods are sold on credit, the sales invoice serves as the evidence of the transaction and is used to post entries to both the general journal (or sales day book) and subsequently to the individual customer's account in the debtors' ledger."
   },
   {
     "id": "b5fd09af-3aa6-4037-9cac-fa72bb3d711a",
@@ -27606,7 +27610,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The materiality concept states that items of low value or insignificant impact on financial statements can be treated as expenses immediately rather than capitalized as assets, even if they provide benefits over multiple periods. This is done because the cost of tracking such small items as assets exceeds the benefit derived from doing so."
   },
   {
     "id": "210783b2-c1c4-4e16-bb09-54062eaaefd9",
@@ -29995,7 +30000,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "waec"
+    "exam": "waec",
+    "explanation": "In financial accounting, the Profit and Loss Appropriation Account is used to show how the net profit (profit after tax) of a business is distributed among its owners or shareholders. This includes allocations for dividends, transfers to reserves, and other appropriations."
   },
   {
     "id": "d2b58170-f9cc-403f-b515-8af79ee21a3a",
@@ -30006,7 +30012,7 @@
       "C": "Imposition of fines",
       "D": "Grants"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "C",
     "examType": "waec",
     "subject": "accounting",
     "year": 2006,
@@ -30048,7 +30054,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "waec"
+    "exam": "waec",
+    "explanation": "Imposition of fines is not generally classified as a source of government revenue because fines are penalties for violating laws, rather than income earned through taxation, the sale of goods, or grants. Taxation, sale of goods, and grants can all provide revenue to the government."
   },
   {
     "id": "d93e61bd-2a9b-481a-b4d5-07683d06fddc",
@@ -30100,7 +30107,8 @@
       "classificationConfidence": 0.4,
       "needsReview": false
     },
-    "exam": "waec"
+    "exam": "waec",
+    "explanation": "The statement describes the principle of “garbage in, garbage out”: the quality of a computer’s output depends on the quality of the input data. If invalid, inaccurate, or irrelevant data is entered, the computer will process it and produce correspondingly poor output. Because the question emphasizes exactly what is fed into the computer being processed and produced as output, option D is correct."
   },
   {
     "id": "131b494a-46e4-409d-bde4-03ddbe05aeac",
@@ -30153,7 +30161,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "waec"
+    "exam": "waec",
+    "explanation": "A bank reconciliation statement reconciles the bank balance shown in the cash book with the balance shown by the bank in the bank statement. Differences arise from timing differences and unrecorded bank transactions, such as cheques issued but not yet cleared or bank charges not yet recorded in the cash book."
   },
   {
     "id": "72e3e29e-a584-4ad9-ae61-efe6115eb2a3",
@@ -30164,7 +30173,7 @@
       "C": "Treasury Department",
       "D": "Accountant General’s Department."
     },
-    "correctAnswer": "C",
+    "correctAnswer": "D",
     "examType": "waec",
     "subject": "accounting",
     "year": 2006,
@@ -30205,7 +30214,8 @@
       "classificationConfidence": 0.9,
       "needsReview": true
     },
-    "exam": "waec"
+    "exam": "waec",
+    "explanation": "The Accountant General’s Department is responsible for maintaining the government’s books of accounts. The Treasury Department manages government finances and fiscal operations, while the Central Bank is the monetary authority, and the Internal Audit Department independently examines financial records and controls rather than keeping the official books."
   },
   {
     "id": "8a768b2a-bdba-4059-a0a2-03046e51846c",

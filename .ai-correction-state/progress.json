@@ -606,13 +606,23 @@
         "386bc812-0b08-4609-b586-189d76ff739c": "76e2478db4d25ea28533d53318e8aaaf9e5757f66b32a98c42ade196194409d7",
         "7dd8a987-e42a-4ed7-b658-f92ff885a970": "3b720b8710f2c51b34bacd08fa2c85d263c235334741a7144b33ef33e03459bc",
         "3b670245-4f5c-4f28-abc6-ee11f1e03230": "c1bdd080534003383c967da5811f127d7187ac07dff1900011ddc02024be5d0d",
-        "17e5959e-41c2-464b-bc65-0767597c0893": "00ee43ea4e981f227320cd511db4e84f6f120ec7e000f5f5759e6ae812e6d612"
+        "17e5959e-41c2-464b-bc65-0767597c0893": "00ee43ea4e981f227320cd511db4e84f6f120ec7e000f5f5759e6ae812e6d612",
+        "e83dedb2-1d22-4ff9-a2e0-b45c961151de": "2bf7ae7eb8d0075d7040ae576f061b111aee7bba6d7fd84639c8288f21f310e7",
+        "493a3b77-56ff-4f72-8416-7017af009196": "8447d1d05f02b42f1012ca94fc042c461d8c79220860b05a6871a5deeebf0514",
+        "30243e1f-70ba-4a45-9214-ae07c720032c": "feb9d57581194509934abbc965b311b67cb2e93f7bbe147af6693d094895d99d",
+        "d2b58170-f9cc-403f-b515-8af79ee21a3a": "e36cd116215a1834f5d1011728daf00de336e5e41afdb59cd33486aed10ded29",
+        "f10790fb-371e-4755-8cc1-7cdec7b86ae0": "8d9a0bba39c82cf02b1988b8a6a481c03958fa972b38e624e4d09e394822356d",
+        "d93e61bd-2a9b-481a-b4d5-07683d06fddc": "50b92573ec25c74e372ee97a666c0fcc3c50867a734db5c96832d9f413b49930",
+        "658added-9cbc-41fb-9623-d10d0fa0ccef": "fe72f28a67cdbe5deb35f80b8212121c3b027f13053f8a8cafabfdc92cdb3058",
+        "131b494a-46e4-409d-bde4-03ddbe05aeac": "925e2149ae44a5c75a750b1f9e3419954b858a646f7a5c06f540c0c00839136e",
+        "b5fd09af-3aa6-4037-9cac-fa72bb3d711a": "14223e44e250c3047f58556f4fed61cde2aba14bc5d7bd371da43bcbee151b9c",
+        "72e3e29e-a584-4ad9-ae61-efe6115eb2a3": "6a065a77cdffcff36af06b3545b4a41a4c1262fccc0f59f4d5249d1878c91d46"
       },
-      "corrected": 23,
+      "corrected": 33,
       "completed": false,
-      "lastCompletedQuestion": 30,
+      "lastCompletedQuestion": 40,
       "totalQuestions": 94,
-      "updatedAt": "2026-12-31T23:40:25.244Z"
+      "updatedAt": "2027-01-01T00:27:56.297Z"
     }
   },
   "pending": {
@@ -1327,8 +1337,8 @@
       "confidence": 0.6
     }
   },
-  "correctedQuestions": 424,
+  "correctedQuestions": 434,
   "currentSubject": "accounting",
   "currentYear": 2006,
-  "updatedAt": "2026-12-31T23:40:25.244Z"
+  "updatedAt": "2027-01-01T00:27:56.297Z"
 }
