@@ -677,6 +677,18 @@
       "lastCompletedQuestion": 94,
       "totalQuestions": 94,
       "updatedAt": "2027-01-01T04:46:13.905Z"
+    },
+    "[\"accounting\",\"2007\"]": {
+      "done": {
+        "41bf90b9-ac91-4915-aa52-12e76fac82dc": "74f28ab188393c895b64a757a0562c443f798b6f3d732a7d0a126f84a13bb863",
+        "c6738967-811c-4dfa-8838-5191634cbd01": "2ce4ba6df1a737c306a3e608646c0791882e215ed76c038cae934bc0e46b11cc",
+        "7077f25c-d429-4d3d-a021-4674162b8cbe": "8e8f0edaa7d99bd0ac59c77397fb6442434e8d4a700482a36d606201c68d1295"
+      },
+      "corrected": 1,
+      "completed": false,
+      "lastCompletedQuestion": 3,
+      "totalQuestions": 42,
+      "updatedAt": "2027-01-01T15:15:33.536Z"
     }
   },
   "pending": {
@@ -1579,10 +1591,26 @@
       "year": "2006",
       "questionId": "152ded9e-241f-4113-b094-73a1bf95388f",
       "reason": "image_requires_vision"
+    },
+    "[\"accounting\",\"2007\"]:c6738967-811c-4dfa-8838-5191634cbd01": {
+      "subject": "accounting",
+      "year": "2007",
+      "questionId": "c6738967-811c-4dfa-8838-5191634cbd01",
+      "reason": "The passage provided is empty. It is impossible to solve an accounting calculation without numerical data. The answer is guessed based on external knowledge of similar exam questions, violating the instruction to use only the supplied passage and not invent facts. A human reviewer should provide the actual table/data.",
+      "candidateAnswer": "D",
+      "confidence": 0.1
+    },
+    "[\"accounting\",\"2007\"]:7077f25c-d429-4d3d-a021-4674162b8cbe": {
+      "subject": "accounting",
+      "year": "2007",
+      "questionId": "7077f25c-d429-4d3d-a021-4674162b8cbe",
+      "reason": "The passage contains no financial data to compute the opening cash balance. The answer is an unverified guess due to missing information.",
+      "candidateAnswer": "A",
+      "confidence": 0.1
     }
   },
-  "correctedQuestions": 461,
+  "correctedQuestions": 462,
   "currentSubject": "accounting",
-  "currentYear": 2006,
-  "updatedAt": "2027-01-01T04:46:13.905Z"
+  "currentYear": 2007,
+  "updatedAt": "2027-01-01T15:15:33.536Z"
 }
