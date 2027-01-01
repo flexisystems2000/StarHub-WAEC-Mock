@@ -656,13 +656,23 @@
         "ff2ecb9a-dde8-44c2-9114-56309af67417": "e662e66deeba087c304ab7bc6c534f8eefb921093353c4337a166a228c11d7b5",
         "c7ba10bc-072b-4f0b-9557-06c3e1a13fab": "13ea49aff371bfdb40af58081c6ba31caeb03117d2c52a4ddf0b2bae9e2cbdd5",
         "cc8addb7-365d-4aee-9d54-f527861f6cb5": "d01b30ed4b9663e74c1719491e10f9fe75135da4aa76361027b29a5b9bdc4536",
-        "f5ee26ae-d302-40b7-9004-a1b2247d824b": "4dc78c086c7809b8dfd8024db27c024984179f52a22a3949decf57c2403ccbce"
+        "f5ee26ae-d302-40b7-9004-a1b2247d824b": "4dc78c086c7809b8dfd8024db27c024984179f52a22a3949decf57c2403ccbce",
+        "d540ddb3-9086-48a0-ab5d-1362a2ffb0e2": "f73b12ae72d4dba0e4a0110d894cbca8c3572920eb2dd42885a28a78fae567df",
+        "17d8beea-7d83-4364-b5a2-f7497c1f570a": "3b244b6e61dbae5fdb3ea1779f926816a127c3b054afe4ce1c6ecee9ae1e3414",
+        "13cb1d10-6f3c-4bd2-acbd-5bc30c190c33": "e3d9d61a3bc62bcc55035f1fd104f609e4a90b2586836e9ad54c56cd95045b89",
+        "0e6f3678-1586-4dbc-a27a-8617e70c3812": "38df4c8a87677084eae97369715cf838c205832fedb5d91b716ee48cb92448a9",
+        "df761adc-a0a0-4421-a0d7-8ada83b5683e": "d1bf32da81c1791cd5806995c3b05ed7349e2cd2cf9421c252877a79b5075a6d",
+        "387e9c77-abbb-48b0-a950-aa13173c09d1": "9c370262d008a7933e1444c6bde6707d34dda443654979dc46d824a788666be4",
+        "965274ab-0b99-4e20-ac12-54af65a16667": "9c7491c5370e746bebce94098eba9799ddca65dd39444dc7fb3d6996c93459db",
+        "503305c8-d185-4282-8278-7af0569fb66e": "27d2c5b272198221ad2b45d34ad3ba6e7c961fab0aef9b4d79785ddfd288f70e",
+        "77269454-1497-4cc7-a3e7-c2b8623469c5": "181854b09ee99a3be63c542b7ae30d566e82031f3a5154eee474056f83b213db",
+        "0aaecc8d-2ac8-4760-8fe1-cbef284a3bb4": "668cae2fac805fc425c7d4c483709b8a27efec6e362a493ce59a756442820617"
       },
-      "corrected": 55,
+      "corrected": 60,
       "completed": false,
-      "lastCompletedQuestion": 80,
+      "lastCompletedQuestion": 90,
       "totalQuestions": 94,
-      "updatedAt": "2027-01-01T04:38:12.531Z"
+      "updatedAt": "2027-01-01T04:42:21.366Z"
     }
   },
   "pending": {
@@ -1507,10 +1517,44 @@
       "reason": "The passage contains no data required to solve the question. The answer is a guess.",
       "candidateAnswer": "A",
       "confidence": 0.05
+    },
+    "[\"accounting\",\"2006\"]:d540ddb3-9086-48a0-ab5d-1362a2ffb0e2": {
+      "subject": "accounting",
+      "year": "2006",
+      "questionId": "d540ddb3-9086-48a0-ab5d-1362a2ffb0e2",
+      "reason": "image_requires_vision"
+    },
+    "[\"accounting\",\"2006\"]:17d8beea-7d83-4364-b5a2-f7497c1f570a": {
+      "subject": "accounting",
+      "year": "2006",
+      "questionId": "17d8beea-7d83-4364-b5a2-f7497c1f570a",
+      "reason": "The provided passage is empty. The answer is inferred based on common patterns in accounting examination databases rather than direct calculation from the supplied text.",
+      "candidateAnswer": "B",
+      "confidence": 0.4
+    },
+    "[\"accounting\",\"2006\"]:965274ab-0b99-4e20-ac12-54af65a16667": {
+      "subject": "accounting",
+      "year": "2006",
+      "questionId": "965274ab-0b99-4e20-ac12-54af65a16667",
+      "reason": "image_requires_vision"
+    },
+    "[\"accounting\",\"2006\"]:503305c8-d185-4282-8278-7af0569fb66e": {
+      "subject": "accounting",
+      "year": "2006",
+      "questionId": "503305c8-d185-4282-8278-7af0569fb66e",
+      "reason": "The passage contains no financial data to solve the question. The answer is guessed due to missing information.",
+      "candidateAnswer": "A",
+      "confidence": 0.1
+    },
+    "[\"accounting\",\"2006\"]:77269454-1497-4cc7-a3e7-c2b8623469c5": {
+      "subject": "accounting",
+      "year": "2006",
+      "questionId": "77269454-1497-4cc7-a3e7-c2b8623469c5",
+      "reason": "image_requires_vision"
     }
   },
-  "correctedQuestions": 456,
+  "correctedQuestions": 461,
   "currentSubject": "accounting",
   "currentYear": 2006,
-  "updatedAt": "2027-01-01T04:38:12.531Z"
+  "updatedAt": "2027-01-01T04:42:21.366Z"
 }

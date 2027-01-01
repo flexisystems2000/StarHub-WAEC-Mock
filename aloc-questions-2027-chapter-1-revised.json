@@ -28786,7 +28786,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The head office records the transfer of goods to the branch at cost plus a mark-up. The debit entry in the Branch Stock Account represents the total value (Cost + Profit) recorded by the head office. Given a mark-up of 25% on cost, the selling price (or transfer price) is 125% of the cost. Therefore, if the debit amount is ₦40,000, this represents 125% of the cost. To find the profit component, we calculate: Profit = Total Value × [Mark-up / (100 + Mark-up)]. Substituting the values: Profit = ₦40,000 × (25/125) = ₦40,000 × 0.2 = ₦8,000."
   },
   {
     "id": "df761adc-a0a0-4421-a0d7-8ada83b5683e",
@@ -28839,7 +28840,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "In accounting, the cash book serves a dual purpose. It acts as a journal (book of original entry) because all receipts and payments of cash are recorded there first in chronological order. Simultaneously, it acts as a ledger (book of final entry) for the Cash account, maintaining the running balance of cash at bank and in hand. Other books like the sales day book are subsidiary journals that feed into the general ledger but do not themselves serve as ledgers for specific accounts in the same integrated way."
   },
   {
     "id": "965274ab-0b99-4e20-ac12-54af65a16667",
@@ -31401,7 +31403,8 @@
       "classificationConfidence": 0.8,
       "needsReview": false
     },
-    "exam": "waec"
+    "exam": "waec",
+    "explanation": "When the head office maintains all books of account (the debtors method or where HO keeps full records), goods sent to a branch are recorded by debiting the Branch Stock Account and crediting the Goods Sent to Branch Account. The 'Goods Sent to Branch' account acts as a contra-account to sales/stock outflow from the perspective of the Head Office's central ledger, effectively reducing the inventory value held at the HO level for those specific items transferred."
   },
   {
     "id": "387e9c77-abbb-48b0-a950-aa13173c09d1",
@@ -31454,7 +31457,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "waec"
+    "exam": "waec",
+    "explanation": "Departmental accounts are prepared to evaluate the financial performance of individual departments. This allows management to compare results (Option A), reward managers based on performance (Option C), and use data for policy formulation (Option D). Employing staff is a Human Resources function determined by operational needs, not directly by the preparation of departmental accounting reports."
   },
   {
     "id": "503305c8-d185-4282-8278-7af0569fb66e",
@@ -31560,7 +31564,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "waec"
+    "exam": "waec",
+    "explanation": "Overheads are ongoing indirect expenses incurred in running a factory. Factory rates, factory power, and factory depreciation are all recurring indirect costs classified as factory overheads. A factory building extension is a capital expenditure that adds to the value of a non-current asset; it is not an expense and therefore cannot be classified as an overhead."
   },
   {
     "id": "41bf90b9-ac91-4915-aa52-12e76fac82dc",
