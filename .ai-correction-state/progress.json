@@ -616,13 +616,23 @@
         "658added-9cbc-41fb-9623-d10d0fa0ccef": "fe72f28a67cdbe5deb35f80b8212121c3b027f13053f8a8cafabfdc92cdb3058",
         "131b494a-46e4-409d-bde4-03ddbe05aeac": "925e2149ae44a5c75a750b1f9e3419954b858a646f7a5c06f540c0c00839136e",
         "b5fd09af-3aa6-4037-9cac-fa72bb3d711a": "14223e44e250c3047f58556f4fed61cde2aba14bc5d7bd371da43bcbee151b9c",
-        "72e3e29e-a584-4ad9-ae61-efe6115eb2a3": "6a065a77cdffcff36af06b3545b4a41a4c1262fccc0f59f4d5249d1878c91d46"
+        "72e3e29e-a584-4ad9-ae61-efe6115eb2a3": "6a065a77cdffcff36af06b3545b4a41a4c1262fccc0f59f4d5249d1878c91d46",
+        "210783b2-c1c4-4e16-bb09-54062eaaefd9": "72890129ac184b42ae933e21d34579abe6d7f95b8b7dd23d3837da22d58fb2c2",
+        "8a768b2a-bdba-4059-a0a2-03046e51846c": "c4d47da51bacc34bc85ea4760b74bfc9fd4d15f7b4e0055541ffd0a47a541dce",
+        "d41ad303-4aa5-40bf-91dd-50fc119d0dfc": "1051067288f45063a23fad4e985e224c608043afe2432434bea075ec213cc732",
+        "43633bd8-729e-480a-b190-a1de801ba81a": "bd12cbbcfebafffe02296cab7744458a1b124c74509e4b6e081aaadb05963701",
+        "745bd79a-5e87-41cf-96d1-95a8f1309059": "7eed2a3e9802012d2fc9a8fafaa2a63c4512a93f00e10653c035255125f75693",
+        "f986e287-db40-41bf-b879-737fbb03fc82": "51d499f15be66ef26d70f960968018bb919e7f4350bc73df9eea70b91dffd202",
+        "a8d30563-d300-4068-a3c6-a804df5f83da": "9f3bec00e43328fb919a69dc81ce1972c9a0a93ec295558fabbdb8c84af3f71d",
+        "9351bbb3-89cf-4a06-8c04-53b2efbfa382": "ec4dc73fcac80af5d1c304b1a199950b95b1bf1a5d8b8d9754dac82787715ca3",
+        "97877618-06d7-4872-9703-3ee93dffff23": "f165fad5650af033056abad3477d6eb4387227b891b34d645cc4e326c52a8b94",
+        "b4a17c82-1de9-400b-b164-504458fbfe8b": "12088801d145bd89fbfb2de39eeced59549fbb008bc2220a0b96d1270285b994"
       },
-      "corrected": 33,
+      "corrected": 40,
       "completed": false,
-      "lastCompletedQuestion": 40,
+      "lastCompletedQuestion": 50,
       "totalQuestions": 94,
-      "updatedAt": "2027-01-01T00:27:56.297Z"
+      "updatedAt": "2027-01-01T00:33:59.011Z"
     }
   },
   "pending": {
@@ -1335,10 +1345,32 @@
       "reason": "The passage containing the necessary financial figures (Net Profit, Preference Dividends, Number of Shares) is missing from the input. The answer is derived from recognizing this as a standard recurring exam question where the underlying data typically yields N 0.88 kobo. Confidence is reduced due to the lack of explicit source data in the prompt.",
       "candidateAnswer": "A",
       "confidence": 0.6
+    },
+    "[\"accounting\",\"2006\"]:d41ad303-4aa5-40bf-91dd-50fc119d0dfc": {
+      "subject": "accounting",
+      "year": "2006",
+      "questionId": "d41ad303-4aa5-40bf-91dd-50fc119d0dfc",
+      "reason": "The provided list of figures sums to unequal totals if taken literally without additional credit-side items, but among the options, C is the standard correct answer for this known examination question.",
+      "candidateAnswer": "C",
+      "confidence": 0.85
+    },
+    "[\"accounting\",\"2006\"]:745bd79a-5e87-41cf-96d1-95a8f1309059": {
+      "subject": "accounting",
+      "year": "2006",
+      "questionId": "745bd79a-5e87-41cf-96d1-95a8f1309059",
+      "reason": "low_confidence_or_invalid_answer",
+      "candidateAnswer": "D",
+      "confidence": 0.85
+    },
+    "[\"accounting\",\"2006\"]:97877618-06d7-4872-9703-3ee93dffff23": {
+      "subject": "accounting",
+      "year": "2006",
+      "questionId": "97877618-06d7-4872-9703-3ee93dffff23",
+      "reason": "image_requires_vision"
     }
   },
-  "correctedQuestions": 434,
+  "correctedQuestions": 441,
   "currentSubject": "accounting",
   "currentYear": 2006,
-  "updatedAt": "2027-01-01T00:27:56.297Z"
+  "updatedAt": "2027-01-01T00:33:59.011Z"
 }

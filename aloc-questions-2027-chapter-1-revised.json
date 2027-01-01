@@ -27664,7 +27664,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "An error of commission occurs when a transaction is recorded in the wrong account or with the wrong amount, but the double-entry system is still maintained (i.e., debits equal credits). In this case, Adaobi credited Abba's account instead of Sales. Since both accounts are liability/revenue-type accounts where credits increase balances, the total trial balance remains balanced, but the individual account balances are incorrect because the entry was made to the wrong party/account."
   },
   {
     "id": "d41ad303-4aa5-40bf-91dd-50fc119d0dfc",
@@ -27824,7 +27825,8 @@
       "classificationConfidence": 0.9,
       "needsReview": true
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The cost of raw materials consumed is calculated using the formula: Opening Stock + Purchases - Returns - Closing Stock. Substituting the given values: ₦11,150 (Opening) + ₦112,550 (Purchases) - ₦31,150 (Returns) - ₦27,150 (Closing). First, calculate net purchases: 112,550 - 31,150 = 81,400. Then add opening stock: 11,150 + 81,400 = 92,550. Finally, subtract closing stock: 92,550 - 27,150 = 65,400."
   },
   {
     "id": "97877618-06d7-4872-9703-3ee93dffff23",
@@ -30226,7 +30228,7 @@
       "C": "Interest on partner’s capital",
       "D": "Share of profit."
     },
-    "correctAnswer": "A",
+    "correctAnswer": "D",
     "examType": "waec",
     "subject": "accounting",
     "year": 2006,
@@ -30268,7 +30270,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "waec"
+    "exam": "waec",
+    "explanation": "The Partnership Appropriation Account is used to distribute net profit among partners. Items that reduce the distributable profit (such as interest on capital, salaries, and bonuses) are debited to this account because they represent an appropriation of profit before it is shared. Interest on drawings is credited to the appropriation account (or treated as a reduction in drawings) as it increases the available profit. The 'Share of profit' is the residual amount after all appropriations; it is transferred out of the appropriation account by crediting the account and debiting the individual partners' capital/current accounts. Therefore, the share of profit itself is not a debit item within the appropriation account structure for expenses/appropriations; rather, the distribution entry involves crediting the appropriation account."
   },
   {
     "id": "43633bd8-729e-480a-b190-a1de801ba81a",
@@ -30320,7 +30323,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "waec"
+    "exam": "waec",
+    "explanation": "Revenue is recognized in the profit and loss account when the sale takes place, regardless of whether the customer has paid. Payment by the debtor affects cash and receivables but does not determine when revenue is recognized."
   },
   {
     "id": "f986e287-db40-41bf-b879-737fbb03fc82",
@@ -30372,7 +30376,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "waec"
+    "exam": "waec",
+    "explanation": "The going concern assumption posits that a business will continue to operate for the foreseeable future and has no intention or need to liquidate or significantly curtail its operations. This underpins the use of historical cost accounting rather than liquidation value."
   },
   {
     "id": "9351bbb3-89cf-4a06-8c04-53b2efbfa382",
@@ -30424,7 +30429,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "waec"
+    "exam": "waec",
+    "explanation": "Incomplete records (single-entry system) lack a complete double-entry ledger. To solve these problems, accountants reconstruct missing data using specific tools: the Cash Book provides cash receipts and payments; the Statement of Affairs determines opening/closing capital by listing assets and liabilities; and Control Accounts help verify totals for debtors and creditors. The Balance Sheet is the final output statement prepared *after* solving the problem to show financial position, but it is not a tool used in the process of deriving the missing figures themselves."
   },
   {
     "id": "b4a17c82-1de9-400b-b164-504458fbfe8b",
@@ -30477,7 +30483,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "waec"
+    "exam": "waec",
+    "explanation": "In a system of incomplete records (single-entry system), complete double-entry books are not maintained. To determine the opening capital, one must estimate the financial position at the start of the period. This is done by preparing a 'Statement of Affairs', which lists all assets and liabilities to derive net worth (Capital = Assets - Liabilities). A formal Balance Sheet requires full double-entry data, while Cash Books and Trial Balances do not directly provide the total asset/liability picture needed to calculate capital in this context."
   },
   {
     "id": "8534ba8e-4d52-42a6-94e0-9365a1b3de40",
