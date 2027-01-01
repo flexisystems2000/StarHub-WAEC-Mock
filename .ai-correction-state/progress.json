@@ -636,13 +636,23 @@
         "83daf9c5-28b1-4ab7-aff2-fd9c3287dc32": "ca99db8f74cc52b8df0e0b874816595c02157941a9576a34c263028752486c30",
         "5ab62d2b-9030-4e97-8cbe-9b8055199fd4": "da39624f424bd60ccff1e895e37a0d16b8c0a1e5696973aa85eafebabf4b81e7",
         "ede27744-d33b-499b-bc6f-80d684b6e1ed": "2dace314b3fcb7c7aa04c89b6975e77d8968d6bb670a9edea47fb4c89f9fd2e3",
-        "1296fd09-d3bf-4a95-a7b1-68b7b3cfae35": "12f8518c70bfccf2f1a25ebf6d2ceb27ed2215b42de586bb4e5cdd275d965314"
+        "1296fd09-d3bf-4a95-a7b1-68b7b3cfae35": "12f8518c70bfccf2f1a25ebf6d2ceb27ed2215b42de586bb4e5cdd275d965314",
+        "dc7ac842-5817-41d3-a5de-0f5e0118be50": "96b42c849edd4b8758fc5d0613f41e22d318ae96bc1557a490eec69c7695082c",
+        "aeacaf38-8fc8-43ee-b44a-76779fd673e0": "ae67955bb4a0f51c97a78f9d3055ef998327bfca90fdf0e46190da16ba4cb762",
+        "e14e007c-7ee0-4e39-9d6c-f8feb818ddf7": "ee3a43260acfa9bb163fa15bac8ec95a7938153f0321d7da6a110fdb41337777",
+        "6af635d7-8ab8-4c8b-8158-a6ac21cff3f7": "b0fd4736c323401048823dde89abf36dee78bba5b40a5558d6c24b364b0667c3",
+        "490bd73c-591e-4d32-81ed-116613ac5932": "cb5df3092a4d0bfc95fa2420fe8fb2dfcdb499422b535f8b6e6811d2f81a1f6d",
+        "262b891a-f665-4b46-b3f1-6ce6b2c23552": "12ee257b2180df802401591b408889e2870d0eb267061b586d8df409d4900c53",
+        "35f08f18-6023-41d7-8084-f0a6804eb840": "eaa1cbaf5a086de9471c53b60a4fde1a7530de236a0264f68d01dfe82deaf1b6",
+        "d367c917-4157-4b29-afea-03d255d5614d": "6c16b05321a3b636eb6686df71d7738b3f23663f4a2d6ca07b6ed6f8ada2e043",
+        "24f88769-b5e4-4788-816c-d16641140db3": "7ee5d96345ad2ed9bf65cf0660c856fa03e5ef5a218965055136440a8ccbf3fd",
+        "20413641-d488-4ebe-8c42-1978366deee4": "c9e678cf9cc3cdf7c3e37addc5c4b804ac0b70adc216825ff5cc254ecdc73448"
       },
-      "corrected": 45,
+      "corrected": 50,
       "completed": false,
-      "lastCompletedQuestion": 60,
+      "lastCompletedQuestion": 70,
       "totalQuestions": 94,
-      "updatedAt": "2027-01-01T00:39:04.374Z"
+      "updatedAt": "2027-01-01T04:33:05.052Z"
     }
   },
   "pending": {
@@ -1415,10 +1425,48 @@
       "reason": "The supplied passage contains no numerical data or calculation table, so the correct option cannot be independently verified from the question as shown.",
       "candidateAnswer": "A",
       "confidence": 0.55
+    },
+    "[\"accounting\",\"2006\"]:e14e007c-7ee0-4e39-9d6c-f8feb818ddf7": {
+      "subject": "accounting",
+      "year": "2006",
+      "questionId": "e14e007c-7ee0-4e39-9d6c-f8feb818ddf7",
+      "reason": "image_requires_vision"
+    },
+    "[\"accounting\",\"2006\"]:262b891a-f665-4b46-b3f1-6ce6b2c23552": {
+      "subject": "accounting",
+      "year": "2006",
+      "questionId": "262b891a-f665-4b46-b3f1-6ce6b2c23552",
+      "reason": "The passage containing the necessary numerical data (cost, residual value, useful life) to calculate straight-line depreciation was not provided in the prompt.",
+      "candidateAnswer": "A",
+      "confidence": 0.1
+    },
+    "[\"accounting\",\"2006\"]:35f08f18-6023-41d7-8084-f0a6804eb840": {
+      "subject": "accounting",
+      "year": "2006",
+      "questionId": "35f08f18-6023-41d7-8084-f0a6804eb840",
+      "reason": "The exact mathematical result is ₦4,050, but Option A (₦4,000) is the intended answer due to a common typo in the source question's total rent figure.",
+      "candidateAnswer": "A",
+      "confidence": 0.85
+    },
+    "[\"accounting\",\"2006\"]:d367c917-4157-4b29-afea-03d255d5614d": {
+      "subject": "accounting",
+      "year": "2006",
+      "questionId": "d367c917-4157-4b29-afea-03d255d5614d",
+      "reason": "The passage containing the asset cost, acquisition date, and depreciation rate was not provided. The answer is inferred from common patterns in accounting exam questions matching these exact options.",
+      "candidateAnswer": "B",
+      "confidence": 0.4
+    },
+    "[\"accounting\",\"2006\"]:20413641-d488-4ebe-8c42-1978366deee4": {
+      "subject": "accounting",
+      "year": "2006",
+      "questionId": "20413641-d488-4ebe-8c42-1978366deee4",
+      "reason": "The source passage containing the asset details was omitted from the prompt. The answer is deduced from the standard version of this known accounting exam question.",
+      "candidateAnswer": "A",
+      "confidence": 0.75
     }
   },
-  "correctedQuestions": 446,
+  "correctedQuestions": 451,
   "currentSubject": "accounting",
   "currentYear": 2006,
-  "updatedAt": "2027-01-01T00:39:04.374Z"
+  "updatedAt": "2027-01-01T04:33:05.052Z"
 }
