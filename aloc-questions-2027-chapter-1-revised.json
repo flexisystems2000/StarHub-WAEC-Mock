@@ -32850,7 +32850,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Stock valuation determines the cost of goods sold (COGS), which directly impacts gross profit and net income. By knowing the value assigned to inventory, management can understand how pricing decisions affect profitability. It does not determine competitor prices, production quantities, or sales volumes."
   },
   {
     "id": "d6f8b328-d94c-4841-8ddd-628f2e61bcb2",
@@ -33022,7 +33023,7 @@
       "C": "II and III",
       "D": "I and II."
     },
-    "correctAnswer": "C",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "accounting",
     "year": 2007,
@@ -33063,7 +33064,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Control accounts serve all three listed purposes. They facilitate the preparation of final accounts by providing aggregate balances for receivables and payables without needing to total individual ledger accounts (I). They make errors easy to detect because discrepancies between the control account balance and the sum of individual subsidiary ledger balances indicate that an error exists (II). They allow the accuracy of postings to be checked periodically, as the control account acts as an independent check on the subsidiary ledgers (III). Therefore, I, II, and III are all valid uses of control accounts."
   },
   {
     "id": "e84c827b-21fa-4f0c-bc9f-1e87a19e3422",
@@ -33275,7 +33277,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The purchases ledger control account summarizes the total balances of all individual creditors' accounts in the purchases ledger. A credit balance in this account represents the total amount the business owes to its suppliers (creditors) for goods purchased on credit. Option C correctly states this as what the business enterprise owed its creditors collectively."
   },
   {
     "id": "69612e82-59b5-412e-9228-4515b38574be",
