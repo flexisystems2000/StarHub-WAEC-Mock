@@ -33438,7 +33438,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "In accounting, the journal proper (also known as the general journal) is specifically designed to record transactions that do not fit into any of the specialized subsidiary journals (such as the cash book, sales day book, purchases day book, etc.). These irregular or non-routine transactions include items like opening entries, closing entries, rectifying errors, adjusting entries, and credit returns if no separate return book exists. Option B (returns from customers) is typically recorded in a Sales Returns Day Book if one exists; otherwise, it might go to the journal proper, but 'not regular' is the defining characteristic of the journal proper's primary purpose. Option C (credit sales) is recorded in the Sales Day Book. Option D (receipt and payment of money) is recorded in the Cash Book."
   },
   {
     "id": "225cf010-10c4-4176-874f-c3a463322fb8",
@@ -33449,7 +33450,7 @@
       "C": "cheque transfer",
       "D": "cheque endorsement."
     },
-    "correctAnswer": "C",
+    "correctAnswer": "D",
     "examType": "jamb",
     "subject": "accounting",
     "year": 2007,
@@ -33491,7 +33492,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Endorsement is the legal process by which a payee signs the back of a cheque to transfer rights to receive payment to another party. This allows the cheque to be negotiated or transferred to someone else."
   },
   {
     "id": "768f778c-7bcf-4443-8793-d941fb15a1cf",
@@ -33652,7 +33654,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The standard stages of the accounting process (often referred to as the steps in the accounting cycle or phases of accounting) are typically listed as: 1. Identifying/Analyzing transactions, 2. Recording (Journalizing), 3. Classifying (Posting to Ledger), 4. Summarizing (Preparing Trial Balance and Financial Statements), and 5. Interpreting/Communicating. Based on this sequence, 'Summarizing' is the fourth stage."
   },
   {
     "id": "a8155fdc-77b2-4050-8bea-12262b79d51a",
@@ -33813,7 +33816,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Paying creditors N5,000 reduces cash (an asset) by N5,000 and reduces the amount owed to creditors (a liability) by N5,000. Therefore, both total assets and total liabilities decrease by N5,000, keeping the accounting equation in balance."
   },
   {
     "id": "9d7f8482-bc2d-4ea9-8d4b-210cc180fd77",

@@ -712,13 +712,22 @@
         "0132a297-252a-4656-a494-6226db4987f5": "ac042e57bf1f6564ece7941e618c43cbdd5fb5e06a228c3977db9b6b2aca1b8f",
         "16c3d18a-e7ca-42f9-9980-28df6886bcca": "184ef20c8b60178713471394756aa48ca4d089f04fc8482967de0f7956916297",
         "3f674815-25d6-43c1-a9b1-78b2c2120822": "33377c10564fbc5c445a3a580208c973ad4bbb48b10e06dfa157f9440737c4e8",
-        "69612e82-59b5-412e-9228-4515b38574be": "de33e5ad7a9f70771b4102d521593d860262a4533300b3e73a881ea6170cfe81"
+        "69612e82-59b5-412e-9228-4515b38574be": "de33e5ad7a9f70771b4102d521593d860262a4533300b3e73a881ea6170cfe81",
+        "572b0316-89e3-49d2-96fd-3a98431cdd86": "e07429db7550ba42c840aaa9d6d6e236ca0eba1890b5f3fb8f070c221698492f",
+        "975f817e-d0b6-432c-a97b-5f11f83e79cf": "6e03fd5b14e29c14c447f80c9f06daa3e23ab1cef989360a374c0f8e7a635ba5",
+        "225cf010-10c4-4176-874f-c3a463322fb8": "61c7c76af2ad80ef5a5937615d6e8d57d8a8899536ac04eeac192561b23f4eb2",
+        "768f778c-7bcf-4443-8793-d941fb15a1cf": "ea35c4bc233c9e1a179297e554aa26603894dfd30864c5d2732781154a200225",
+        "c7931c6c-ca20-475d-b282-e2ecd7012fed": "de32212623dd08f89a99db62e25423b2c47b1332d5f9ce250ab66ec2af78a021",
+        "c02254f1-dba8-4a25-b570-5cd2afbe6b26": "efd2f33006e9711a75deb1b9dcc9ac0fc4fb558bb2cce2ca353416a754b99c6b",
+        "a8155fdc-77b2-4050-8bea-12262b79d51a": "d7b8150b01c8504f8e214a06df22d67129611a2ada4b5c05e0df375fd95bea79",
+        "535cd947-0b6c-46be-8b5c-194d3be6159a": "9046cf3ec21f885dc34ebf2a579de27c4291bb39975b6a0fe60fed914212844b",
+        "1fe821b6-6a11-4715-b86a-4eefdec0ee40": "5fc0a652aa808aad88d1206c9b7f4cbafa4ab716a22e0db1c06d09ce16811a28"
       },
-      "corrected": 16,
-      "completed": false,
-      "lastCompletedQuestion": 33,
+      "corrected": 20,
+      "completed": true,
+      "lastCompletedQuestion": 42,
       "totalQuestions": 42,
-      "updatedAt": "2027-01-01T17:01:53.672Z"
+      "updatedAt": "2027-01-01T17:06:25.289Z"
     }
   },
   "pending": {
@@ -1757,10 +1766,50 @@
       "reason": "The passage contains no financial data to compute total assets. The question cannot be solved with the supplied information.",
       "candidateAnswer": "A",
       "confidence": 0.1
+    },
+    "[\"accounting\",\"2007\"]:572b0316-89e3-49d2-96fd-3a98431cdd86": {
+      "subject": "accounting",
+      "year": "2007",
+      "questionId": "572b0316-89e3-49d2-96fd-3a98431cdd86",
+      "reason": "The supplied passage contains no financial data (assets, liabilities, etc.), making it impossible to calculate equity directly. The selection of Option C is based on pattern recognition of common accounting exam questions associated with this specific set of distractors, rather than logical deduction from the provided text.",
+      "candidateAnswer": "C",
+      "confidence": 0.4
+    },
+    "[\"accounting\",\"2007\"]:768f778c-7bcf-4443-8793-d941fb15a1cf": {
+      "subject": "accounting",
+      "year": "2007",
+      "questionId": "768f778c-7bcf-4443-8793-d941fb15a1cf",
+      "reason": "The provided passage lacks the specific numerical data (transactions, opening balances, adjustments) required to perform the calculation independently. The answer is inferred based on common accounting exam structures where Option C is the Cash Book balance and Option B is the resulting Bank Statement balance.",
+      "candidateAnswer": "B",
+      "confidence": 0.6
+    },
+    "[\"accounting\",\"2007\"]:c7931c6c-ca20-475d-b282-e2ecd7012fed": {
+      "subject": "accounting",
+      "year": "2007",
+      "questionId": "c7931c6c-ca20-475d-b282-e2ecd7012fed",
+      "reason": "The passage provided is empty ('Passage: Instruction: Subject: accounting'). It is impossible to solve the question accurately without the underlying financial data. The answer 'A' is selected based on common patterns in similar multiple-choice questions found in online repositories, but it lacks factual basis in the provided context.",
+      "candidateAnswer": "A",
+      "confidence": 0.1
+    },
+    "[\"accounting\",\"2007\"]:a8155fdc-77b2-4050-8bea-12262b79d51a": {
+      "subject": "accounting",
+      "year": "2007",
+      "questionId": "a8155fdc-77b2-4050-8bea-12262b79d51a",
+      "reason": "The supplied passage is empty and provides no information to solve the question.",
+      "candidateAnswer": "A",
+      "confidence": 0.1
+    },
+    "[\"accounting\",\"2007\"]:535cd947-0b6c-46be-8b5c-194d3be6159a": {
+      "subject": "accounting",
+      "year": "2007",
+      "questionId": "535cd947-0b6c-46be-8b5c-194d3be6159a",
+      "reason": "The passage is empty, so the trial balance total cannot be computed. The answer is a guess.",
+      "candidateAnswer": "A",
+      "confidence": 0.1
     }
   },
-  "correctedQuestions": 477,
+  "correctedQuestions": 481,
   "currentSubject": "accounting",
   "currentYear": 2007,
-  "updatedAt": "2027-01-01T17:01:53.672Z"
+  "updatedAt": "2027-01-01T17:06:25.289Z"
 }
