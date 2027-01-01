@@ -27945,7 +27945,7 @@
       "C": "₦734,000",
       "D": "₦806,000"
     },
-    "correctAnswer": "C",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "accounting",
     "year": 2006,
@@ -27986,7 +27986,8 @@
       "classificationConfidence": 0.9,
       "needsReview": true
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The cost of goods supplied by head office, after deducting goods returned to head office, is ₦800,000 − ₦34,000 = ₦766,000. This net cost is credited to the head office trading account. The opening and closing stocks and sales are not needed to determine the net cost of goods supplied."
   },
   {
     "id": "27efe05a-3b44-469e-bf40-55ab85a6dc94",
@@ -28092,7 +28093,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Interest on drawings is an adjustment made to distribute profits among partners according to their capital contributions and agreements. It is credited to the partner's current/capital account and debited in the Profit and Loss Appropriation Account, which shows how the net profit is appropriated (distributed) among the partners."
   },
   {
     "id": "ede27744-d33b-499b-bc6f-80d684b6e1ed",
@@ -28145,7 +28147,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Departmentalization involves dividing a business into distinct units or departments (such as by product line, geography, or function) and assigning costs and revenues to them. The primary purpose of this structure in managerial accounting is to evaluate the performance of each specific segment independently. Therefore, it shows the overall performance of a division rather than just the aggregate firm-wide results."
   },
   {
     "id": "dc7ac842-5817-41d3-a5de-0f5e0118be50",
@@ -30696,7 +30699,8 @@
       "classificationConfidence": 0.8,
       "needsReview": false
     },
-    "exam": "waec"
+    "exam": "waec",
+    "explanation": "A programme (or program) is defined as a set of instructions fed into a computer to accomplish a specific task. Input refers to data entered, output refers to results produced, and data refers to raw facts processed."
   },
   {
     "id": "1296fd09-d3bf-4a95-a7b1-68b7b3cfae35",
@@ -30748,7 +30752,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "waec"
+    "exam": "waec",
+    "explanation": "In accounting, a control account (also known as a total account) is a summary account in the general ledger that represents the aggregate balance of subsidiary ledgers. Its primary purpose is to ensure the accuracy of the subsidiary records by comparing their totals against the control account balance. While 'contra accounts' are used to offset other accounts (like Accumulated Depreciation), and 'ledger accounts' is a broad term for any account in a ledger, 'total accounts' is a recognized synonym for control accounts because they hold the total figures."
   },
   {
     "id": "aeacaf38-8fc8-43ee-b44a-76779fd673e0",

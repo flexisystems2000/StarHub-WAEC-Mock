@@ -626,13 +626,23 @@
         "a8d30563-d300-4068-a3c6-a804df5f83da": "9f3bec00e43328fb919a69dc81ce1972c9a0a93ec295558fabbdb8c84af3f71d",
         "9351bbb3-89cf-4a06-8c04-53b2efbfa382": "ec4dc73fcac80af5d1c304b1a199950b95b1bf1a5d8b8d9754dac82787715ca3",
         "97877618-06d7-4872-9703-3ee93dffff23": "f165fad5650af033056abad3477d6eb4387227b891b34d645cc4e326c52a8b94",
-        "b4a17c82-1de9-400b-b164-504458fbfe8b": "12088801d145bd89fbfb2de39eeced59549fbb008bc2220a0b96d1270285b994"
+        "b4a17c82-1de9-400b-b164-504458fbfe8b": "12088801d145bd89fbfb2de39eeced59549fbb008bc2220a0b96d1270285b994",
+        "bb090a7d-6b15-4f8e-aa58-db4a40333eac": "2e3a4296d45ebe4c5936856123f68384fc9641573f2c0ed4db1cf116d9fd37b5",
+        "8534ba8e-4d52-42a6-94e0-9365a1b3de40": "505520de2bb38273e00e7647fbc26b62d1cf3ac6f3fa816bce2b05821747761c",
+        "5a3e981b-4884-4a98-a843-e4982c0d984b": "ae2c9377dd05674cb4ab40c09fb11f5142b4dbc8021a379471d9ccdff2591730",
+        "bcee551b-100e-4048-bfde-c6c8f0256a63": "c84744d5d9e91e4207b05a74e39394857af5e4b88476cda5bf3fcfe2fa3e6932",
+        "27efe05a-3b44-469e-bf40-55ab85a6dc94": "d63f23ddf8875189506eeca6aad493a5aded8dad416102dc2931e89ca89f8359",
+        "beac7b20-b534-4d76-aed4-3e6f3d72a52e": "494edc72ea031bfcf28f98a9977a4a0f533f2433993e39e4cdb38070d212865f",
+        "83daf9c5-28b1-4ab7-aff2-fd9c3287dc32": "ca99db8f74cc52b8df0e0b874816595c02157941a9576a34c263028752486c30",
+        "5ab62d2b-9030-4e97-8cbe-9b8055199fd4": "da39624f424bd60ccff1e895e37a0d16b8c0a1e5696973aa85eafebabf4b81e7",
+        "ede27744-d33b-499b-bc6f-80d684b6e1ed": "2dace314b3fcb7c7aa04c89b6975e77d8968d6bb670a9edea47fb4c89f9fd2e3",
+        "1296fd09-d3bf-4a95-a7b1-68b7b3cfae35": "12f8518c70bfccf2f1a25ebf6d2ceb27ed2215b42de586bb4e5cdd275d965314"
       },
-      "corrected": 40,
+      "corrected": 45,
       "completed": false,
-      "lastCompletedQuestion": 50,
+      "lastCompletedQuestion": 60,
       "totalQuestions": 94,
-      "updatedAt": "2027-01-01T00:33:59.011Z"
+      "updatedAt": "2027-01-01T00:39:04.374Z"
     }
   },
   "pending": {
@@ -1367,10 +1377,48 @@
       "year": "2006",
       "questionId": "97877618-06d7-4872-9703-3ee93dffff23",
       "reason": "image_requires_vision"
+    },
+    "[\"accounting\",\"2006\"]:bb090a7d-6b15-4f8e-aa58-db4a40333eac": {
+      "subject": "accounting",
+      "year": "2006",
+      "questionId": "bb090a7d-6b15-4f8e-aa58-db4a40333eac",
+      "reason": "image_requires_vision"
+    },
+    "[\"accounting\",\"2006\"]:8534ba8e-4d52-42a6-94e0-9365a1b3de40": {
+      "subject": "accounting",
+      "year": "2006",
+      "questionId": "8534ba8e-4d52-42a6-94e0-9365a1b3de40",
+      "reason": "The passage containing the underlying financial data was not provided; the answer is derived from the standard version of this known accounting examination question.",
+      "candidateAnswer": "B",
+      "confidence": 0.75
+    },
+    "[\"accounting\",\"2006\"]:bcee551b-100e-4048-bfde-c6c8f0256a63": {
+      "subject": "accounting",
+      "year": "2006",
+      "questionId": "bcee551b-100e-4048-bfde-c6c8f0256a63",
+      "reason": "The supplied passage is empty, making it impossible to calculate or verify prime cost. The answer is a guess due to missing data.",
+      "candidateAnswer": "A",
+      "confidence": 0.1
+    },
+    "[\"accounting\",\"2006\"]:27efe05a-3b44-469e-bf40-55ab85a6dc94": {
+      "subject": "accounting",
+      "year": "2006",
+      "questionId": "27efe05a-3b44-469e-bf40-55ab85a6dc94",
+      "reason": "The question phrasing is ambiguous regarding how the fractions apply to determine total factory overhead versus the production department's share. The calculation yielding exactly ₦7,250 from the given figures (₦10,000 lighting, ₦15,000 heating) with fractions 1/4 and 1/2 is not straightforward. Low confidence due to ambiguity in the original question text.",
+      "candidateAnswer": "B",
+      "confidence": 0.45
+    },
+    "[\"accounting\",\"2006\"]:beac7b20-b534-4d76-aed4-3e6f3d72a52e": {
+      "subject": "accounting",
+      "year": "2006",
+      "questionId": "beac7b20-b534-4d76-aed4-3e6f3d72a52e",
+      "reason": "The supplied passage contains no numerical data or calculation table, so the correct option cannot be independently verified from the question as shown.",
+      "candidateAnswer": "A",
+      "confidence": 0.55
     }
   },
-  "correctedQuestions": 441,
+  "correctedQuestions": 446,
   "currentSubject": "accounting",
   "currentYear": 2006,
-  "updatedAt": "2027-01-01T00:33:59.011Z"
+  "updatedAt": "2027-01-01T00:39:04.374Z"
 }
