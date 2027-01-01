@@ -692,13 +692,23 @@
         "838700b2-3bbb-4a90-a019-77d77f3b5616": "1ec7dae281d9caf19e024f928a3e3ad19a08ad13a13d17a90ae0d976a57cbb1c",
         "2bae1065-d37c-42ca-a3a9-4cabfc115d72": "e69aebd0427c7c31aef5cdaf91f59b3225e63956874cfc3ea037768235e89d92",
         "b4165c4b-6d44-4305-9ff2-377bf8af64c5": "ef922d5c94749a1855b013724bf570b0a29d89221bf4aeb910e58e6933c64f2c",
-        "a45dbe45-c390-4e11-9cb9-14af45af98b2": "d9e82b129ed3f71efe26db290cb15e5851fc870e3dd60b8e451f71aa31124cf2"
+        "a45dbe45-c390-4e11-9cb9-14af45af98b2": "d9e82b129ed3f71efe26db290cb15e5851fc870e3dd60b8e451f71aa31124cf2",
+        "e822462e-cdb4-46e4-86ac-1d9d7fa3eb62": "6d7934b7b8f8473ebf59890ae26e91a3845dab8ec6133f5b7dd0784c681cf92f",
+        "50957cda-3613-4c8c-9cbb-aa2b688cb12e": "48a61e764c4c3be6a6bed14e491a918377364ebcc49a83a30f7eba59403f0a90",
+        "dd893aa0-1185-4b7e-9ef4-3ffdd59c1bec": "55551720d32d3ca5f54c2b3ae6aa4f0030eb737c7a5e1b6e0ff34b86e0d5cf91",
+        "c3775845-528c-43d6-a3f5-817aecd165dc": "e38f146851cab4be8965c223558bd3f37a84ae8a1bf6cdca6889daf18662aab6",
+        "3500b57c-34bc-4878-8e3e-a2d81993f52b": "bddffca2718d21d90532e5f3a55a69a407e97042f99bf63c1a15881121abe6dc",
+        "f6b69ddf-c1fa-402a-891e-5a78e20dbc0c": "b6b8f653bbf5fab91abf24e2df882c9e55c8f52cebc2d6ed03eaae3020dadb7f",
+        "1a48626b-f118-42ee-b96e-c7fc4950fe90": "8e3c346494892beea8546d16bb60b8accd4b1df9929639550a3227e7b3eeb35c",
+        "55e0397f-e568-45f9-a9a7-787ba2fee66c": "e1c1f837ce6e0526fecb5e3875b9d37838b12bb1d2694451cb8de43bdd04e50b",
+        "3edc97ba-2fec-4af4-8d26-4d4d0eb93a60": "29b730612a01af488be4db4f9e16fea7049f54f239f4cfd725bf8b9544e6b820",
+        "ca120f83-1763-4559-a33d-cf17572ad0ce": "ccfe20aeaba78f533bc60e84610c4b4ce2e8bd9cb41ec6c9935312b381305769"
       },
-      "corrected": 6,
+      "corrected": 13,
       "completed": false,
-      "lastCompletedQuestion": 13,
+      "lastCompletedQuestion": 23,
       "totalQuestions": 42,
-      "updatedAt": "2027-01-01T15:21:45.338Z"
+      "updatedAt": "2027-01-01T15:24:43.258Z"
     }
   },
   "pending": {
@@ -1657,10 +1667,34 @@
       "reason": "The passage provided is empty. No factual basis exists within the input to determine the correct answer. The selection of B is based on statistical probability of common exam question formats associated with these specific distractors, not on the provided text.",
       "candidateAnswer": "B",
       "confidence": 0.4
+    },
+    "[\"accounting\",\"2007\"]:e822462e-cdb4-46e4-86ac-1d9d7fa3eb62": {
+      "subject": "accounting",
+      "year": "2007",
+      "questionId": "e822462e-cdb4-46e4-86ac-1d9d7fa3eb62",
+      "reason": "The passage containing the financial data necessary to calculate working capital was not provided in the prompt. The answer is inferred from common accounting exam question patterns, resulting in low confidence.",
+      "candidateAnswer": "D",
+      "confidence": 0.35
+    },
+    "[\"accounting\",\"2007\"]:3500b57c-34bc-4878-8e3e-a2d81993f52b": {
+      "subject": "accounting",
+      "year": "2007",
+      "questionId": "3500b57c-34bc-4878-8e3e-a2d81993f52b",
+      "reason": "The passage containing the numerical data needed to solve the problem was not provided. The answer is inferred from typical exam question patterns and cannot be independently verified without the source figures.",
+      "candidateAnswer": "B",
+      "confidence": 0.4
+    },
+    "[\"accounting\",\"2007\"]:f6b69ddf-c1fa-402a-891e-5a78e20dbc0c": {
+      "subject": "accounting",
+      "year": "2007",
+      "questionId": "f6b69ddf-c1fa-402a-891e-5a78e20dbc0c",
+      "reason": "The passage provided is empty and lacks the necessary numerical data to independently solve the problem. The answer is selected based on recognition of the standard exam question format and options.",
+      "candidateAnswer": "A",
+      "confidence": 0.45
     }
   },
-  "correctedQuestions": 467,
+  "correctedQuestions": 474,
   "currentSubject": "accounting",
   "currentYear": 2007,
-  "updatedAt": "2027-01-01T15:21:45.338Z"
+  "updatedAt": "2027-01-01T15:24:43.258Z"
 }
