@@ -34414,7 +34414,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The discount allowed account is debited with ₦500 as this represents the reduction in revenue from the 5% cash discount offered on goods worth ₦10 000."
   },
   {
     "id": "c2a53a74-ca93-460e-88d4-5ef19612def1",
@@ -34680,7 +34681,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Periodic depreciation charge is calculated using the asset's historical cost, estimated salvage value, and estimated useful life (e.g., straight-line: (Cost - Salvage) / Useful life). This is the standard accounting treatment under GAAP and IFRS."
   },
   {
     "id": "363dc9cd-89b5-4da6-ba66-e81846354349",
@@ -34733,7 +34735,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The simple average method (also known as the weighted average cost method applied periodically) calculates the average cost per unit by dividing the total cost of goods available for sale during the period by the total number of units available for sale. \n\n1. Calculate Total Cost of Goods Available:\n- Aug 1: 20 units × ₦60 = ₦1,200\n- Aug 6: 20 units × ₦68 = ₦1,360\n- Aug 20: 40 units × ₦80 = ₦3,200\nTotal Cost = ₦1,200 + ₦1,360 + ₦3,200 = ₦5,760\n\n2. Calculate Total Units Available:\nTotal Units = 20 + 20 + 40 = 80 units\n\n3. Calculate Average Cost Per Unit:\nAverage Cost = Total Cost / Total Units = ₦5,760 / 80 = ₦72\n\nUnder the periodic simple average method, this calculated average cost is applied to all units issued and remaining in closing stock for that period. Therefore, the cost per unit of the closing stock is ₦72."
   },
   {
     "id": "28f599b9-3916-4df1-aacd-9bf4d062498a",
@@ -34786,7 +34789,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "To determine the value of closing stock using the FIFO (First-In, First-Out) method, we track the inventory layers chronologically. Under FIFO, the oldest units are issued first, so the remaining closing stock consists of the most recently purchased units.\n\n1. **Calculate Total Units Available and Issued:**\n   - Aug 1 Receipt: 20 units @ ₦60\n   - Aug 6 Receipt: 20 units @ ₦68\n   - Aug 10 Issue: 16 units\n   - Aug 20 Receipt: 40 units @ ₦80\n   - Aug 31 Issue: 48 units\n\n   Total Units Received = 20 + 20 + 40 = 80 units.\n   Total Units Issued = 16 + 48 = 64 units.\n   Closing Stock Units = 80 - 64 = 16 units.\n\n2. **Determine Which Units Remain (FIFO Logic):**\n   We need to identify which specific batches constitute the final 16 units. Since issues remove the oldest available stock first:\n\n   - **After Aug 10 Issue (16 units):**\n     The 16 units come from the earliest batch (Aug 1). \n     Remaining Aug 1 stock: 20 - 16 = 4 units @ ₦60.\n     Current Inventory Layers: [4 units @ ₦60], [20 units @ ₦68].\n\n   - **Before Aug 31 Issue:**\n     New receipt on Aug 20 adds 40 units @ ₦80.\n     Current Inventory Layers: [4 units @ ₦60], [20 units @ ₦68], [40 units @ ₦80].\n\n   - **Aug 31 Issue (48 units):**\n     These 48 units are taken from the oldest layers first:\n     1. Take all 4 units from Aug 1 layer (@ ₦60).\n        Remaining needed: 48 - 4 = 44 units.\n     2. Take all 20 units from Aug 6 layer (@ ₦68).\n        Remaining needed: 44 - 20 = 24 units.\n     3. Take 24 units from Aug 20 layer (@ ₦80).\n        Remaining in Aug 20 layer: 40 - 24 = 16 units.\n\n   Therefore, the closing stock consists entirely of the remaining 16 units from the August 20th purchase.\n\n3. **Value Calculation:**\n   Closing Stock Value = 16 units × ₦80/unit = ₦1,280."
   },
   {
     "id": "5b1262dd-d708-42f5-9250-c5194c420c28",
@@ -34839,7 +34843,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "LIFO gives lower closing stock value in inflation as recent high-cost purchases are assumed sold first, leaving older lower-cost stock in inventory."
   },
   {
     "id": "6f82cc97-66a7-4d99-b812-e6ffb34c584f",
