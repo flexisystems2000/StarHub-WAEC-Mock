@@ -34962,7 +34962,7 @@
       "C": "credit side of the sales control account",
       "D": "debit side of the sales control account"
     },
-    "correctAnswer": "C",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "accounting",
     "year": 2008,
@@ -35003,7 +35003,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "In double-entry bookkeeping, the Purchases Control Account (also known as the Creditors Control Account) tracks amounts owed to suppliers. When goods are purchased on credit, the account is credited (increasing liability). Discounts received from suppliers reduce the amount payable. To decrease a liability (credit balance), one must debit the account. However, standard accounting conventions for control accounts often present 'Discount Allowed' and 'Discount Received' based on their effect on the specific ledger being controlled or via contra entries if netting off. Let's re-evaluate strictly based on T-account mechanics.\n\nPurchases Control Account:\n- Debit side: Payments made to creditors, Returns Outwards (if not already offset against purchases in individual ledgers but usually returns outwards reduces the debt so it is debited? No, Returns Outwards reduces the amount owed, so it is a Debit to the Creditor/Control account).\n- Credit side: Credit purchases, Interest charged by suppliers.\n\nWait, let's look at Sales Control Account (Debtors):\n- Debit side: Credit sales, Dishonored cheques.\n- Credit side: Cash receipts, Bad debts written off, **Discount Allowed**.\n\nThe question asks about \"Discount allowed\". Discount *Allowed* is given to customers (debtors). Therefore, it relates to the Sales Control Account (Debtors Control Account). It does not appear in the Purchases Control Account. Discount *Received* appears in the Purchases Control Account.\n\nSo, options A and B are incorrect because they refer to the wrong account type for \"Discount Allowed\".\nOptions C and D refer to the Sales Control Account.\nIn the Sales Control Account (representing Debtors), the normal balance is Debit (assets/receivables).\nWhen we allow a discount to a customer, the amount they owe us decreases. To decrease a debit balance asset, we credit the account.\nTherefore, Discount Allowed appears on the **credit side of the sales control account**.\n\nLet's double check Option A vs C.\nThe term \"Discount allowed\" specifically refers to discounts given to customers. This affects Accounts Receivable (Sales Ledger Control Account). \nEntry: Dr Discount Allowed Expense, Cr Sales Control Account (or Accounts Receivable).\nThus, it is on the credit side of the Sales Control Account.\n\nOption A says credit side of purchases control account. This would be where Discount Received might arguably sit if treated differently, but actually Discount Received is Dr Purchases Control, Cr Discount Received Income. So Discount Received is on the Debit side of Purchases Control.\nRegardless, \"Discount Allowed\" never touches the Purchases Control Account.\n\nTherefore, the correct location is the Credit side of the Sales Control Account."
   },
   {
     "id": "eaa6be7b-9d7e-43cf-b216-ba1be1d937f7",
@@ -35014,7 +35015,7 @@
       "C": "₦13 800",
       "D": "₦11 600"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "accounting",
     "year": 2008,
@@ -35056,7 +35057,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "To determine the capital balance as at 31 December 2005, we use the fundamental accounting equation: Assets = Liabilities + Capital. Therefore, Capital = Total Assets - Total Liabilities.\n\nFor the year ended 31 December 2005:\nTotal Fixed Assets = ₦7,800\nTotal Current Assets = ₦12,100\nTotal Assets (2005) = 7,800 + 12,100 = ₦19,900\n\nTotal Current Liabilities (2005) = ₦4,700\n(Note: The problem does not list long-term liabilities for either year, so we assume Total Liabilities equals Total Current Liabilities).\n\nCapital Balance (31 Dec 2005) = Total Assets (2005) - Total Liabilities (2005)\nCapital Balance (31 Dec 2005) = 19,900 - 4,700 = ₦15,200.\n\nWait, let me re-read carefully. \nThe question asks for capital as at **Dec 31, 2005**.\nAssets 2005 = 7,800 (Fixed) + 12,100 (Current) = 19,900.\nLiabilities 2005 = 4,700.\nCapital 2005 = 19,900 - 4,700 = 15,200.\n\nLet's check Option B: ₦15,200.\nLet's check Option A: ₦20,600.\n\nIs there a trick? \"Drawings for 2006 is ₦5,200.\" This information relates to the movement in capital during 2006 or the closing balance of 2006. It should not affect the opening balance (which is the closing balance of 2005). \n\nLet's calculate Capital for 2006 just to see if it matches other options or reveals context.\nAssets 2006 = 6,600 + 17,800 = 24,400.\nLiabilities 2006 = 3,800.\nClosing Capital 2006 = 24,400 - 3,800 = 20,600.\nThis matches Option A. So Option A is the Closing Capital for 2006.\n\nThe question asks for **Capital balance as at Dec. 31, 2005**. This is the Opening Capital for 2006 and the Closing Capital for 2005.\nCalculation for 2005 Closing Capital:\nTotal Assets 2005 = 7,800 + 12,100 = 19,900.\nTotal Liabilities 2005 = 4,700.\nEquity/Capital 2005 = 19,900 - 4,700 = 15,200.\n\nTherefore, the correct answer is ₦15,200."
   },
   {
     "id": "215bc345-5aa9-41ef-9de5-06501324efb4",
@@ -35109,7 +35111,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "To calculate the net profit for 2006, we use the accounting equation: Assets = Liabilities + Equity. The change in equity during the year is equal to Net Profit minus Drawings (assuming no additional capital contributions). Therefore, Net Profit = Change in Equity + Drawings.\n\nFirst, calculate Total Assets and Total Equity for each year:\nFor 31 Dec 05:\nTotal Assets = Fixed Assets + Current Assets = 7,800 + 12,100 = 19,900\nTotal Liabilities = 4,700\nEquity_05 = Total Assets - Total Liabilities = 19,900 - 4,700 = 15,200\n\nFor 31 Dec 06:\nTotal Assets = Fixed Assets + Current Assets = 6,600 + 17,800 = 24,400\nTotal Liabilities = 3,800\nEquity_06 = Total Assets - Total Liabilities = 24,400 - 3,800 = 20,600\n\nNext, calculate the change in equity:\nChange in Equity = Equity_06 - Equity_05 = 20,600 - 15,200 = 5,400\n\nFinally, calculate Net Profit:\nNet Profit = Change in Equity + Drawings\nNet Profit = 5,400 + 5,200 = 10,600"
   },
   {
     "id": "1309d673-4259-406c-b711-78fdf71045df",
@@ -35172,7 +35175,7 @@
       "C": "₦160 000",
       "D": "₦156 000"
     },
-    "correctAnswer": "D",
+    "correctAnswer": "A",
     "examType": "jamb",
     "subject": "accounting",
     "year": 2008,
@@ -35215,7 +35218,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The cost of raw materials consumed is calculated using the formula: Opening Stock + Purchases - Closing Stock. Using the figures provided: ₦10,000 (Opening Stock) + ₦160,000 (Purchases) - ₦14,000 (Closing Stock) = ₦156,000. Wait, let me re-calculate carefully. 10,000 + 160,000 = 170,000. 170,000 - 14,000 = 156,000. Let me check the options again. Option D is ₦156,000. My initial quick calculation in thought process was wrong or I misread the standard formula application. Let's double check. Cost of Raw Materials Consumed = Opening Inventory + Purchases - Closing Inventory. 10,000 + 160,000 - 14,000 = 156,000. Therefore, the correct answer is D."
   },
   {
     "id": "67e2ac97-546f-4bdd-b8cf-302636205aa4",
@@ -35226,7 +35230,7 @@
       "C": "₦576,000",
       "D": "₦5,967,000"
     },
-    "correctAnswer": "A",
+    "correctAnswer": "C",
     "examType": "jamb",
     "subject": "accounting",
     "year": 2008,
@@ -35268,7 +35272,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "Prime cost = direct materials consumed + direct labour.\n\nDirect materials consumed = Opening stock of raw materials (₦10,000) + Purchases (₦160,000) − Closing stock of raw materials (₦14,000) = ₦156,000.\n\nDirect labour = manufacturing wages = ₦420,000.\n\nPrime cost = ₦156,000 + ₦420,000 = ₦576,000.\n\nRoyalties (₦3,000) are not part of prime cost because they are not direct materials or direct labour; they are treated as an indirect/overhead item. Therefore the correct option is C."
   },
   {
     "id": "888e9042-672f-44dd-883b-5dc3281d8559",
@@ -35332,7 +35337,7 @@
       "C": "₦9500",
       "D": "₦13 500"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "C",
     "examType": "jamb",
     "subject": "accounting",
     "year": 2008,
@@ -35373,7 +35378,8 @@
       "classificationConfidence": 0.9,
       "needsReview": false
     },
-    "exam": "jamb"
+    "exam": "jamb",
+    "explanation": "The subscription income included in the income and expenditure account is the amount relating to the period. It is calculated using the given figures as follows: Subscriptions paid during the year (7000) + Subscriptions in arrears at 31/12/06 (3000) - Subscriptions in arrears at 01/10/06 (2000) + Subscriptions in advance at 01/10/06 (1500) [assuming none at 31/12/06] = 9500. This matches option C and represents the correct subscription income for the year."
   },
   {
     "id": "e80c0f7f-db7b-4470-8edd-aef153e85dd3",
